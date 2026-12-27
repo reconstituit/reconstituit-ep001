@@ -155,7 +155,7 @@ def unknown(c,t,d,T):
 def map2(c,t,d,T):
     a=eo(t/.35); z=1+.06*t/d; c.save(); c.translate(W/2,H/2); c.scale(z,z); c.translate(-W/2,-H/2); k=74.; BX,BY=1760,700
     def P(x,y): return BX+x*k,BY-y*k
-    c.save(); c.translate(BX,BY); c.scale(1.08,1); circ(c,0,0,10.6*k*.93,INK,.75*a,7); c.restore(); text(c,"centura Bucureștiului",*P(-10.0,-3.9),34,GREY,a,MD)
+    c.save(); c.translate(BX,BY); c.scale(1.08,1); circ(c,0,0,10.6*k*.93,INK,.75*a,7); c.restore(); text(c,"centura Bucureștiului",*P(-9.2,-3.4),34,GREY,a,MD)
     line(c,*P(4,0),*P(-26,.2),(.8,.84,.88),.30*a,12); text(c,"A1",*P(-20.6,-.55),34,GREY,a,SB)
     u=P(-12.4,.9); g=P(-14.6,4.1); 
     c.set_source_rgba(.20,.33,.26,.7*a); c.save(); c.translate(u[0]-10,u[1]); c.scale(1.4,1); c.new_path(); c.arc(0,0,120,0,7); c.restore(); c.fill()
