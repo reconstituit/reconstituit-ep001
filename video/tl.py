@@ -2,7 +2,7 @@
 import json,os
 D=os.path.dirname(os.path.abspath(__file__)); V=json.load(open(D+"/voice.json")); FPS=30
 GAP=.38; LEAD=1.6
-PAUSE=dict(a3=.7,a5=.5,a7=.5,a8=.6,b1=.5,b6=1.0,c4=.5,c6=.6,c9=1.0,d3=.5,d8=1.0,e5=.6,e6=.8,e7=.5,e9=1.2,f3=.55,f9=.7,f10=.3,f11=.25,X5=.55,X2=.3,X3=.7,X4=.4,X1=.5,X7=.5,f14=1.0,g2=.5,g5=.6,g9=1.2,h1=.6,h3=.6,h5=.6,h7=1.1,i1=.7,i4=.7,i5=.6,i6=1.1,i7=.4)
+PAUSE=dict(a3=.7,a5=.5,a7=.5,a8=.6,b1=.5,b6=1.0,c4=.5,c6=.6,c9=1.0,d3=.38,d8=.7,e5=.6,e6=.8,e7=.5,e9=1.2,f3=.55,f9=.7,f10=.3,f11=.25,X5=.55,X2=.3,X3=.7,X4=.4,X1=.5,X7=.25,f14=1.0,g2=.5,g5=.6,g9=.35,h1=.45,h3=.6,h5=.6,h7=1.1,i1=.7,i4=.7,i5=.6,i6=1.1,i7=.4)
 TITLE=4.6; END=8.2
 # (moment, fel, id, opțiuni): v=clip, i=imagine 2.5D, s=machetă 3D, g=grafică, r=filmare reală
 S={
@@ -31,7 +31,7 @@ S={
 "c8":[(0,"i","c8_pistol",{"m":"in","dust":1}),(2.95,"i","c8_bayonet",{"m":"right","fog":1}),(5.1,"i","c8_mags",{"m":"left","fog":1})],
 "c9":[(0,"v","c9_carry",{}),(2.9,"i","a3_listen",{"m":"in","snow":1,"txt":"20–30","at":.2,"cap":"de minute, după experimentul făcut mai târziu"})],
 "d1":[(0,"i","d3_door",{"m":"right","rain":1,"date":"28 IANUARIE 2009","sub":"ora 10:30"}),(3.7,"i","d1_sergeant",{"m":"in","rain":1})],
-"X1":[],
+"X1":[(0,"i","d1_hasp",{"m":"in","rain":1,"dlg":1})],
 "X7":[],
 "d2":[(0,"i","d2_inside",{"m":"in","dust":1}),(2.35,"i","d2_empty",{"m":"left","dust":1})],
 "d3":[(0,"i","d1_alt",{"m":"left","rain":1})],
@@ -55,7 +55,7 @@ S={
 "X2":[(0,"v","f4_talk",{"dlg":1})],
 "X3":[],
 "f4":[(0,"i","f4_car",{"m":"in"}),(4.0,"g","spain",{})],
-"f5":[(0,"i","f5_money",{"m":"in","dust":1}),(3.15,"i","f5_yard",{"m":"right"}),(7.0,"g","prices",{})],
+"f5":[(0,"i","f5_money",{"m":"in","dust":1}),(3.15,"i","f5_yard",{"m":"right"}),(7.05,"g","prices",{})],
 "f6":[(0,"i","f6_stop",{"m":"in","fog":1}),(4.15,"i","f6_sack",{"m":"in","fog":1}),(6.5,"v","f6_leave",{})],
 "f7":[(0,"i","f7_open",{"m":"in","dust":1}),(1.7,"i","f7_serial",{"m":"left","dust":1})],
 "f8":[(0,"i","f8_sacks",{"m":"in","fog":1}),(1.5,"g","deals",{})],
@@ -75,7 +75,7 @@ S={
 "g6":[(0,"i","g6_release",{"m":"in","snow":1,"date":"23 DECEMBRIE 2009"})],
 "g7":[(0,"i","g7_lab",{"m":"in"})],
 "g8":[(0.2,"g","match",{})],
-"g9":[(0,"i","g9_archive",{"m":"in","dust":1}),(4.0,"g","timeline",{}),(8.0,"i","e9b",{"src":"i4_swabs","m":"in"})],
+"g9":[(0,"i","g9_archive",{"m":"in","dust":1}),(4.85,"g","timeline",{})],
 "h1":[(0,"i","h1_bench",{"m":"left","dust":1}),(3.45,"i","h1_corridor",{"m":"in","dust":1})],
 "h2":[(0,"i","h2_court",{"m":"in","dust":1,"date":"IANUARIE 2011"}),(2.1,"i","h2_judge",{"m":"in","dust":1}),(5.55,"g","sentences",{})],
 "h3":[(0,"i","h3_house",{"m":"right","fog":1}),(3.0,"i","h3_attic",{"m":"in","dust":1,"txt":"+15","at":.2,"cap":"arme, în casa bunicilor"})],
@@ -86,7 +86,7 @@ S={
 "i1":[(0,"v","i1_walk",{"max":2.4}),(1.95,"g","money",{})],
 "i2":[(0,"r","r86",{"bg":"c7_crates","src":"c8_mags","side":"R","big":"RECUPERATE","cap":"o parte dintre ele, filmată de poliție în 2009"}),(2.9,"g","grid51",{})],
 "i3":[(0,"i","i3_desk",{"m":"in","rain":0,"flick":1,"dust":1}),(4.0,"g","sources",{})],
-"i4":[(0,"i","e3b",{"src":"e8b","m":"in"}),(2.9,"g","unk2",{})],
+"i4":[(0,"i","i4_swabs",{"m":"in"}),(2.9,"g","unk2",{})],
 "i5":[(0,"i","i5_forest",{"m":"in","fog":1}),(.6,"i","i5_wire",{"m":"right","fog":1}),(2.1,"i","i5_bulb",{"m":"in","fog":1})],
 "i6":[(0,"i","i6_shed",{"m":"in","fog":1}),(3.4,"i","i6_buried",{"m":"in","fog":1})],
 "i7":[(0,"i","i7_end",{"m":"in","fog":1}),(4.0,"g","end1",{})],
