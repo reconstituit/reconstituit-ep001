@@ -163,6 +163,15 @@ R2.update({
 "g8_cell":("o","Extreme macro of a clear plastic laboratory plate with rows of tiny wells filled with pale blue liquid, one single well glowing amber, dark background, shallow depth of field."),
 "i3_desk":("m","Night, a man seen from behind sits at a wooden desk under a small warm lamp in a dark room, sorting old printed documents and newspaper clippings into piles, a window with rain in front of him."),
 })
+R2.update({
+"f5_yard":("m",NIGHT+"in the yard of an old village house "+BUY+" shakes hands with a stocky man in a black leather jacket next to a half open shed door, a single yellow bulb above the door, breath steaming, both faces in half shadow, seen from the side."),
+"f12_eyes":("m",NIGHT+"extreme close-up of the upper half of the face of a stocky man in his late thirties with short dark hair, narrowed calculating eyes looking slightly off camera, orange street lamp light on one side, cold blue shadow on the other."),
+"h2_court":("o","An empty old courtroom in grey winter light, a raised dark wood judges bench with three high leather chairs, a brass desk lamp turned on, rows of empty wooden benches in front, tall windows, dust in the air."),
+"h4_paper":("o","Close view of a thick stack of typed court documents tied with white string on a dark wooden table, a round wooden rubber stamp and an ink pad beside it, a small brass lamp, blurred bookshelves behind."),
+"h5_booth":("o",NIGHT+"an empty small wooden sentry booth beside a barbed wire fence at the edge of a leafless forest, its door hanging open, a chair inside with nobody on it, one weak lamp, light snow falling."),
+"h7_gym":("o","An empty old Romanian sports hall in dim evening light, a worn wrestling mat in the middle, wooden wall bars, a leather punching bag hanging still from a chain, one row of weak ceiling lamps."),
+"i6_shed":("o","Cold misty dawn, an abandoned small village house with a collapsed fence and a leaning wooden shed among bare trees, frost on tall dry grass, a dark open doorway."),
+})
 PROMPT={i:(p,STYLE) for i,_,p,_ in I}
 PROMPT.update({k:(p,STYLE_OBJ if t=="o" else STYLE_MAN) for k,(t,p) in R2.items()})
 if __name__=="__main__":
