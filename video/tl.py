@@ -2,7 +2,7 @@
 import json,os
 D=os.path.dirname(os.path.abspath(__file__)); V=json.load(open(D+"/voice.json")); FPS=30
 GAP=.38; LEAD=1.6
-PAUSE=dict(a3=.7,a5=.5,a7=.5,a8=.6,b1=.5,b6=1.0,c4=.5,c6=.6,c9=1.0,d3=.38,d8=.7,e5=.6,e6=.8,e7=.5,e9=1.2,f3=.55,f9=.7,f10=.3,f11=.25,X5=.24,X2=.3,X3=.7,X4=.4,X1=.5,X7=.25,f14=1.0,g2=.5,g5=.6,g9=.35,h1=.45,h3=.6,h5=.6,h7=1.1,i1=.7,i4=.7,i5=.6,i6=1.1,i7=.4)
+PAUSE=dict(a3=.7,a5=.5,a7=.5,a8=.6,b1=.5,b6=1.0,c4=.5,c6=.6,c9=1.0,d3=.38,d8=.7,e5=.6,e6=.8,e7=.5,e9=1.2,f3=.55,f9=.7,f10=.1,f11=.25,X5=.24,X2=.3,X3=.7,X4=.4,X1=.5,X7=.25,f14=1.0,g2=.5,g5=.6,g9=.35,h1=.45,h3=.6,h5=.6,h7=1.1,i1=.7,i4=.7,i5=.6,i6=1.1,i7=.4)
 TITLE=4.6; END=8.2
 # (moment, fel, id, opțiuni): v=clip, i=imagine 2.5D, s=machetă 3D, g=grafică, r=filmare reală
 S={
@@ -61,7 +61,7 @@ S={
 "f8":[(0,"i","f8_sacks",{"m":"in","fog":1}),(1.5,"g","deals",{})],
 "X4":[(0,"v","f9_van",{"dlg":1})],
 "f9":[(0,"i","f9_hide",{"m":"in","fog":1}),(3.9,"i","f9_lens",{"m":"right","fog":1})],
-"f10":[(0.5,"i","f10_barrel",{"m":"in","fog":1,"date":"3 DECEMBRIE 2009"})],
+"f10":[(0.6,"i","f10_barrel",{"m":"in","fog":1,"date":"3 DECEMBRIE 2009"})],
 "f11":[(0.35,"v","f11_refuse",{"dlg":1})],
 "X5":[],
 "f12":[(0,"v","f12_back",{}),(3.55,"i","f12_eyes",{"m":"in"})],
