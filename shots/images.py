@@ -172,6 +172,10 @@ R2.update({
 "h7_gym":("o","An empty old Romanian sports hall in dim evening light, a worn wrestling mat in the middle, wooden wall bars, a leather punching bag hanging still from a chain, one row of weak ceiling lamps."),
 "i6_shed":("o","Cold misty dawn, an abandoned small village house with a collapsed fence and a leaning wooden shed among bare trees, frost on tall dry grass, a dark open doorway."),
 })
+R2.update({
+"f4_car":("m",NIGHT+"inside a parked car, over the shoulder view from the back seat, "+BUY+" in the driver seat turns his head toward a stocky man in a black leather jacket in the passenger seat who listens with narrowed eyes, dim dashboard light, foggy dark field through the windshield."),
+"f9_hide":("m",NIGHT+"three men in plain dark winter jackets and knitted caps crouch behind a low hedge at the edge of a frozen field, watching distant car headlights on a country road, seen from behind, breath steaming, one holds a small black radio."),
+})
 PROMPT={i:(p,STYLE) for i,_,p,_ in I}
 PROMPT.update({k:(p,STYLE_OBJ if t=="o" else STYLE_MAN) for k,(t,p) in R2.items()})
 if __name__=="__main__":
