@@ -102,7 +102,7 @@ class Clip:
     def __init__(s,id_,o):
         p=f"{R}/clips_hd/{id_}.mp4"; p=p if os.path.exists(p) else f"{R}/clips/{id_}.mp4"; c=cv2.VideoCapture(p); s.c=c; s.n=int(c.get(7)); s.i=-1; s.f=None; s.ss=int(o.get("ss",0)*30)
     def frame(s,k):
-        k=min(s.n-1,k+s.ss)
+        k=min(s.n-1,round((k+s.ss)*32/30))
         if k<s.i: s.c.set(cv2.CAP_PROP_POS_FRAMES,k); s.i=k-1
         while s.i<k:
             ok,f=s.c.read(); s.i+=1
@@ -113,7 +113,7 @@ class Clip:
 class Seq:
     def __init__(s,id_,o): s.id=id_; s.n=len(glob.glob(f"{R}/site/{id_}_*.jpg"))
     def frame(s,k):
-        f=cv2.imread(f"{R}/site/{s.id}_{min(k,s.n-1):03d}.jpg"); f=cv2.resize(f,(W,H),interpolation=cv2.INTER_CUBIC); b=cv2.GaussianBlur(f,(0,0),1.4); return cv2.addWeighted(f,1.45,b,-.45,0)
+        f=cv2.imread(f"{R}/site/{s.id}_{min(k,s.n-1):03d}.jpg"); f=cv2.convertScaleAbs(cv2.resize(f,(W,H),interpolation=cv2.INTER_CUBIC),alpha=1.42,beta=-34); b=cv2.GaussianBlur(f,(0,0),1.4); return cv2.addWeighted(f,1.45,b,-.45,0)
 class Arch:
     def __init__(s,id_,o): s.F=[cv2.imread(p) for p in sorted(glob.glob(f"{R}/arhiva/{id_}_*.jpg"))]; s.ss=o.get("ss",0)
     def frame(s,k): return s.F[min(len(s.F)-1,s.ss+k//3)]
