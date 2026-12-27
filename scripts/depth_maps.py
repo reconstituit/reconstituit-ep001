@@ -3,7 +3,7 @@ import sys,glob,os,numpy as np,cv2
 from PIL import Image
 from transformers import pipeline
 p,n=int(sys.argv[1]),int(sys.argv[2]);only=sys.argv[3:]
-F=sorted(glob.glob("r/img/*.jpg"));F=[f for f in F if not only or os.path.basename(f)[:-4] in only][p::n]
+SRC=os.environ.get("SRC","r/img"); F=sorted(glob.glob(SRC+"/*.jpg"));F=[f for f in F if not only or os.path.basename(f)[:-4] in only][p::n]
 pipe=pipeline("depth-estimation",model="depth-anything/Depth-Anything-V2-Small-hf",device=-1)
 for f in F:
     d=pipe(Image.open(f).convert("RGB"))["predicted_depth"].squeeze().numpy().astype(np.float32)
