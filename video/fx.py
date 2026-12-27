@@ -23,7 +23,7 @@ def find(id_):
             p=f"{R}/{d}/{id_}.{e}"
             if os.path.exists(p): return p,(f"{R}/depth_gpt/{id_}.png" if d=="gpt" else f"{R}/depth/{id_}.png")
     raise FileNotFoundError(id_)
-ALT=dict(b6_dark="z:b6_lamp",d1_alt="z:b3_fence",d1_hasp="z:c5_hasp",c7_dark="z:a4_door")
+ALT=dict(f4_alt="z:f2_seller",b6_dark="z:b6_lamp",d1_alt="z:b3_fence",d1_hasp="z:c5_hasp",c7_dark="z:a4_door")
 DOTS={"d3_door","c8_bayonet","i6_shed","h7_gym"}   # puncte luminoase rătăcite, scoase
 class Img:
     def __init__(s,id_,o):

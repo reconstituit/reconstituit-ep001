@@ -2,7 +2,7 @@
 import json,os
 D=os.path.dirname(os.path.abspath(__file__)); V=json.load(open(D+"/voice.json")); FPS=30
 GAP=.38; LEAD=1.6
-PAUSE=dict(a3=.7,a5=.5,a7=.5,a8=.6,b1=.5,b6=1.0,c4=.5,c6=.6,c9=1.0,d3=.38,d8=.7,e5=.6,e6=.8,e7=.5,e9=1.2,f3=.55,f9=.7,f10=.3,f11=.25,X5=.55,X2=.3,X3=.7,X4=.4,X1=.5,X7=.25,f14=1.0,g2=.5,g5=.6,g9=.35,h1=.45,h3=.6,h5=.6,h7=1.1,i1=.7,i4=.7,i5=.6,i6=1.1,i7=.4)
+PAUSE=dict(a3=.7,a5=.5,a7=.5,a8=.6,b1=.5,b6=1.0,c4=.5,c6=.6,c9=1.0,d3=.38,d8=.7,e5=.6,e6=.8,e7=.5,e9=1.2,f3=.55,f9=.7,f10=.3,f11=.25,X5=.24,X2=.3,X3=.7,X4=.4,X1=.5,X7=.25,f14=1.0,g2=.5,g5=.6,g9=.35,h1=.45,h3=.6,h5=.6,h7=1.1,i1=.7,i4=.7,i5=.6,i6=1.1,i7=.4)
 TITLE=4.6; END=8.2
 # (moment, fel, id, opțiuni): v=clip, i=imagine 2.5D, s=machetă 3D, g=grafică, r=filmare reală
 S={
@@ -52,9 +52,9 @@ S={
 "f1":[(0,"i","f1_village",{"m":"right","fog":1,"date":"SEPTEMBRIE 2009","at":2.0}),(4.2,"g","map2",{})],
 "f2":[(0.5,"i","f2_seller",{"m":"in","fog":1})],
 "f3":[(0,"v","f3_buyer",{}),(2.75,"g","code",{})],
-"X2":[(0,"v","f4_talk",{"dlg":1})],
-"X3":[],
-"f4":[(0,"i","f4_car",{"m":"in"}),(4.0,"g","spain",{})],
+"X2":[(0,"i","f4_car",{"m":"in","dlg":1})],
+"X3":[(0,"v","f4_talk",{"dlg":1})],
+"f4":[(0,"i","f4_alt",{"m":"in","fog":1}),(4.0,"g","spain",{})],
 "f5":[(0,"i","f5_money",{"m":"in","dust":1}),(3.15,"i","f5_yard",{"m":"right"}),(7.05,"g","prices",{})],
 "f6":[(0,"i","f6_stop",{"m":"in","fog":1}),(4.15,"i","f6_sack",{"m":"in","fog":1}),(6.5,"v","f6_leave",{})],
 "f7":[(0,"i","f7_open",{"m":"in","dust":1}),(1.7,"i","f7_serial",{"m":"left","dust":1})],
@@ -62,12 +62,12 @@ S={
 "X4":[(0,"v","f9_van",{"dlg":1})],
 "f9":[(0,"i","f9_hide",{"m":"in","fog":1}),(3.9,"i","f9_lens",{"m":"right","fog":1})],
 "f10":[(0.5,"i","f10_barrel",{"m":"in","fog":1,"date":"3 DECEMBRIE 2009"})],
-"f11":[(0,"v","f11_refuse",{"dlg":1})],
+"f11":[(0.35,"v","f11_refuse",{"dlg":1})],
 "X5":[],
 "f12":[(0,"v","f12_back",{}),(3.55,"i","f12_eyes",{"m":"in"})],
 "f13":[(0,"i","f13_sacks",{"m":"in","num":13,"at":1.6,"cap":"arme într-o singură seară"})],
 "f14":[(1.2,"g","grid27",{})],
-"g1":[(0,"v","g1_vans",{"date":"27 DECEMBRIE 2009","sub":"ora 6:00","blue":1}),(4.0,"i","g1_breach",{"dlg":1,"m":"right","blue":1,"snow":1})],
+"g1":[(0,"v","g1_vans",{"date":"27 DECEMBRIE 2009","sub":"ora 6:00","blue":1}),(4.4,"i","g1_breach",{"dlg":1,"m":"right","blue":1,"snow":1})],
 "g2":[(0,"r","r14",{"bg":"g3_barrel","side":"R","big":"IMAGINI REALE","cap":"filmate de poliție în timpul descinderilor"}),(2.9,"r","r47",{"bg":"g3_barrel2","src":"g4_bench","side":"L","big":"PROBA NR. 1","cap":"arma pusă lângă ruleta criminaliștilor","ss":9})],
 "g3":[(0,"r","r35",{"bg":"g3_barrel","side":"R","big":"BUTOIUL","cap":"un pachet învelit în folie, la lumina lanternei","draw":"barrel"})],
 "g4":[(0,"i","g4_bench",{"m":"in","dust":1}),(3.7,"i","g4_paint",{"m":"right","dust":1})],
