@@ -6,6 +6,7 @@ from PIL import Image
 p,n=int(sys.argv[1]),int(sys.argv[2]); only=sys.argv[3:]
 if only==['R2']: only=list(R2)
 seeds=json.load(open("shots/seeds.json")) if os.path.exists("shots/seeds.json") else {}
+I=I+[(k,'i','','') for k in R2 if k not in {x[0] for x in I}]
 J=[x for k,x in enumerate(I) if (x[0] in only if only else k%n==p)]
 if only: J=J[p::n]
 c=Client("Tongyi-MAI/Z-Image-Turbo",token=os.environ["HF_TOKEN"])

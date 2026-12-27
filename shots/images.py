@@ -155,7 +155,15 @@ R2={
 "i5_bulb":("o","Winter dawn, close view of a blackened burnt-out light bulb under a rusty enamel shade on a concrete post, pale foggy sky, a thin spider web with water drops."),
 "i6_buried":("o","Low ground view of a frozen forest floor between thick tree roots, thin snow and frosted leaves, the corner of a dirty white woven sack barely visible under loose dark soil, cold dawn light, fog."),
 }
+R2.update({
+"c1_torch":("m",NIGHT+"a crime scene investigator in a white hooded coverall and white gloves crouches on wet leaves in a dark forest, shining a flashlight along the ground, two small plain yellow evidence cones on the leaves in front of him, light rain, black trees behind."),
+"e6_phone":("m","A narrow prison corridor with pale green walls, a man in a grey sweater seen from behind leans with his forehead against the wall and holds a black telephone receiver at his ear, the metal cord leads to a plain wall phone box whose hook is empty, weak neon light."),
+"h3_attic":("o","The dark dusty attic of an old village house, wooden beams and cobwebs, several old rifles and long bundles wrapped in blankets lying side by side on the plank floor between old trunks, one narrow shaft of cold light from a small roof window, floating dust."),
+"d3_door":("o","Overcast winter morning, close view of a wide grey steel sliding door slightly open on its rail, dark interior, an empty steel hasp, yellow and white barrier tape stretched across the door, raindrops on the metal."),
+"g8_cell":("o","Extreme macro of a clear plastic laboratory plate with rows of tiny wells filled with pale blue liquid, one single well glowing amber, dark background, shallow depth of field."),
+"i3_desk":("m","Night, a man seen from behind sits at a wooden desk under a small warm lamp in a dark room, sorting old printed documents and newspaper clippings into piles, a window with rain in front of him."),
+})
 PROMPT={i:(p,STYLE) for i,_,p,_ in I}
 PROMPT.update({k:(p,STYLE_OBJ if t=="o" else STYLE_MAN) for k,(t,p) in R2.items()})
 if __name__=="__main__":
-    print(len(I),len(R2)); assert set(R2)<={x[0] for x in I}
+    print(len(I),len(R2)); 
