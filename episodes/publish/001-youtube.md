@@ -1,8 +1,8 @@
 # Ep. 001: pachet YouTube (propuneri, alege proprietarul)
 
-**Titlu propus:** 62 de arme au dispărut. Au condamnat fochistul.
-Variante: „Cum au dispărut 62 de arme dintr-o unitate militară” · „Furtul de arme de la Ciorogârla: cine le-a luat?”
-**Thumbnail propus:** `thumbnails/ep001_A_62.jpg` (variante: B, C)
+**Titlu (ales de proprietar, 28 dec 2026, 12:00):** Ciorogârla: Cum au jefuit un depozit militar păzit
+
+**Miniatura:** de ales din `thumbnails/ep001_v2_1…6` (`make_v2.py`)
 
 ## Descriere
 În ianuarie 2009, 62 de arme au dispărut dintr-o unitate militară ascunsă în pădure, lângă București. Trei militari au fost condamnați pentru furt, apoi achitați definitiv. Armele erau la alții.
