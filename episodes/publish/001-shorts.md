@@ -5,7 +5,7 @@ Cod: `shorts/edl.py` (planuri), `shorts/assets.py` (imagini clarificate, workflo
 Descriere: Ianuarie 2009, depozitul militar de la Ciorogârla. Povestea completă: https://youtu.be/5kGdhE8_C9Q
 La „Related video” se alege episodul complet.
 
-**TikTok** (1:16): „S-a dat drept traficant de arme, ca să recupereze armele furate din armată. Episodul complet e pe YouTube: Reconstituit. #ciorogarla #romania #documentar #cazurireale #politie”
+**TikTok** (1:16): „S-a dat drept traficant de arme, ca să recupereze armele furate din armată. Episodul complet e pe YouTube: Reconstituit. #ciorogarla #romania #documentar #truecrimeromania #politie”
 
 **Decizie (proprietarul, 28 dec, 13:49): pe YouTube merge ca Short clipul „cumpărătorul”** (`build.py tiktok_yt`, final „Povestea completă e pe canal”).
 Titlu: „S-a dat drept traficant ca să recupereze armele furate din armată #shorts”
