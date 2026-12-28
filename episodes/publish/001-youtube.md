@@ -29,7 +29,7 @@ SURSE
 • Filmarea descinderilor: Poliția Română / DIICOT, 27 decembrie 2009
 
 DESPRE ACEST VIDEO
-Narațiunea și dialogurile sunt făcute cu voci AI. Scenele marcate „Reconstituire” sunt create cu AI și grafică 3D și nu arată persoanele reale. Dialogurile sunt reconstituite după faptele din dosar, nu sunt citate exacte.
+Scenele marcate „Reconstituire” nu arată persoanele reale. Dialogurile sunt reconstituite după faptele din dosar, nu sunt citate exacte.
 Sursele nu se potrivesc asupra numărului de arme lipsă. Cifra de 11 este calculul nostru, din documentele găsite.
 
 #Ciorogârla #documentar #cazurireale
