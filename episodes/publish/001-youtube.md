@@ -7,7 +7,7 @@
 ## Descriere
 Ciorogârla, ianuarie 2009: 62 de arme dispar dintr-un depozit militar păzit, ascuns în pădure, lângă București. Trei militari sunt condamnați pentru furt, apoi achitați definitiv de această acuzație. Armele erau la alții.
 
-Am reconstituit jaful pas cu pas, din decizia Înaltei Curți și din presa vremii: cum au intrat hoții, cum a ajuns un polițist sub acoperire să cumpere armele înapoi și de ce, după calculul nostru, 11 dintre ele lipsesc și azi.
+Am reconstituit jaful pas cu pas, din decizia Înaltei Curți și din presa vremii: cum au intrat hoții, cum un cumpărător trimis de poliție a scos la iveală armele și de ce, după calculul nostru, 11 dintre ele nu apar nici azi ca recuperate.
 
 CAPITOLE
 0:00 O noapte de ianuarie
@@ -35,7 +35,7 @@ Sursele nu se potrivesc asupra numărului de arme lipsă. Cifra de 11 este calcu
 #Ciorogârla #documentar #cazurireale
 
 ## Etichete
-Ciorogârla, ciorogarla, furt de arme Ciorogârla, armele de la Ciorogârla, jaf depozit militar, depozit de arme Ciorogârla, unitate militară Ciorogârla, furt arme armata română, jafuri România, furturi celebre România, documentar România, documentar în limba română, cazuri reale România, DIICOT, polițist sub acoperire, 2009, reconstituire, Reconstituit
+Ciorogârla, ciorogarla, furt de arme Ciorogârla, armele de la Ciorogârla, jaf depozit militar, depozit de arme Ciorogârla, unitate militară Ciorogârla, furt arme armata română, jafuri România, furturi celebre România, documentar România, documentar în limba română, cazuri reale România, DIICOT, operațiune sub acoperire, 2009, reconstituire, Reconstituit
 
 ## Setări
 Conținut modificat sau sintetic: DA · nu e pentru copii · fără promovare plătită · limba videoului și a titlului: română · categoria: Educație · playlist: „Jafuri din România, reconstituite” · subtitrare RO `001-captions-ro.srt` · fără traduceri (proprietarul, 12:16) · ecran de final 8:29–8:37 · Unlisted
