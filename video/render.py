@@ -71,7 +71,7 @@ if sys.argv[1]=="stills":
         except Exception as e: print("ERR",x["line"],x["id"],type(e).__name__,e,flush=True)
 else:
     p,n=int(sys.argv[1]),int(sys.argv[2]); a,b=TOT*p//n,TOT*(p+1)//n
-    w=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","17","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-g","60",sys.argv[3]],stdin=subprocess.PIPE)
+    w=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","20","-maxrate","14M","-bufsize","28M","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-g","60",sys.argv[3]],stdin=subprocess.PIPE)
     cur=None
     for k in range(a,b):
         x=next(x for x in SH if x["t0"]<=k<x["t1"]) if cur is None or k>=cur.x["t1"] else cur.x
