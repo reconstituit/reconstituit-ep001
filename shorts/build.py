@@ -64,7 +64,7 @@ for s in SEG:
         if len(p)>5 and p[5]: w[q]=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5]))]-.05-s0
     for p,u,v in zip(s["shots"],w,w[1:]): SH.append(dict(a=s0+u,b=s0+v,id=p[0],x=p[1],z0=p[2],z1=p[3],y=p[6] if len(p)>6 else None,seg=s))
 def cue(s,word): i=next(i for i,w in enumerate(s["tok"]) if nrm(w)==nrm(word)); return s["t"]+s["T"][i]
-HIT=[0.]+[cue(s,s["o"]["big"][2]) for s in SEG if s["o"].get("big")]+[s["t"]+s["d"]-1.0 for s in SEG if s["o"].get("end")]
+HIT=[0.]+[cue(s,s["o"]["big"][2]) for s in SEG if s["o"].get("big")]+[s["t"]+s["d"]-1.9 for s in SEG if s["o"].get("end")]
 print(W_,"durata",round(TOT,2),"planuri",len(SH),"cel mai lung",round(max(x["b"]-x["a"] for x in SH),2)); [print(f"{x['a']:6.2f}-{x['b']:6.2f} {x['id']}") for x in SH]
 # ---------------- sunet
 def mix():
@@ -134,7 +134,7 @@ def frame(n):
     else: im=s; cx=(X*j["w"]-j["x0"])/j["cw"]*im.shape[1]
     h,w=im.shape[:2]; ch=h/z; cw=ch*W/H; cx=min(max(cx,cw/2),w-cw/2); cy=h*(x["y"] or (.5 if z<1.3 else .47)); cy=min(max(cy,ch/2),h-ch/2); sh=9*np.exp(-hit*9); dx,dy=sh*np.sin(t*91),sh*np.cos(t*77); k=H/ch
     f=cv2.warpAffine(im,np.float32([[k,0,W/2-cx*k+dx],[0,k,H/2-cy*k+dy]]),(W,H),flags=cv2.INTER_AREA if k<1 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT); f=cv2.LUT(f,LUT); f=cv2.multiply(f,VG,scale=1/255)
-    if hit<.12 and t>.2: f=cv2.convertScaleAbs(f,alpha=1+.8*(1-hit/.12),beta=22*(1-hit/.12))
+    if hit<.12 and t>.2: f=cv2.convertScaleAbs(f,alpha=1+.4*(1-hit/.12),beta=14*(1-hit/.12))
     g=n%6; f=cv2.subtract(cv2.add(f,GP[g]),GM[g])
     C.save(); C.set_operator(cairo.OPERATOR_CLEAR); C.paint(); C.restore(); C.set_operator(cairo.OPERATOR_OVER); draw(t,x["seg"]); surf.flush(); a=BUF[...,3]; al=cv2.merge([255-a]*3); return cv2.add(cv2.multiply(f,al,scale=1/255),cv2.cvtColor(BUF,cv2.COLOR_BGRA2BGR))
 def draw(t,s):
@@ -155,7 +155,7 @@ def draw(t,s):
         if t>=c-.05: punch(c-.05,t,W/2,420,.25); C.translate(0,600); C.rectangle(150,300,780,250); C.set_source_rgba(.94,.91,.84,.96); C.fill(); C.set_source_rgb(.25,.22,.2); C.select_font_face("Barlow Condensed",0,1); C.set_font_size(46); C.move_to(190,370); C.show_text("CUMPĂRĂTOR SUB ACOPERIRE"); C.select_font_face("Anton"); C.set_font_size(118); C.set_source_rgb(.10,.09,.09); C.move_to(186,510); (C.show_text("MARIAN GUȚĂ") if t>=cue(s,"Marian")-.05 else (C.rectangle(190,415,640,100),C.fill())); C.restore()
     if o.get("note"): txt(o["note"],W/2,330,52,WH,eo(q/.25),f="Barlow Condensed",ol=.16)
     if o.get("end"):
-        c=s["t"]+s["d"]-1.0
+        c=s["t"]+s["d"]-1.9
         if t>=c: punch(c,t,W/2,400,.2); z=min(118,118*930/tw(E["end"][0],118)); txt(E["end"][0],W/2,390,z,WH); z2=min(118,118*930/tw(E["end"][1],118)); txt(E["end"][1],W/2,390+z2*1.25,z2,RED); C.restore()
     for g,G in enumerate(s["G"]):
         a=s["T"][G[0]]; b=s["T"][s["G"][g+1][0]] if g+1<len(s["G"]) else s["d"]+.12

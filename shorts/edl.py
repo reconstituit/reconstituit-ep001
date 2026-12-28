@@ -5,7 +5,7 @@ SHORT=dict(name="short_jaful",speed=1.10,head=("62 DE ARME","FURATE DIN ARMATĂ"
 ("c5",0,17,"La ușa de metal apare prima ciudățenie. Lacătele lipsesc, dar nu se vede nicio urmă de forțare.",[("a2_depot",.68,1.0,1.12,1.2),("c5_hasp",.60,1.12,1.0,1.1),("v:c5_slide",.52,1.0,1.06,1.1)],{}),
 ("c6",0,8,"Iar sigiliul e întreg. Cineva a tăiat doar sfoara.",[("c6_seal",.50,1.0,1.08,1.0),("c6_seal",.50,1.5,1.7,1.0,"Cineva",.66)],{}),
 ("c7",8,18,"Dispar 20 de pistoale-mitralieră, 41 de pistoale și o mitralieră.",[("c7_crates",.66,1.0,1.12,1.25),("c8_pistol",.55,1.15,1.0,1.0,"41"),("f10_barrel",.62,1.0,1.15,.75,"o")],{"tally":1}),
-("c9",0,13,"Un experiment făcut mai târziu arată că totul putea dura 20, 30 de minute.",[("v:c4_run",.52,1.0,1.08,1.3),("v:a2_walkpost",.50,1.0,1.08,1.0,"putea")],{"big":("20–30","DE MINUTE","20,")}),
+("c9",0,13,"Un experiment făcut mai târziu arată că totul putea dura 20, 30 de minute.",[("v:c4_run",.52,1.0,1.08,1.3),("v:a2_walkpost",.50,1.0,1.08,1.0,"putea")],{"big":("20–30","DE MINUTE","20,"),"by":500}),
 ("a6",0,5,"Trei militari sunt condamnați pentru furt.",[("a6_dock",(.19,.84),1.0,1.0,1.0)],{}),
 ("a7",0,6,"Doar că armele nu erau la ei.",[("a7_trunk",.70,1.12,1.0,1.0)],{"note":"Militarii: achitați definitiv de furt, 2011"}),
 ("i6",0,11,"Și, poate, undeva, 11 arme pe care nu le mai caută nimeni.",[("i6_shed",.55,1.0,1.1,1.0),("i6_buried",.78,1.12,1.0,1.1)],{"end":1}),
