@@ -1,6 +1,6 @@
 """Cadrele realiste: 2.5D din adâncime, ceață, praf, ninsoare, ploaie, girofar, pâlpâire, granulație. Totul pe uint8 cu OpenCV."""
 import cv2,numpy as np,math,os,glob
-W,H=1920,1080; cv2.setNumThreads(1)
+S=int(os.environ.get("SCALE","1")); W,H=1920*S,1080*S; W0,H0=1920,1080; cv2.setNumThreads(1)
 R=os.environ.get("ASSETS","assets")
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 CX,CY=(W-1)/2,(H-1)/2
@@ -25,17 +25,18 @@ def find(id_):
     raise FileNotFoundError(id_)
 ALT=dict(f4_alt="z:f2_seller",b6_dark="z:b6_lamp",d1_alt="z:b3_fence",d1_hasp="z:c5_hasp",c7_dark="z:a4_door")
 DOTS={"d3_door","c8_bayonet","i6_shed","h7_gym"}   # puncte luminoase rătăcite, scoase
+def paths(id_,o):
+    if ALT.get(id_,"").startswith("z:"): k=ALT[id_][2:]; return f"{R}/img/{k}.jpg",f"{R}/depth/{k}.png"
+    return find(o.get("src") or id_)
+def hd(p): return p.replace(f"{R}/",f"{R}/hd_",1)
 class Img:
     def __init__(s,id_,o):
-        src=o.get("src") or id_
-        if ALT.get(id_,"").startswith("z:"): k=ALT[id_][2:]; p,dp=f"{R}/img/{k}.jpg",f"{R}/depth/{k}.png"
-        else: p,dp=find(src)
-        im=cv2.imread(p); s.w,s.h=2048,1152; s.im=cv2.resize(im,(s.w,s.h),interpolation=cv2.INTER_LANCZOS4 if im.shape[1]<s.w else cv2.INTER_AREA)
+        p,dp=paths(id_,o); q=hd(p); im=cv2.imread(q if S>1 and os.path.exists(q) else p); s.w,s.h=2048*S,1152*S; s.im=cv2.resize(im,(s.w,s.h),interpolation=cv2.INTER_LANCZOS4 if im.shape[1]<s.w else cv2.INTER_AREA)
         if id_ in DOTS and "/img/" in p:
-            b,g,r=[q.astype(int) for q in cv2.split(s.im)]; m=(((r-b)>45)&(r>150)).astype(np.uint8); n,lb,st,_=cv2.connectedComponentsWithStats(cv2.dilate(m,np.ones((9,9),np.uint8))); mk=np.zeros_like(m)
+            b,g,r=[q.astype(int) for q in cv2.split(s.im)]; m=(((r-b)>45)&(r>150)).astype(np.uint8); n,lb,st,_=cv2.connectedComponentsWithStats(cv2.dilate(m,np.ones((9*S,9*S),np.uint8))); mk=np.zeros_like(m)
             for q in range(1,n):
-                if st[q,4]<4200: mk[lb==q]=1
-            s.im=cv2.inpaint(s.im,cv2.dilate(mk,np.ones((25,25),np.uint8)),9,cv2.INPAINT_TELEA)
+                if st[q,4]<4200*S*S: mk[lb==q]=1
+            s.im=cv2.inpaint(s.im,cv2.dilate(mk,np.ones((25*S,25*S),np.uint8)),9*S,cv2.INPAINT_TELEA)
         d=cv2.imread(dp,0) if os.path.exists(dp) else None
         if d is None: d=np.full((576,1024),128,np.uint8)
         d=cv2.GaussianBlur(cv2.resize(d,(1024,576)),(0,0),11).astype(np.float32)/255; s.dfull=cv2.resize(d,(W,H)); s.d=s.dfull-.5
@@ -49,8 +50,8 @@ class Img:
         if m=="up": py=30-60*u; z=1.07
         if m=="down": py=-30+60*u; z=1.07
         k=s.w/W/z; dz=(.020*(u-.5) if m in("in","out") else 0)*(1 if m!="out" else -1)
-        dx=(px*.16) if m in("left","right") else 0; dy=(py*.16) if m in("up","down") else 0
-        sx=math.sin(sway*.9)*2.2; sy=math.sin(sway*1.27+1)*1.6
+        px*=S; py*=S; dx=(px*.16) if m in("left","right") else 0; dy=(py*.16) if m in("up","down") else 0
+        sx=math.sin(sway*.9)*2.2*S; sy=math.sin(sway*1.27+1)*1.6*S
         mx=(NX*(1-dz*s.d*2)+px+dx*s.d*2+sx)*k+s.w/2; my=(NY*(1-dz*s.d*2)+py+dy*s.d*2+sy)*k+s.h/2
         return cv2.remap(s.im,mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
 def screen(f,l): return 255-cv2.multiply(255-f,255-l,scale=1/255)
@@ -65,21 +66,21 @@ def fog(f,t,depth,lum,amt=1.):
     col=np.empty_like(f); col[:]=(int(c*1.06),int(c*.97),int(c*.88)); A3=cv2.merge([A]*3)
     return cv2.add(cv2.multiply(f,255-A3,scale=1/255),cv2.multiply(col,A3,scale=1/255))
 def parts(kind,t,sd,f):
-    r=np.random.default_rng(sd); lay=np.zeros((H//2,W//2),np.uint8)
+    r=np.random.default_rng(sd); lay=np.zeros((H//2,W//2),np.uint8); W1,H1=W0,H0
     if kind=="dust":
         for _ in range(70):
-            x,y,v,p,s=r.random(5); X=(x*W+t*(v-.35)*26+math.sin(t*.7+p*9)*14)%W; Y=(y*H-t*(6+10*p)+math.sin(t*.5+x*7)*10)%H; b=int((26+70*s)*(.55+.45*math.sin(t*1.3+p*20)))
-            cv2.circle(lay,(int(X*8/2),int(Y*8/2)),int((.7+1.9*s*s)*8),b,-1,cv2.LINE_AA,3)
-        lay=cv2.GaussianBlur(lay,(0,0),1.0); c=(.72,.88,1.)
+            x,y,v,p,s=r.random(5); X=(x*W1+t*(v-.35)*26+math.sin(t*.7+p*9)*14)%W1; Y=(y*H1-t*(6+10*p)+math.sin(t*.5+x*7)*10)%H1; b=int((26+70*s)*(.55+.45*math.sin(t*1.3+p*20)))
+            cv2.circle(lay,(int(X*4*S),int(Y*4*S)),int((.7+1.9*s*s)*8*S),b,-1,cv2.LINE_AA,3)
+        lay=cv2.GaussianBlur(lay,(0,0),1.0*S); c=(.72,.88,1.)
     elif kind=="snow":
         for _ in range(230):
-            x,y,v,p,s=r.random(5); dp=.35+.9*s*s; X=(x*W+t*34*dp+math.sin(t*1.1+p*9)*22*dp)%W; Y=(y*H+t*(95+70*v)*dp)%H
-            cv2.circle(lay,(int(X*8/2),int(Y*8/2)),int(max(.6,1.7*dp)*8),int(80+95*dp),-1,cv2.LINE_AA,3)
-        lay=cv2.GaussianBlur(lay,(0,0),.8); c=(1.,.97,.92)
+            x,y,v,p,s=r.random(5); dp=.35+.9*s*s; X=(x*W1+t*34*dp+math.sin(t*1.1+p*9)*22*dp)%W1; Y=(y*H1+t*(95+70*v)*dp)%H1
+            cv2.circle(lay,(int(X*4*S),int(Y*4*S)),int(max(.6,1.7*dp)*8*S),int(80+95*dp),-1,cv2.LINE_AA,3)
+        lay=cv2.GaussianBlur(lay,(0,0),.8*S); c=(1.,.97,.92)
     else:
         for _ in range(170):
-            x,y,v,p,s=r.random(5); L=26+38*s; X=(x*W*1.1-t*90*(1+s))%(W*1.1); Y=(y*H+t*(1500+900*s))%(H+80)-40
-            cv2.line(lay,(int(X/2),int(Y/2)),(int((X-L*.07)/2),int((Y+L)/2)),int(34+40*s),1,cv2.LINE_AA)
+            x,y,v,p,s=r.random(5); L=26+38*s; X=(x*W1*1.1-t*90*(1+s))%(W1*1.1); Y=(y*H1+t*(1500+900*s))%(H1+80)-40
+            cv2.line(lay,(int(X*S/2),int(Y*S/2)),(int((X-L*.07)*S/2),int((Y+L)*S/2)),int(34+40*s),S,cv2.LINE_AA)
         c=(1.,.95,.9)
     lay=cv2.resize(lay,(W,H)); return cv2.add(f,cv2.merge([cv2.multiply(lay,k) for k in c]))
 def flick(t,sd):
@@ -113,7 +114,7 @@ class Clip:
 class Seq:
     def __init__(s,id_,o): s.id=id_; s.n=len(glob.glob(f"{R}/site/{id_}_*.jpg"))
     def frame(s,k):
-        f=cv2.imread(f"{R}/site/{s.id}_{min(k,s.n-1):03d}.jpg"); f=cv2.convertScaleAbs(cv2.resize(f,(W,H),interpolation=cv2.INTER_CUBIC),alpha=1.42,beta=-34); b=cv2.GaussianBlur(f,(0,0),1.4); return cv2.addWeighted(f,1.45,b,-.45,0)
+        f=cv2.imread(f"{R}/site/{s.id}_{min(k,s.n-1):03d}.jpg"); f=cv2.convertScaleAbs(cv2.resize(f,(W,H),interpolation=cv2.INTER_CUBIC),alpha=1.42,beta=-34); b=cv2.GaussianBlur(f,(0,0),1.4*S); return cv2.addWeighted(f,1.45,b,-.45,0)
 class Arch:
     def __init__(s,id_,o): s.F=[cv2.imread(p) for p in sorted(glob.glob(f"{R}/arhiva/{id_}_*.jpg"))]; s.ss=o.get("ss",0)
-    def frame(s,k): return s.F[min(len(s.F)-1,s.ss+k//3)]
+    def frame(s,k): f=s.F[min(len(s.F)-1,s.ss+k//3)]; return f if S==1 else cv2.resize(f,None,fx=S,fy=S,interpolation=cv2.INTER_CUBIC)

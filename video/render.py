@@ -1,7 +1,7 @@
 """python video/render.py <part> <of> <out.mp4>  |  python video/render.py stills <dir> [id…]"""
 import sys,os,json,math,subprocess,numpy as np,cv2,cairo; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import fx,gfx,tl
-W,H,FPS=1920,1080,30; L,SH,TOT=tl.build(); V=tl.V; R=fx.R
+S=fx.S; W,H,FPS=1920*S,1080*S,30; L,SH,TOT=tl.build(); V=tl.V; R=fx.R
 def Tf(s):
     def T(line,word,after=-1.):
         for w,a,b in V[line]["w"]:
@@ -9,7 +9,7 @@ def Tf(s):
         raise KeyError((line,word))
     return T
 def norm(w): return w
-surf=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H); C=cairo.Context(surf); BUF=np.ndarray((H,W,4),np.uint8,surf.get_data())
+surf=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H); C=cairo.Context(surf); C.scale(S,S); BUF=np.ndarray((H,W,4),np.uint8,surf.get_data())
 def overlay(f,fn):
     C.save(); C.set_operator(cairo.OPERATOR_CLEAR); C.paint(); C.restore(); C.set_operator(cairo.OPERATOR_OVER); fn(C); surf.flush()
     a=BUF[...,3]; 
@@ -18,7 +18,7 @@ def overlay(f,fn):
 def plain():
     y=np.linspace(0,1,H)[:,None]; b=np.zeros((H,W,3),np.float32); b[...,0]=46-20*y; b[...,1]=36-16*y; b[...,2]=26-12*y; return b.astype(np.uint8)
 def dimbg(id_,o,k=.34):
-    im=fx.Img(id_,o); im.im=cv2.convertScaleAbs(cv2.GaussianBlur(im.im,(0,0),13),alpha=k,beta=6); return im
+    im=fx.Img(id_,o); im.im=cv2.convertScaleAbs(cv2.GaussianBlur(im.im,(0,0),13*S),alpha=k,beta=6); return im
 class Shot:
     def __init__(s,x):
         s.x=x; o=x["o"]; k=x["kind"]; s.k=k; s.o=o; s.n=x["t1"]-x["t0"]; s.T=Tf(x); id_=x["id"]; s.sd=fx.seed(id_); s.T0=x["t0"]/FPS
@@ -38,8 +38,8 @@ class Shot:
         else:
             f=s.bg.frame(u,"right" if s.sd%2 else "in",g) if s.bg else s.pl.copy(); f=fx.fog(f,g,None,20,.5); f=fx.parts("dust",g,s.sd,f)
             if s.k=="r":
-                a=s.src.frame(i); h,w=a.shape[:2]; x0=W-w-190 if o["side"]=="R" else 190; y0=(H-h)//2-20; f[y0:y0+h,x0:x0+w]=a
-                f=overlay(f,lambda c: gfx.arch(c,s.x,t,d,s.T,(x0,y0,w,h)))
+                a=s.src.frame(i); h,w=a.shape[:2]; x0=W-w-190*S if o["side"]=="R" else 190*S; y0=(H-h)//2-20*S; f[y0:y0+h,x0:x0+w]=a
+                f=overlay(f,lambda c: gfx.arch(c,s.x,t,d,s.T,(x0/S,y0/S,w/S,h/S)))
             else: f=overlay(f,lambda c: getattr(gfx,s.x["id"])(c,t,d,s.T))
             return f
         if o.get("fog"): f=fx.fog(f,g,dep,lum)
@@ -71,7 +71,7 @@ if sys.argv[1]=="stills":
         except Exception as e: print("ERR",x["line"],x["id"],type(e).__name__,e,flush=True)
 else:
     p,n=int(sys.argv[1]),int(sys.argv[2]); a,b=TOT*p//n,TOT*(p+1)//n
-    w=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","20","-maxrate","14M","-bufsize","28M","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-g","60",sys.argv[3]],stdin=subprocess.PIPE)
+    w=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","20","-maxrate","14M" if S==1 else "26M","-bufsize","28M" if S==1 else "52M","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-g","60",sys.argv[3]],stdin=subprocess.PIPE)
     cur=None
     for k in range(a,b):
         x=next(x for x in SH if x["t0"]<=k<x["t1"]) if cur is None or k>=cur.x["t1"] else cur.x
