@@ -71,7 +71,7 @@ if sys.argv[1]=="stills":
             for j,q in enumerate((.08,.55,.96)): i=int(q*(s.n-1)); cv2.imwrite(f"{D}/{SH.index(x):03d}_{x['id']}_{j}.jpg",out(s.frame(i),x["t0"]+i),[1,90])
         except Exception as e: print("ERR",x["line"],x["id"],type(e).__name__,e,flush=True)
 else:
-    p,n=int(sys.argv[1]),int(sys.argv[2]); a,b=TOT*p//n,TOT*(p+1)//n
+    p,n=int(sys.argv[1]),int(sys.argv[2]); a,b=(int(os.environ["FA"]),int(os.environ["FB"])) if "FA" in os.environ else (TOT*p//n,TOT*(p+1)//n)
     w=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","20","-maxrate","14M" if S==1 else "26M","-bufsize","28M" if S==1 else "52M","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-g","60",sys.argv[3]],stdin=subprocess.PIPE)
     cur=None
     for k in range(a,b):
