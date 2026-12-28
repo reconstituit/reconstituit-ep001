@@ -1,0 +1,8 @@
+# Montaje verticale ep. 001 (28 dec 2026)
+Cod: `shorts/edl.py` (planuri), `shorts/assets.py` (imagini clarificate, workflow `cpu`), `shorts/build.py` (montaj + sunet).
+
+**YouTube Short** (0:38): „62 de arme, furate fără nicio urmă de forțare #shorts”
+Descriere: Ianuarie 2009, depozitul militar de la Ciorogârla. Povestea completă: https://youtu.be/5kGdhE8_C9Q
+La „Related video” se alege episodul complet.
+
+**TikTok** (1:16): „S-a dat drept traficant de arme, ca să recupereze armele furate din armată. Episodul complet e pe YouTube: Reconstituit. #ciorogarla #romania #documentar #cazurireale #politie”
