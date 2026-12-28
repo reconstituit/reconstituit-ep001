@@ -42,7 +42,7 @@ S={
 "d8":[(0,"i","d8_lineup",{"m":"right","snow":1})],
 "e1":[(0.3,"i","e1_exam",{"m":"in","dust":1})],
 "e2":[(0,"i","e2_escort",{"m":"in","flash":1}),(2.95,"i","d8_faces",{"m":"left","snow":1})],
-"e3":[(0,"i","e3_lab",{"m":"in"}),(2.9,"g","dna",{}),(5.9,"i","e3_work",{"m":"right","dust":1})],
+"e3":[(0,"i","e3_lawyer",{"m":"in","flash":1}),(2.9,"i","e3_lab",{"m":"in"}),(5.9,"i","e3_work",{"m":"right","dust":1})],
 "e4":[(0,"v","e4_fire",{"flick":1})],
 "e5":[(0,"i","e5_corridor",{"m":"in","dust":1,"flick":1})],
 "e6":[(0,"i","e6_phone",{"m":"in"}),(3.0,"i","e5_window",{"m":"in","snow":1}),(5.05,"i","e6_bread",{"m":"in","flick":1,"dust":1})],

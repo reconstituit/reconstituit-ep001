@@ -50,12 +50,13 @@ class Shot:
             q=(g*1.0+.3)%1.7; v=max(0,1-q/.13) if q<.13 else 0
             if v: f=cv2.convertScaleAbs(f,alpha=1+1.1*v,beta=26*v)
         return overlay(f,lambda c: gfx.over(c,s.x,t,d,s.T))
+CUT={k:min((x["t0"] for x in SH if x["line"]==k)) for k in("T","b1","c1","d1","e1","f1","g1","h1","i1")}  # negrul cade exact pe tăietură
 def fade(n):
     """intrări și ieșiri din negru la capetele părților"""
     k=1.; t=n/FPS
     if t<1.4: k=min(k,fx.ease(t/1.4))
-    for key in("T","b1","c1","d1","e1","f1","g1","h1","i1"):
-        x=L[key][0]-.10; dt=t-x
+    for q in CUT.values():
+        dt=(n-q)/FPS
         if -.35<dt<.35: k=min(k,abs(dt)/.35)
     if TOT/FPS-t<.8: k=min(k,(TOT/FPS-t)/.8)
     return k
