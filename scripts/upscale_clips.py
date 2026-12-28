@@ -22,7 +22,7 @@ for f in F:
         rgb=cv2.cvtColor(im,cv2.COLOR_BGR2RGB)
         if id_=="c9_carry":   # punct portocaliu rătăcit (artefact al imaginii)
             m=((rgb[...,0].astype(int)-rgb[...,2]>70)&(rgb[...,0]>140)).astype(np.uint8); m[:290]=0; m=cv2.dilate(m,np.ones((13,13),np.uint8)); rgb=cv2.inpaint(rgb,m,5,cv2.INPAINT_TELEA)
-        with torch.inference_mode(), torch.autocast("cpu",dtype=torch.bfloat16): o=net(torch.from_numpy(rgb.copy()).permute(2,0,1)[None].float()/255)
+        with torch.inference_mode(), torch.autocast("cpu",dtype=torch.bfloat16,enabled="avx512_bf16" in open("/proc/cpuinfo").read()): o=net(torch.from_numpy(rgb.copy()).permute(2,0,1)[None].float()/255)
         o=(o[0].float().clamp(0,1).permute(1,2,0).numpy()*255).astype(np.uint8); H=1108
         a=cv2.resize(o,(1920,H),interpolation=cv2.INTER_AREA); b=cv2.resize(rgb,(1920,H),interpolation=cv2.INTER_LANCZOS4)
         w.stdin.write(cv2.addWeighted(a,.6,b,.4,0)[14:1094].tobytes()); k+=1
