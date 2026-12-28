@@ -1,6 +1,6 @@
 1
 00:00:01,600 --> 00:00:06,589
-Ianuarie, două mii nouă. O noapte rece,
+Ianuarie 2009. O noapte rece,
 într-o pădure de lângă București.
 
 2
@@ -26,12 +26,12 @@ Dar gardul e tăiat. Lacătele au dispărut.
 
 7
 00:00:21,881 --> 00:00:25,133
-Și, odată cu ele, șaizeci și două de arme.
+Și, odată cu ele, 62 de arme.
 
 8
 00:00:25,513 --> 00:00:29,875
-Statul trimite pe urmele lor șaptezeci
-și șase de mii de polițiști.
+Statul trimite pe urmele
+lor 76.000 de polițiști.
 
 9
 00:00:30,375 --> 00:00:33,061
@@ -80,16 +80,15 @@ De jur împrejur, gard și sârmă ghimpată.
 19
 00:01:06,945 --> 00:01:10,341
 Depozitul de arme e la
-șaptezeci de metri de poartă.
+70 de metri de poartă.
 
 20
 00:01:10,341 --> 00:01:13,476
-Primul post de santinelă,
-la două sute de metri.
+Primul post de santinelă, la 200 de metri.
 
 21
 00:01:13,856 --> 00:01:16,442
-Dar până la gard sunt numai treizeci.
+Dar până la gard sunt numai 30.
 
 22
 00:01:16,822 --> 00:01:19,897
@@ -121,13 +120,12 @@ Hoții taie sârma ghimpată și o îndoaie.
 
 28
 00:01:37,437 --> 00:01:41,936
-Deschizătura are un metru și treizeci
+Deschizătura are 1,30 metri
 înălțime și un metru lățime.
 
 29
 00:01:42,316 --> 00:01:45,398
-Mai sunt treizeci de
-metri, prin întuneric.
+Mai sunt 30 de metri, prin întuneric.
 
 30
 00:01:45,898 --> 00:01:48,705
@@ -144,546 +142,504 @@ Iar sigiliul e întreg.
 Cineva a tăiat doar sfoara.
 
 33
-00:01:57,353 --> 00:02:00,406
+00:01:57,353 --> 00:02:00,382
 Înăuntru se umblă prin
 dulapuri și prin lăzi.
 
 34
-00:02:00,406 --> 00:02:03,051
-Dispar douăzeci de pistoale-mitralieră.
+00:02:00,382 --> 00:02:03,007
+Dispar 20 de pistoale-mitralieră.
 
 35
-00:02:03,051 --> 00:02:05,019
-Patruzeci și unu de pistoale.
+00:02:03,007 --> 00:02:06,104
+41 de pistoale. Și o mitralieră.
 
 36
-00:02:05,019 --> 00:02:06,104
-Și o mitralieră.
-
-37
 00:02:06,484 --> 00:02:09,571
 Hoții par grăbiți. Un
 pistol rămâne pe podea.
 
-38
+37
 00:02:09,571 --> 00:02:11,560
 Două baionete cad lângă gard.
 
-39
+38
 00:02:11,560 --> 00:02:15,470
-De partea cealaltă, rămân peste
-douăzeci de încărcătoare.
+De partea cealaltă, rămân
+peste 20 de încărcătoare.
+
+39
+00:02:15,850 --> 00:02:21,179
+Un experiment făcut mai târziu arată
+că totul putea dura 20, 30 de minute.
 
 40
-00:02:15,850 --> 00:02:19,988
-Un experiment făcut mai târziu
-arată că totul putea dura douăzeci,
+00:02:22,179 --> 00:02:25,930
+28 ianuarie. 10:30 dimineața.
 
 41
-00:02:19,988 --> 00:02:21,179
-treizeci de minute.
-
-42
-00:02:22,179 --> 00:02:25,930
-Douăzeci și opt ianuarie.
-Zece și jumătate dimineața.
-
-43
 00:02:25,930 --> 00:02:29,186
 Comandantul gărzii se
 uită la ușa depozitului.
 
-44
+42
 00:02:29,186 --> 00:02:30,460
 Nu mai are lacăte.
 
-45
+43
 00:02:30,840 --> 00:02:32,329
 – Unde sunt lacătele?
 
-46
+44
 00:02:32,829 --> 00:02:35,524
 Un plutonier face câțiva pași înăuntru.
 
-47
+45
 00:02:35,524 --> 00:02:38,080
 Vede că lipsesc arme și iese imediat.
 
-48
+46
 00:02:38,460 --> 00:02:43,058
 Și mai e o problemă. Nimeni nu
 poate spune sigur când au dispărut.
 
-49
+47
 00:02:43,438 --> 00:02:47,394
-Gestionarul încuiase depozitul
-pe douăzeci și trei ianuarie.
+Gestionarul încuiase
+depozitul pe 23 ianuarie.
 
-50
+48
 00:02:47,394 --> 00:02:48,845
 Cu cinci zile înainte.
 
-51
+49
 00:02:49,225 --> 00:02:50,659
 România intră în alertă.
 
-52
+50
 00:02:50,659 --> 00:02:57,349
-Poliția ridică peste douăzeci și două de mii de filtre și
-verifică aproape șase sute cincizeci de mii de oameni.
+Poliția ridică peste 22.000 de filtre
+și verifică aproape 650.000 de oameni.
 
-53
-00:02:57,729 --> 00:02:59,132
-În armată cad capete.
+51
+00:02:57,729 --> 00:03:02,900
+În armată cad capete. Cel puțin 14
+ofițeri și subofițeri sunt demiși,
 
-54
-00:02:59,132 --> 00:03:02,873
-Cel puțin paisprezece ofițeri
-și subofițeri sunt demiși,
-
-55
-00:03:02,873 --> 00:03:06,480
+52
+00:03:02,900 --> 00:03:06,480
 în frunte cu șeful Statului
 Major al Forțelor Aeriene.
 
-56
+53
 00:03:06,860 --> 00:03:09,211
 Dar armele nu apar nicăieri.
 
-57
+54
 00:03:09,591 --> 00:03:13,457
 Așa că anchetatorii încep să se
 uite în interiorul unității.
 
-58
-00:03:14,157 --> 00:03:14,157
-
-
-59
+55
 00:03:14,157 --> 00:03:18,990
 Procurorii cred că numai cineva familiarizat
 cu locul putea să umble așa la sigiliu.
 
-60
+56
 00:03:19,370 --> 00:03:22,754
 După două săptămâni, șapte
 militari sunt reținuți.
 
-61
+57
 00:03:22,754 --> 00:03:25,326
 Trei dintre ei, acuzați chiar de furt.
 
-62
+58
 00:03:25,706 --> 00:03:29,895
 Un avocat spune că, în depozit,
 s-ar fi găsit ADN-ul lor.
 
-63
+59
 00:03:29,895 --> 00:03:34,379
 Pare o dovadă grea. Numai că
 oamenii aceia lucrau în unitate.
 
-64
+60
 00:03:34,759 --> 00:03:38,390
 Unul dintre ei e fochistul.
 Omul de la cazane.
 
-65
+61
 00:03:38,770 --> 00:03:41,199
 Stă închis mai bine de zece luni.
 
-66
+62
 00:03:41,799 --> 00:03:42,789
 Ani mai târziu,
 
-67
+63
 00:03:42,789 --> 00:03:47,542
 avea să povestească la televizor că
 întreba mereu ce mănâncă copiii lui.
 
-68
+64
 00:03:47,542 --> 00:03:50,315
 Răspunsul era același: margarină pe pâine.
 
-69
+65
 00:03:51,115 --> 00:03:55,634
 Și totuși, în dosar exista deja
 un detaliu care nu se potrivea.
 
-70
+66
 00:03:56,134 --> 00:03:57,801
 Pe obiectele din depozit,
 
-71
+67
 00:03:57,801 --> 00:04:01,201
 laboratorul găsise și un
 profil genetic necunoscut.
 
-72
+68
 00:04:01,201 --> 00:04:03,135
 Nu era al niciunui om testat.
 
-73
+69
 00:04:03,515 --> 00:04:07,303
 Cineva fusese acolo. Și
 nimeni nu știa cine.
 
-74
+70
 00:04:08,503 --> 00:04:11,216
 Trec luni întregi. Apoi, în septembrie,
 
-75
+71
 00:04:11,216 --> 00:04:15,739
 polițiștii aud de un grup din
 Dragomirești, un sat din apropiere.
 
-76
+72
 00:04:16,119 --> 00:04:19,445
 Unul dintre ei umblă
 mereu cu un pistol la el.
 
-77
+73
 00:04:19,445 --> 00:04:21,108
 Și are arme de vânzare.
 
-78
+74
 00:04:21,488 --> 00:04:24,534
 Așa că poliția îi trimite un cumpărător.
 
-79
+75
 00:04:24,534 --> 00:04:26,895
 Numele lui de cod: Marian Guță.
 
-80
+76
 00:04:27,445 --> 00:04:29,483
 – Și unde le duci?
 
-81
+77
 00:04:29,783 --> 00:04:33,022
 – În Spania. Mai mult nu te interesează.
 
-82
+78
 00:04:33,722 --> 00:04:36,360
 Povestea pe care o spune e nebunească.
 
-83
+79
 00:04:36,360 --> 00:04:41,428
 Armele, zice el, merg mai departe, la
 o organizație teroristă din Spania.
 
-84
+80
 00:04:41,808 --> 00:04:45,159
 Întâi, printr-un intermediar,
 cumpără două arme.
 
-85
+81
 00:04:45,159 --> 00:04:48,999
 Apoi ajunge chiar la vânzător,
 care îi spune prețurile.
 
-86
+82
 00:04:48,999 --> 00:04:52,420
-Două mii cinci sute de
-euro, pistolul-mitralieră.
+2.500 de euro, pistolul-mitralieră.
 
-87
+83
 00:04:52,420 --> 00:04:53,537
-O mie, pistolul.
+1.000, pistolul.
 
-88
+84
 00:04:53,917 --> 00:04:57,859
 Se întâlnesc seara. Mașina
 oprește pe un drum fără lumini.
 
-89
+85
 00:04:57,859 --> 00:05:02,276
 Vânzătorul îi arată un sac de
 rafie, lăsat pe margine, și pleacă.
 
-90
+86
 00:05:02,656 --> 00:05:06,783
 În sac sunt arme. Seriile
 de pe ele au fost șlefuite.
 
-91
+87
 00:05:07,163 --> 00:05:10,622
 Prima dată, trei arme.
 A doua seară, patru.
 
-92
+88
 00:05:10,622 --> 00:05:13,276
 Peste trei săptămâni, încă cinci.
 
-93
+89
 00:05:13,656 --> 00:05:17,522
 – Nu interveniți. Repet: nu interveniți.
 
-94
+90
 00:05:17,922 --> 00:05:22,371
 De fiecare dată, polițiștii stau
 ascunși în apropiere și se uită.
 
-95
+91
 00:05:22,371 --> 00:05:25,315
 Un singur gest greșit,
 și totul se termină.
 
-96
+92
 00:05:26,015 --> 00:05:30,219
-Pe trei decembrie, dintr-un
-sac iese țeava unei arme mari.
+Pe 3 decembrie, dintr-un sac
+iese țeava unei arme mari.
 
-97
+93
 00:05:30,219 --> 00:05:31,161
 E mitraliera.
 
-98
+94
 00:05:31,261 --> 00:05:33,377
 Și Marian Guță o refuză.
 
-99
+95
 00:05:33,627 --> 00:05:36,396
 – Asta nu. N-am cui s-o dau.
 
-100
+96
 00:05:36,636 --> 00:05:40,403
 Pare o greșeală. E, de
 fapt, cea mai bună mutare.
 
-101
+97
 00:05:40,403 --> 00:05:43,402
 Un traficant adevărat nu cumpără orice.
 
-102
+98
 00:05:43,782 --> 00:05:46,864
-În aceeași seară, pleacă
-cu treisprezece arme.
+În aceeași seară, pleacă cu 13 arme.
 
-103
+99
 00:05:47,244 --> 00:05:50,892
-În total, douăzeci și șapte
-se întorc astfel la poliție.
+În total, 27 se întorc astfel la poliție.
 
-104
+100
 00:05:50,892 --> 00:05:52,390
 E timpul pentru restul.
 
-105
-00:05:53,390 --> 00:05:56,530
-Douăzeci și șapte
-decembrie. Șase dimineața.
+101
+00:05:53,390 --> 00:05:58,987
+27 decembrie. 6 dimineața.
+Polițiștii intră, în același timp,
 
-106
-00:05:56,530 --> 00:06:00,312
-Polițiștii intră, în același
-timp, în zeci de locuri.
+102
+00:05:58,987 --> 00:06:00,312
+în zeci de locuri.
 
-107
+103
 00:06:00,692 --> 00:06:02,573
 – Poliția! Deschideți!
 
-108
+104
 00:06:02,823 --> 00:06:04,748
 Imaginile acestea sunt reale.
 
-109
+105
 00:06:04,748 --> 00:06:07,734
 Le-a filmat poliția, în
 timpul descinderilor.
 
-110
+106
 00:06:08,234 --> 00:06:11,865
 Într-o magazie, într-un butoi
 de lemn, stă mitraliera.
 
-111
+107
 00:06:12,245 --> 00:06:16,350
 Într-un garaj, sub un banc de
 lucru, sunt doi saci cu arme.
 
-112
+108
 00:06:16,350 --> 00:06:18,854
 Tot acolo, un flex și vopsea neagră.
 
-113
+109
 00:06:19,234 --> 00:06:22,160
-Treizeci și cinci de arme
-sunt acum recuperate.
+35 de arme sunt acum recuperate.
 
-114
+110
 00:06:22,760 --> 00:06:26,313
 Militarii ieșiseră din arest
 cu numai patru zile înainte.
 
-115
+111
 00:06:26,693 --> 00:06:30,481
 Iar laboratorul are, în sfârșit,
 cu cine să compare urmele.
 
-116
+112
 00:06:30,861 --> 00:06:34,532
 Unul dintre hoți era deja în
 baza națională de date genetice,
 
-117
+113
 00:06:34,532 --> 00:06:35,615
 pentru o tâlhărie.
 
-118
-00:06:35,995 --> 00:06:35,995
-
-
-119
+114
 00:06:35,995 --> 00:06:42,413
 Urmele din depozit fuseseră analizate cu aproape
 un an înainte ca oamenii aceștia să fie suspecți.
 
-120
+115
 00:06:42,413 --> 00:06:44,639
 Răspunsul era acolo de la început.
 
-121
+116
 00:06:44,639 --> 00:06:45,556
 Lipsea numele.
 
-122
+117
 00:06:45,906 --> 00:06:49,884
 Aici ar trebui să se termine
 și coșmarul militarilor.
 
-123
+118
 00:06:49,884 --> 00:06:51,235
 Dar nu se termină.
 
-124
-00:06:51,685 --> 00:06:53,963
-Ianuarie, două mii unsprezece.
+119
+00:06:51,685 --> 00:06:57,977
+Ianuarie 2011. Un tribunal militar
+îi condamnă pe cei trei pentru furt.
 
-125
-00:06:53,963 --> 00:06:58,216
-Un tribunal militar îi condamnă
-pe cei trei pentru furt.
+120
+00:06:57,977 --> 00:07:01,481
+15 ani. 14. 14.
 
-126
-00:06:58,216 --> 00:07:00,570
-Cincisprezece ani. Paisprezece.
-
-127
-00:07:00,570 --> 00:07:01,481
-Paisprezece.
-
-128
+121
 00:07:01,861 --> 00:07:05,745
-Trei săptămâni mai târziu, alte
-cincisprezece arme sunt găsite.
+Trei săptămâni mai târziu,
+alte 15 arme sunt găsite.
 
-129
+122
 00:07:05,745 --> 00:07:08,705
 În casa bunicilor omului
 care conducea gruparea.
 
-130
+123
 00:07:09,305 --> 00:07:10,503
 Abia în septembrie,
 
-131
+124
 00:07:10,503 --> 00:07:15,104
 judecătorii militari îi achită definitiv
 pe cei trei de acuzația de furt.
 
-132
+125
 00:07:15,484 --> 00:07:18,519
 Rămân condamnări pentru
 călcarea consemnului.
 
-133
+126
 00:07:18,519 --> 00:07:22,093
 Fiindcă, în noaptea aceea,
 paza nu-și făcuse datoria.
 
-134
+127
 00:07:22,693 --> 00:07:27,270
-În două mii treisprezece, Înalta
-Curte închide cazul celor șase hoți.
+În 2013, Înalta Curte închide
+cazul celor șase hoți.
 
-135
+128
 00:07:27,270 --> 00:07:29,459
-Liderul primește doisprezece ani.
+Liderul primește 12 ani.
 
-136
+129
 00:07:29,839 --> 00:07:31,470
 El a negat până la capăt.
 
-137
+130
 00:07:31,470 --> 00:07:38,449
 A spus că era într-un cantonament sportiv și că șase
 civili nu aveau cum să golească un depozit al armatei.
 
-138
+131
 00:07:38,449 --> 00:07:40,210
 Judecătorii nu l-au crezut.
 
-139
-00:07:41,310 --> 00:07:43,801
+132
+00:07:41,310 --> 00:07:43,772
 Fochistul a dat statul în judecată.
 
-140
-00:07:43,801 --> 00:07:46,220
-A cerut cinci sute de mii de euro.
+133
+00:07:43,772 --> 00:07:47,501
+A cerut 500.000 de euro. A primit 10.000.
 
-141
-00:07:46,220 --> 00:07:47,501
-A primit zece mii.
+134
+00:07:48,201 --> 00:07:53,805
+Iar armele? Din documentele pe care
+le-am găsit, numărăm 51 recuperate.
 
-142
-00:07:48,201 --> 00:07:51,396
-Iar armele? Din documentele
-pe care le-am găsit,
+135
+00:07:53,805 --> 00:07:55,123
+Din 62.
 
-143
-00:07:51,396 --> 00:07:53,792
-numărăm cincizeci și una recuperate.
-
-144
-00:07:53,792 --> 00:07:55,123
-Din șaizeci și două.
-
-145
+136
 00:07:55,503 --> 00:07:58,004
 Unele surse spun că s-au găsit toate.
 
-146
+137
 00:07:58,004 --> 00:08:01,451
 Șeful de atunci al DIICOT
 vorbea despre zece lipsă.
 
-147
+138
 00:08:01,451 --> 00:08:04,019
-După calculul nostru, sunt unsprezece.
+După calculul nostru, sunt 11.
 
-148
+139
 00:08:04,399 --> 00:08:06,859
-Și mai e ceva. În două mii doisprezece,
+Și mai e ceva. În 2012,
 
-149
+140
 00:08:06,859 --> 00:08:11,086
 procurorii aveau încă urme genetice
 ale unor oameni neidentificați.
 
-150
+141
 00:08:11,786 --> 00:08:15,652
 O pădure. Un gard tăiat. Un bec ars.
 
-151
+142
 00:08:16,252 --> 00:08:21,738
-Și, poate, undeva, unsprezece arme
-pe care nu le mai caută nimeni.
+Și, poate, undeva, 11 arme pe
+care nu le mai caută nimeni.
 
-152
+143
 00:08:22,838 --> 00:08:27,330
 Dacă vrei să vezi și alte cazuri
 reconstituite din documente, abonează-te.
 
-153
+144
 00:08:27,330 --> 00:08:29,029
 Ne vedem la următorul dosar.

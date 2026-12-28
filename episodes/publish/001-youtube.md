@@ -1,32 +1,41 @@
-# Ep. 001: pachet YouTube (propuneri, alege proprietarul)
+# Ep. 001: pachet YouTube
 
 **Titlu (ales de proprietar, 28 dec 2026, 12:00):** Ciorogârla: Cum au jefuit un depozit militar păzit
 
-**Miniatura:** de ales din `thumbnails/ep001_v2_1…6` (`make_v2.py`)
+**Miniatura (proprietarul, 12:16):** test A/B, `ep001_v2_2_sac.jpg` și `ep001_v2_3_lada.jpg`
 
 ## Descriere
-În ianuarie 2009, 62 de arme au dispărut dintr-o unitate militară ascunsă în pădure, lângă București. Trei militari au fost condamnați pentru furt, apoi achitați definitiv. Armele erau la alții.
+Ciorogârla, ianuarie 2009: 62 de arme dispar dintr-un depozit militar păzit, ascuns în pădure, lângă București. Trei militari sunt condamnați pentru furt, apoi achitați definitiv de această acuzație. Armele erau la alții.
 
-Am reconstituit cazul din decizia Înaltei Curți și din presa vremii.
+Am reconstituit jaful pas cu pas, din decizia Înaltei Curți și din presa vremii: cum au intrat hoții, cum a ajuns un polițist sub acoperire să cumpere armele înapoi și de ce, după calculul nostru, 11 dintre ele lipsesc și azi.
 
-Capitole
+CAPITOLE
 0:00 O noapte de ianuarie
-0:48 Locul
-1:23 Cum s-a dat lovitura
-2:22 Lacătele lipsă
-3:14 Fochistul
-4:08 Marian Guță, cumpărătorul sub acoperire
-5:49 27 decembrie, ora 6
-6:41 Condamnați, apoi achitați
-7:36 Cele 11 arme
+0:48 Unitatea militară din pădure
+1:23 Cum au intrat hoții
+2:22 „Unde sunt lacătele?”
+3:14 Militarii acuzați
+4:08 Cumpărătorul sub acoperire
+5:50 Descinderile din 27 decembrie
+6:45 Condamnați, apoi achitați
+7:48 Cele 11 arme care lipsesc
 
-Surse
-· Înalta Curte de Casație și Justiție, decizia nr. 4013/2013: https://legeaz.net/spete-penal-iccj-2013/decizia-4013-2013
-· Mediafax (4 martie 2009, 28 septembrie 2011, motivarea primei instanțe militare)
-· EVZ, 14 februarie 2009 · HotNews, 18 decembrie 2013 · Digi24, 8 iunie 2014
-· Filmarea descinderilor: Poliția Română / DIICOT, 27 decembrie 2009
+SURSE
+• Înalta Curte de Casație și Justiție, decizia nr. 4013/2013: https://legeaz.net/spete-penal-iccj-2013/decizia-4013-2013
+• Mediafax: 4 martie 2009, 28 septembrie 2011 și motivarea primei instanțe militare
+• Evenimentul Zilei: 14 februarie 2009
+• HotNews: 18 decembrie 2013
+• Digi24: 8 iunie 2014
+• Filmarea descinderilor: Poliția Română / DIICOT, 27 decembrie 2009
 
-Despre video: narațiunea și dialogurile sunt făcute cu voci AI. Scenele marcate „Reconstituire” sunt create cu AI și grafică 3D și nu arată persoanele reale. Dialogurile sunt reconstituite după faptele din dosar, nu sunt citate exacte. Sursele nu se potrivesc asupra numărului de arme lipsă; cifra de 11 este calculul nostru.
+DESPRE ACEST VIDEO
+Narațiunea și dialogurile sunt făcute cu voci AI. Scenele marcate „Reconstituire” sunt create cu AI și grafică 3D și nu arată persoanele reale. Dialogurile sunt reconstituite după faptele din dosar, nu sunt citate exacte.
+Sursele nu se potrivesc asupra numărului de arme lipsă. Cifra de 11 este calculul nostru, din documentele găsite.
+
+#Ciorogârla #documentar #cazurireale
+
+## Etichete
+Ciorogârla, ciorogarla, furt de arme Ciorogârla, armele de la Ciorogârla, jaf depozit militar, depozit de arme Ciorogârla, unitate militară Ciorogârla, furt arme armata română, jafuri România, furturi celebre România, documentar România, documentar în limba română, cazuri reale România, DIICOT, polițist sub acoperire, 2009, reconstituire, Reconstituit
 
 ## Setări
-Conținut modificat sau sintetic: DA · Nu e pentru copii · Limba: română · Unlisted întâi
+Conținut modificat sau sintetic: DA · nu e pentru copii · fără promovare plătită · limba videoului și a titlului: română · categoria: Educație · playlist: „Jafuri din România, reconstituite” · subtitrare RO `001-captions-ro.srt` · fără traduceri (proprietarul, 12:16) · ecran de final 8:29–8:37 · Unlisted
