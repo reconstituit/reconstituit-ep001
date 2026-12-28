@@ -245,7 +245,6 @@ def end2(c,t,d,T):
     a=eo(t/.4)*(1-eo(pr(t,d-.9,.9))); text(c,"RECONSTITUIT",W/2,190,96,INK,a,B,"c",9); line(c,W/2-240,220,W/2+240,220,ORG,a,4)
     rect(c,250,360,800,450,(0,0,0),.45*a); rect(c,250,360,800,450,INK,.55*a,3); text(c,"URMĂTORUL DOSAR",650,860,46,INK,a,SB,"c",3)
     circ(c,1430,585,172,(0,0,0),.45*a); circ(c,1430,585,172,ORG,a,5); text(c,"ABONEAZĂ-TE",1430,860,46,ORG,a,SB,"c",3)
-    text(c,"Voce generată cu AI · scenele de reconstituire sunt create cu AI și 3D · sursele sunt în descriere",W/2,1000,30,GREY,a,MD,"c")
 BG=dict(count62="a4_door",map1="",inv2="c7_hands",calendar="d4_keys",people="",dna="e3_lab",unknown="g8_cell",map2="",code="f3_seat",spain="",prices="f5_money",deals="f8_sacks",grid27="c7_crates",match="g7_lab",timeline="g9_archive",sentences="h2_court",six="h7_hall",money="h4_paper",grid51="c7_crates",sources="i3_desk",unk2="e9_shadow",end1="i7_end",end2="i7_end")
 BG["code"]="d4_keys"
 # ================== suprapuneri pe cadrele realiste
