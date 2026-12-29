@@ -4,8 +4,13 @@ from gradio_client import Client,handle_file
 from PIL import Image
 from clips import C,TAIL
 os.makedirs("out",exist_ok=True); c=None
+def ia(u,f):
+    for a in range(8):
+        try: return urllib.request.urlretrieve(u,f)
+        except Exception as e: print("descarc iar",e,flush=True); time.sleep(10*(a+1))
+    raise SystemExit("nu pot descărca "+u)
 for q in sys.argv[1:]:
-    k,s=q.split(":"); f=f"/tmp/{k}.jpg"; urllib.request.urlretrieve(f"https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img/{k}.jpg",f)
+    k,s=q.split(":"); f=f"/tmp/{k}.jpg"; ia(f"https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img/{k}.jpg",f)
     im=Image.open(f).convert("RGB"); w,h=im.size; nh=round(w*832/1472); im=im.crop((0,(h-nh)//2,w,(h-nh)//2+nh)) if nh<=h else im.crop(((w-round(h*1472/832))//2,0,(w+round(h*1472/832))//2,h)); im.resize((1472,832),Image.LANCZOS).save(f"/tmp/{k}.png")
     for a in range(3):
         t=time.time()
