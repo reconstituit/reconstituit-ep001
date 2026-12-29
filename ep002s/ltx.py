@@ -5,7 +5,7 @@ from PIL import Image
 from clips import C,T
 os.makedirs("out",exist_ok=True); c=None
 for k in sys.argv[1:]:
-    p,s=C[k]; urllib.request.urlretrieve(f"https://raw.githubusercontent.com/reconstituit/reconstituit-ep002/main/images/scurt/{k}.jpg",f"/tmp/{k}.jpg"); im=Image.open(f"/tmp/{k}.jpg").convert("RGB"); w,h=im.size; nw=round(h*832/1472)
+    p,s=C[k]; urllib.request.urlretrieve(f"https://raw.githubusercontent.com/reconstituit/reconstituit-ep00{1 if k[0]==chr(107) else 2}/main/images/scurt/{k}.jpg",f"/tmp/{k}.jpg"); im=Image.open(f"/tmp/{k}.jpg").convert("RGB"); w,h=im.size; nw=round(h*832/1472)
     im=im.crop(((w-nw)//2,0,(w+nw)//2,h)) if nw<=w else im.crop((0,(h-round(w*1472/832))//2,w,(h+round(w*1472/832))//2)); im.resize((832,1472),Image.LANCZOS).save(f"/tmp/{k}.png")
     for a in range(3):
         t=time.time()
