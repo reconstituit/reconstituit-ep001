@@ -16,4 +16,12 @@ b_dark="Night aerial view over the blacked out old city. The single car drives s
 c_file="The hand slides slowly over the thick grey folder and taps it once with the fingers, the lamp above swings almost imperceptibly."+IN,
 d_jet="Night airfield. The white private jet waits with its stairs down, warm cabin light glows, reflections shimmer on the wet apron, palm leaves sway in the wind, nobody appears."+IN,
 e_fighters="Night above the clouds. The four grey jets fly steadily forward in loose formation, drifting slightly up and down, clouds slide past beneath them, faint engine glow."+ST,
+e_door="Night. The man seen from behind leans out through the open doorway, turns his head sharply to the right toward the street and freezes, his shoulders rise as he breathes in, thin dust drifts in the orange light outside."+ST,
+e_dawn="Dawn in Havana. The neighbours stand on the pavement and look up in the same direction, the young woman slowly shakes her head, the older woman lowers her hand from her mouth, a light breeze moves their clothes, nobody walks away."+IN,
+f_boats="Dim workshop. The three workers slowly sand the bare boat hulls by hand with short circular movements, fine dust floats in the light of the lamp, the hulls stay unchanged on their stands."+ST,
+f_gate="The guard seen from behind stands at the closed gate, shifts his weight slightly and turns his head a little to the left, thin haze drifts over the empty shipyard, the chain and the gate stay still."+ST,
+h_malecon="The old man seen from behind sits still on the sea wall, waves break below him, his shirt moves in the wind, he lowers his head slowly and looks up again at the horizon."+ST,
+h_miami="Dawn celebration. The crowd seen from behind cheers with raised arms, clapping, confetti drifts down, the old open car rolls slowly along the street with its headlights on, palm leaves sway."+ST,
+h_protest="Morning. The large silent crowd seen from behind stands on the boulevard facing the tall concrete building, people shift their weight slightly, hair and clothes move in the sea wind, small waves on the left."+ST,
+h_hands="The raised hands stay up for a moment, one more hand rises between them, then the hands are lowered one after another, blurred tables behind."+ST,
 )
