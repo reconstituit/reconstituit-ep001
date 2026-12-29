@@ -49,4 +49,5 @@ g_crowd="Autumn evening rally. The crowd seen from behind stands facing the dist
 y_radio="Morning kitchen. The old couple seen from behind sits still and listens to the radio, steam rises from the coffee cups, the leaves of the plant move in the light breeze, the man lowers his head slowly."+ST,
 y_briefing="Government corridor. The man and the woman in dark suits seen from behind walk slowly away side by side down the long corridor at a calm pace, their arms move naturally."+ST,
 y_light="Dark Havana street before dawn. The single lit window flickers softly with candle light, thin mist drifts along the wet street, everything else stays dark and still."+IN,
+e_window="Night. A family of four stands completely still with their backs to the camera at the window: mother on the left, two children in the middle, father on the right. Nobody moves, turns or walks, all four people stay in the frame in exactly the same places and clothes. Only the lace curtain sways a little and the soft orange glow on the horizon breathes faintly."+ST,
 )
