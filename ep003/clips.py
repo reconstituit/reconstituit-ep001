@@ -68,3 +68,17 @@ x_airport="Empty tropical airport at noon. Heat shimmers above the concrete apro
 x_senate="Empty wood-panelled hearing room. Dust floats in the lamplight, light glints on the glass of water, the microphone and the empty table stay still, nobody is there."+IN,
 y_pen="Night office. The capped pen lies still on the dark desk in the lamplight, palm leaves move outside the window, nobody is there."+IN,
 )
+C.update(
+y_takeoff="Night air base. The grey jet climbs away from the camera into the dark sky, the orange afterburner glow slides over the wet runway and fades, runway lights stay steady."+ST,
+y_stealth="Dark hangar. A thin band of blue light glides slowly along the faceted nose and the canopy of the grey jet, dust floats, the aircraft stays completely still."+IN,
+y_parcel="Kitchen in daylight. The two hands slowly lift the white foam wing out of the cardboard box and hold it steady, the other parts stay in the box."+ST,
+y_miami2="Early morning at a walk-up cafe window. The older hands clink the small coffee cups together gently, coffee trembles, steam rises, the blurred people behind laugh and nod."+ST,
+y_dawnjets="Dawn on a wet apron. The two ground crew silhouettes walk slowly away from the camera along the parked jets, the jets stay completely still, puddles shimmer."+ST,
+y_vote="Committee room in winter daylight. The raised hands stay up for a moment, then one after another go slowly down, the room stays unchanged."+ST,
+y_hall="Long marble corridor at dusk. The man in the dark coat walks slowly away from the camera, his long shadow moves over the floor, the brass lamps glow steadily."+ST,
+y_clock="Old round wall clock on a marble wall. The thin second hand moves in small steady steps, the hour and minute hands stay still, soft light shifts slightly."+IN,
+y_hand="Office in daylight. The hand presses the wooden stamp firmly down on the paper, holds it for a moment and slowly lifts it a little, the papers stay in place."+ST,
+y_wait="Blue hour in Havana. The old woman seen from behind sits still on the chair on her balcony, her shoulders rise slightly as she breathes, the weak bulb above her flickers once, the sea shimmers far away."+IN,
+y_folder="Night office. The hand slowly closes the dark leather folder on the desk and rests on it, the brass lamp glows steadily."+ST,
+y_girona="Empty beach in grey morning light. Small calm waves roll in around the rusted wreck, mangrove leaves tremble, mist drifts slowly over the bay, nobody is there."+ST,
+)
