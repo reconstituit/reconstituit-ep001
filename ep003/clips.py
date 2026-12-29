@@ -45,4 +45,8 @@ d_read="Night office. The man seen from behind reads the sheet of paper under th
 g_night="Blackout. The woman seen from behind walks slowly away down the narrow dark street, the lantern swings gently in her hand, its warm light moves over the wet walls."+ST,
 d_print="Snowy dawn. The worker in the brown jacket lifts the bundle of newspapers and carries it slowly toward the hand truck, snowflakes fall, his breath is visible."+ST,
 g_flags="Windy dusk. Waves roll in and break behind the sea wall, clouds drift, the two bare flagpoles stand still."+ST,
+g_crowd="Autumn evening rally. The crowd seen from behind stands facing the distant lit stage, a few people shift their weight and nod, the blank placards sway slightly, a few leaves fall."+ST,
+y_radio="Morning kitchen. The old couple seen from behind sits still and listens to the radio, steam rises from the coffee cups, the leaves of the plant move in the light breeze, the man lowers his head slowly."+ST,
+y_briefing="Government corridor. The man and the woman in dark suits seen from behind walk slowly away side by side down the long corridor at a calm pace, their arms move naturally."+ST,
+y_light="Dark Havana street before dawn. The single lit window flickers softly with candle light, thin mist drifts along the wet street, everything else stays dark and still."+IN,
 )
