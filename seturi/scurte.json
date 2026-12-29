@@ -1,0 +1,147 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-core/renders/scurte",
+"size": [
+832,
+1472
+],
+"seed": 7300,
+"tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"s1_hala": [
+"Heavy rain falls through the broken roof of the abandoned factory hall, drops splash in the puddles, vines sway, mist drifts between the rusty pipes. Slow push-in.",
+5
+],
+"s1_lazi": [
+"The crane lowers the heavy wooden crate slowly, it sways on the cables, the docker pulls the rope and leans back to guide it. Static shot, fixed framing.",
+5
+],
+"s1_minereu": [
+"Red ore keeps pouring from the rusty bucket, rocks tumble and roll down the pile, red dust rises. Static shot, fixed framing.",
+4.5
+],
+"s1_monede": [
+"The old coin crumbles, grains break off its edge and drift away as dust in the light. Static shot, fixed framing.",
+5
+],
+"s1_stampila": [
+"The hand lifts the rubber stamp and brings it down firmly on the paper, presses, then lifts it again. Static shot, fixed framing.",
+4
+],
+"s1_steag": [
+"The torn flag waves slowly above the crowd at night, candles flicker, breath rises in the cold, heads move. Static shot, fixed framing.",
+4
+],
+"s2_bloc": [
+"Night wind moves the tree, reflections shimmer on the wet street, windows light up one after another in the block. Slow tilt up.",
+5
+],
+"s2_borcan": [
+"Old fingers dig among the screws in the jar, screws shift, the hand pulls the rusty key free and lifts it. Static shot, fixed framing.",
+4.5
+],
+"s2_ceas": [
+"Plaster dust falls softly on the clock lying on the floor, the light flickers once, the clock hands do not move. Slow push-in.",
+4.5
+],
+"s2_dumitru": [
+"The old man on the stairs lifts the rusty key a little higher, looks straight ahead and raises his eyebrows, the bulb above sways. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"s2_geam": [
+"Rain drops run down the dark window, the lace curtain breathes in the draught, a distant orange glow pulses once in the fog. Static shot, fixed framing.",
+4.5
+],
+"s2_lacat": [
+"The single bulb sways, shadows slide over the steel door and the padlock, dust floats. Slow push-in toward the padlock.",
+5
+],
+"s2_om": [
+"The man in bed turns away from the phone and pulls the blanket up over his shoulder, the phone screen goes dark, he lies still. Static shot, fixed framing.",
+5
+],
+"s2_scara": [
+"The neighbours hurry down the stairs toward the camera in slippers and blankets, calm but fast, hands on the railing. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"s2_telefon": [
+"The phone lying face down glows from below, the light pulses on the wood, the hand reaches and touches it. Static shot, fixed framing.",
+3.5
+],
+"s2_trepte": [
+"Lights go on one after another on the landings of the tall stairwell, shadows of people move high up. Slow push-in.",
+4
+],
+"s3_avion": [
+"The green island slides slowly away below, clouds drift past the airliner window, evening light moves on the frame.",
+5
+],
+"s3_lingura": [
+"The woman scrapes the empty jar with the spoon, turns it, stops and sighs. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"s3_proces": [
+"The ceiling fan turns, the hand brings the wooden gavel down on its block, once, firmly. Static shot, fixed framing.",
+4
+],
+"s4_birou": [
+"The man in the dark suit seen from behind slowly turns his head toward the window and leans back, dawn light grows, dust floats. Static shot, fixed framing.",
+5
+],
+"s4_cutie": [
+"The hand opens the cigar box, thin smoke curls in the morning light, the fingers pick a cigar. Static shot, fixed framing.",
+4
+],
+"s4_lacat": [
+"Wind moves the rusty chain and padlock against the gate, waves glitter behind, a boat rocks. Static shot, fixed framing.",
+5
+],
+"s4_om": [
+"The man in the trench coat walks away quickly along the wet evening street with boxes under his arms, the coat swings, car lights pass. Static shot, fixed framing.",
+5
+],
+"s4_penita": [
+"The fountain pen writes a flowing unreadable signature on the paper, the hand moves smoothly and lifts at the end. Static shot, fixed framing.",
+4
+],
+"s5_cade": [
+"The lights of the apartment block go out floor by floor until the whole building is dark, wind moves the tree. Static shot, fixed framing.",
+4.5
+],
+"s5_fuga": [
+"Panicked neighbours run down the dark stairs toward the camera with their bags, one stumbles and catches the railing. Handheld shake.",
+5
+],
+"s5_irina": [
+"The woman spreads her arms and shouts firmly to stop everyone, the flashlight beam shakes over her. Static shot, fixed framing.",
+4.5
+],
+"s5_liniste": [
+"The neighbours on the steps breathe out and relax, one lays a hand on the old man's shoulder, candles flicker. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"s5_lupa": [
+"The old man moves the magnifying glass over the phone, bends closer and frowns, the neighbours lean in. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"s5_telefon": [
+"On the small phone screen rows of headlights crawl over the dark bridge, the image flickers, the hand trembles. Static shot, fixed framing.",
+5
+],
+"s6_iese": [
+"The dark submarine pushes through heavy waves, water streams off its bow, searchlight beams sweep from the far ships.",
+5
+],
+"s6_radio": [
+"The radio operator turns the dial slowly and presses the headphones to his ear, the red light pulses, sweat shines on his neck. Static shot, fixed framing.",
+5
+],
+"s6_sala": [
+"The officer in the middle slowly raises his open hand to stop the others, they freeze and turn to him, the red lamp swings. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"s6_torpila": [
+"The empty red torpedo room sways slowly, chains swing, water drips from the pipes. Slow push-in.",
+4.5
+]
+}
+}
