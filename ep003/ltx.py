@@ -16,7 +16,7 @@ for q in sys.argv[1:]:
         t=time.time()
         try:
             c=c or Client("Lightricks/LTX-2.5",token=os.environ["HF_TOKEN"])
-            r=c.predict(prompt=C[k]+TAIL,image_path=handle_file(f"/tmp/{k}.png"),height=832,width=1472,duration_s=float(s),seed=4200+sum(map(ord,k)),decoder="conv",auto_len=False,randomize_seed=False,do_enhance=False,api_name="/run")
+            r=c.predict(prompt=C[k]+TAIL,image_path=handle_file(f"/tmp/{k}.png"),height=832,width=1472,duration_s=float(s),seed=4200+(77 if k in("e_window","e_fighters") else 0)+sum(map(ord,k)),decoder="conv",auto_len=False,randomize_seed=False,do_enhance=False,api_name="/run")
             v=r[0]; v=v.get("video",v.get("path")) if isinstance(v,dict) else v; v=v["path"] if isinstance(v,dict) else v; shutil.copy(v,f"out/{k}.mp4"); print(k,s,round(time.time()-t,1),r[2:],flush=True); break
         except Exception as e:
             m=str(e); print(k,"ERR",m[:400],flush=True)

@@ -37,7 +37,6 @@ d_guard="Grey stormy afternoon. The eight soldiers seen from behind stand still 
 d_storm="Storm over an empty seafront. Dark clouds roll slowly over the sea, one distant flash of lightning, a wave breaks over the wall and white spray rises, the street lamp glows on the wet road."+ST,
 d_xmas="Snowy evening on a city street. The young woman with the gift walks slowly past the lit shop window, snowflakes fall gently, the people behind her keep walking, lights shimmer."+ST,
 d_podium="Hearing room. The grey-haired man seen from behind speaks at the lectern, his head moves slightly, his right hand lifts a little from the lectern and rests again, the blurred audience listens."+ST,
-e_window="Night. The family seen from behind stands still at the window, the father pulls the boy slightly closer, the curtain moves in the air, the distant orange glow over the rooftops stays calm and soft."+ST,
 g_mural="Morning street. The boy rides his bicycle slowly along the wall from left to right, the wheels turn, the painted wall stays unchanged."+ST,
 x_tourists="Hot airport hall. The tourists seen from behind wait in the queue, shift their weight, one fans herself with a hand, a suitcase is rolled a small step forward."+ST,
 x_hobby="Hobby shop. The man seen from behind holds the white foam wing up with both hands and slowly tilts it to look at it, the shelves stay unchanged."+ST,
