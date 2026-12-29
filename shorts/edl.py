@@ -34,5 +34,16 @@ TIKTOK=dict(name="tiktok_cumparatorul",speed=1.08,head=("S-A DAT DREPT","TRAFICA
 ("i2",2,14,"Din documentele pe care le-am găsit, numărăm 51 recuperate. Din 62.",[("h3_attic",.55,1.0,1.1,1.2),("c8_mags",.45,1.1,1.0,1.0)],{"big":("51 / 62","RECUPERATE","51")}),
 ("i6",0,11,"Și, poate, undeva, 11 arme pe care nu le mai caută nimeni.",[("i6_shed",.55,1.0,1.1,1.0),("i6_buried",.78,1.12,1.0,1.1)],{"end":1}),
 ])
+# „Fochistul”: varianta fără nicio armă în imagine, voce sau text (TikTok a respins „cumpărătorul”, 29 dec 2026). Clipuri native verticale: <assets>/sclips
+FOCHIST=dict(name="fochistul",speed=1.08,head=("10 LUNI ÎNCHIS","PENTRU UN FURT NEFĂCUT"),end=("EPISODUL COMPLET","PE YOUTUBE: RECONSTITUIT"),seg=[
+("k1",0,99,"A stat zece luni închis pentru un furt pe care nu-l făcuse. Iar urma hoților era deja la dosar.",[("n:k_cell",.5,1.0,1.10,1.0),("n:k_cell",.5,1.45,1.6,1.0,"pentru",2.0),("n:k_lab",.5,1.0,1.1,1.0,"Iar")],{}),
+("k2",0,99,"Era fochistul unei unități militare. Omul de la cazane. Într-o noapte de ianuarie, cineva golește depozitul.",[("n:k_fire",.5,1.0,1.08,1.0),("n:k_fire",.5,1.4,1.55,1.0,"Omul",1.8),("n:k_depot",.5,1.0,1.12,1.0,"Într-o")],{"tag":"IANUARIE 2009 · CIOROGÂRLA"}),
+("e1",0,13,"Procurorii cred că numai cineva familiarizat cu locul putea să umble așa la sigiliu.",[("n:k_seal",.5,1.0,1.12,1.0),("n:k_seal",.5,1.5,1.65,1.0,"putea",2.2)],{}),
+("e6",9,20,"Întreba mereu ce mănâncă copiii lui. Răspunsul era același: margarină pe pâine.",[("n:k_phone",.5,1.0,1.1,1.0),("n:k_bread",.5,1.0,1.1,1.0,"Răspunsul")],{"note":"Așa a povestit el, ani mai târziu, la televizor."}),
+("k3",0,99,"Aproape un an mai târziu, poliția prinde alți oameni. Iar urmele se potrivesc.",[("n:k_arrest",.5,1.0,1.1,1.0),("n:k_lab",.5,1.4,1.6,1.0,"Iar",1.8)],{}),
+("h2",0,15,"Ianuarie 2011. Un tribunal militar îi condamnă pe cei trei pentru furt. 15 ani. 14. 14.",[("n:k_court",.5,1.0,1.06,1.0),("n:k_court",.5,1.3,1.45,1.0,"15",2.6)],{"big":("15 ANI","PENTRU FURT","15")}),
+("h4",0,14,"Abia în septembrie, judecătorii militari îi achită definitiv pe cei trei de acuzația de furt.",[("n:k_exit",.5,1.0,1.08,1.0)],{"note":"Au rămas condamnări pentru călcarea consemnului."}),
+("i1",0,15,"Fochistul a dat statul în judecată. A cerut 500.000 de euro. A primit zece mii.",[("n:k_cold",.5,1.0,1.08,1.0),("n:k_money",.5,1.0,1.12,1.0,"A")],{"end":1}),
+])
 ALL=(SHORT,TIKTOK)
 IDS=sorted({(p[0],-1 if isinstance(p[1],tuple) else p[1]) for v in ALL for s in v["seg"] for p in s[4] if not p[0].startswith("v:")})
