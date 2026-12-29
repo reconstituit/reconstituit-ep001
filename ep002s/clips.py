@@ -27,4 +27,6 @@ k_court=("The three men seen from behind stand still in front of the judges' ben
 k_exit=("The three men seen from behind walk slowly out through the tall doors into the blinding sunlight, their long shadows stretch back over the floor.",5.0),
 k_money=("The rough hands slowly close the thin envelope and lay it down on the table, then rest beside it.",4.0),
 k_cold=("Dust drifts through the ray of light in the cold boiler room, the jacket on the chair moves barely in the draught, nobody is there. Very slow push-in.",3.6),
+v_mec=("Inside the cab of a moving locomotive, the railway tracks, sleepers, wires and poles outside the windscreen rush fast toward the camera and pass on both sides, the cab vibrates and shakes, the gauge needles tremble, the driver seen from behind sways with the train and turns the controller wheel slightly with his hand.",4.2),
+v_gend=("Seen from inside a moving freight wagon, the wheat field and the trees outside the open door slide quickly from right to left as the train rolls, the wagon rocks and shakes, the two men seen from behind sway together with the train, dust drifts in the light.",4.0),
 )
