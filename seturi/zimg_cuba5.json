@@ -1,0 +1,26 @@
+{
+"stil": "Extremely photorealistic cinematic period film still, anamorphic 35mm, one strong light source, deep shadows, atmospheric haze, correct human anatomy and hands, no readable text, no logos, no watermark.",
+"variante": 2,
+"img": {
+"v5_radio": [
+"A dark kitchen in a Romanian flat at first light, an old battery radio glowing on the table beside a steaming cup, nobody in the room.",
+"9:16"
+],
+"v6_mare": [
+"Endless calm ocean at dawn seen from low above the water, the last ring of ripples where a submarine disappeared, golden light.",
+"9:16"
+],
+"v5_balcon": [
+"A man in a tracksuit on a small apartment balcony at night, seen from behind, laughing at the bright phone in his hand, city block windows behind him, no readable screen.",
+"9:16"
+],
+"v6_punte": [
+"October 1962, the wet stern deck of a grey American warship at dusk, two sailors in life vests seen from behind watch the empty sea from the rail, white wake, no numbers.",
+"9:16"
+],
+"n_sovietici": [
+"1962: a line of young fair-haired blond Russian men with short hair and pale necks, in plain checked shirts with rolled sleeves, carrying canvas duffel bags, seen strictly from behind walking down the gangway of a white passenger ship into a tropical Cuban port, wooden crates and old trucks on the quay, hard sun.",
+"16:9"
+]
+}
+}
