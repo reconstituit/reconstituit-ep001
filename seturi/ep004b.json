@@ -1,0 +1,62 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep004/renders/img",
+"size": [
+1472,
+832
+],
+"tail": "Extremely realistic documentary film footage, 35mm, natural physics and weight, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"c08_masa": [
+"The empty meeting room at night, city lights flicker behind the windows, the lamp light trembles slightly on the polished table, a sheet of paper lifts at the corner in the draught. Slow push-in.",
+5
+],
+"d05_balcon": [
+"The young man seen from behind films the dark sky with his phone, he slowly moves the phone sideways, curtains move in the draught. Static shot, fixed framing.",
+4
+],
+"d06_borcan2": [
+"The old man pours screws out of the jar onto the table, they bounce and spread, his other hand searches among them. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"e07_metrou": [
+"Families sit on blankets on the metro platform, a mother strokes a child's hair, a dog lifts its head, chandeliers shimmer. Static shot, fixed framing.",
+5
+],
+"f02_coada": [
+"The queue of cars moves forward slowly, people with fuel cans step ahead, exhaust and breath steam in the cold, wet snow falls. Static shot, fixed framing.",
+5
+],
+"f03_baxuri": [
+"The young man takes the last two packs of water from the shelf and lifts them. Mouths stay closed. Static shot, fixed framing.",
+4
+],
+"f03_raft": [
+"The woman with the child on her hip looks along the empty shelf, the child turns its head slowly, a neon light flickers. Static shot, fixed framing.",
+4
+],
+"f06_card": [
+"The hand taps the blank card on the terminal, the green light turns on, the hand lifts away. Static shot, fixed framing.",
+4
+],
+"f08_da": [
+"The young man hands the pack of water to the woman, she takes it, they look at each other, the child looks up. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"g01_palat": [
+"The man in the suit walks quickly away along the red carpet, lights reflect on the marble floor. Static shot, fixed framing.",
+5
+],
+"g04_carte": [
+"The finger slides slowly under a line of the open book, then stops, the lamp chain swings slightly. Static shot, fixed framing.",
+5
+],
+"h01_usa": [
+"The young man leans to the peephole, listens, his hand tightens slowly on the door handle. Mouths stay closed. Static shot, fixed framing.",
+5
+],
+"j02_apa": [
+"The young man climbs the stairs toward the camera carrying two heavy water bottles, step by step, water sloshes. Mouths stay closed.",
+4.5
+]
+}
+}
