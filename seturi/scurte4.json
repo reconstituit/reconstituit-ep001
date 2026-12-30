@@ -1,0 +1,15 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-core/renders/scurte",
+ "size": [
+  832,
+  1472
+ ],
+ "seed": 9911,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "s4_birou": [
+   "Seen strictly from behind: the man in the dark suit sits completely still, his head stays facing away from the camera for the whole shot, only the dawn light slowly brightens on the window and thin smoke and dust drift past him. Static shot, fixed framing.",
+   5
+  ]
+ }
+}
