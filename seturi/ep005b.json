@@ -1,0 +1,23 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 5200,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "g03_ploaie": [
+   "Rain streams down the windscreen, the pilot holds the control yoke and corrects it slightly, the cockpit shakes, green fields slide slowly past far outside. Static shot, fixed framing.",
+   5
+  ],
+  "e03_brate": [
+   "The cabin vibrates, the woman rocks the toddler gently, sunbeams with dust shift over them, blurred fields pass outside the round windows. Static shot, fixed framing.",
+   5
+  ],
+  "f07_geam": [
+   "The small hands stay pressed on the window glass and tremble, fields and a road rush past outside. Static shot, fixed framing.",
+   5
+  ]
+ }
+}

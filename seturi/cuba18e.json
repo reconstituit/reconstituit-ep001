@@ -1,0 +1,23 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9400,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "c09_01": [
+   "The people seen from behind wave their small bouquets in the wind, drizzle falls on the wet apron, the parked aircraft stands completely still with motionless propellers. Static shot, fixed framing.",
+   5
+  ],
+  "c09_03": [
+   "The white-gloved hands slowly tilt the open medal box, the gold star catches the light, the ribbon sways. Static shot, fixed framing.",
+   5
+  ],
+  "c12_01": [
+   "Both hands sign the paper with small careful strokes, then lift their pens. Static shot, fixed framing.",
+   5
+  ]
+ }
+}
