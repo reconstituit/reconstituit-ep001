@@ -1,0 +1,43 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9100,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"c08_01": [
+"The man in the airliner seat turns his head slowly toward the window, the tea trembles in the glass with the engine vibration, clouds pass outside. Static shot, fixed framing.",
+5
+],
+"c08_04": [
+"The black telephone on the desk rings, its receiver trembles, the lamp light flickers slightly, frost glitters on the window. Static shot, fixed framing.",
+4.5
+],
+"c08_05": [
+"The army trucks drive out of the gate one after another in the fog, headlights sweep over the wet road, the officer stands still, leaves fall. Static shot, fixed framing.",
+5
+],
+"c08_08": [
+"The two silhouettes talk quietly, one leans closer, the other nods slowly, the light over the skyline shifts. Static shot, fixed framing.",
+5
+],
+"c08_12": [
+"The railwayman pulls the heavy lever, the rails of the switch slide over with a jolt, the red signal blinks, drizzle falls. Static shot, fixed framing.",
+5
+],
+"c10_02": [
+"The mechanic walks away along the quay with his tool boxes, the cargo ship's crane turns, water glitters. Static shot, fixed framing.",
+5
+],
+"c10_05": [
+"The black car scrapes along the orange metal body, sparks shower backwards, the street slides past blurred.",
+3.5
+],
+"c11_08": [
+"The hand lifts the rubber stamp and presses it down firmly on the paper, then lifts it again, snow falls outside the window. Static shot, fixed framing.",
+4.5
+]
+}
+}
