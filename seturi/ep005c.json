@@ -1,0 +1,107 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 5300,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "h04_copil": [
+   "The boy points and turns his head following the biplane, which glides to the right with a spinning propeller, leaves sway. Static shot, fixed framing.",
+   5
+  ],
+  "h05_zero": [
+   "The fuel needle drops slowly to the bottom of the scale and trembles, the pilot's hands correct the yoke, light flickers. Static shot, fixed framing.",
+   5
+  ],
+  "h07_sat": [
+   "The villagers seen from behind lift their heads and look up at the sky, one steps forward, mist drifts over the hill. Static shot, fixed framing.",
+   5
+  ],
+  "h11_fermier": [
+   "The farmers run through the corn toward the stopped biplane, corn leaves shake, the propeller stands still. Static shot, fixed framing.",
+   5
+  ],
+  "h12_usa": [
+   "The man leans out of the open aircraft door and gestures outward, grass moves in the wind outside. Static shot, fixed framing.",
+   5
+  ],
+  "h14_coboara": [
+   "People climb down from the aircraft and walk along the corn field, the propeller stands still, corn sways. Static shot, fixed framing.",
+   5
+  ],
+  "h15_han": [
+   "The children eat soup at the table, steam rises, a waitress passes in the background. Static shot, fixed framing.",
+   5
+  ],
+  "h15_sticla": [
+   "The people pass the bottle from hand to hand and pat each other on the shoulder, corn sways. Static shot, fixed framing.",
+   5
+  ],
+  "h17_libertate": [
+   "The young man stands and looks at the parked biplane, wind moves his hair and the corn, the propeller stands still. Static shot, fixed framing.",
+   5
+  ],
+  "h18_cabina": [
+   "The man in the lit phone booth talks and lowers his head, rain drops fall, light reflects on the wet street. Static shot, fixed framing.",
+   5
+  ],
+  "i01_stampila": [
+   "The fist lifts the rubber stamp and brings it down once on the file, dust jumps. Static shot, fixed framing.",
+   5
+  ],
+  "i02_mapa": [
+   "One hand passes the leather folder to the other hand, which pulls it closer. Static shot, fixed framing.",
+   5
+  ],
+  "i04_tribunal": [
+   "The man standing before the court shifts his weight, a judge turns a page, curtains move. Static shot, fixed framing.",
+   5
+  ],
+  "i05_inapoi": [
+   "The hand pushes the leather folder back across the table and lets go. Static shot, fixed framing.",
+   5
+  ],
+  "i06_scaune": [
+   "Cold light moves slowly over the empty chairs, the figure at the lectern turns a page. Static shot, fixed framing.",
+   5
+  ],
+  "i07_poze": [
+   "The gloved hand drops the photographs one by one into the cardboard box. Static shot, fixed framing.",
+   5
+  ],
+  "i08_plic": [
+   "Steam rises from the kettle, the tweezers slowly lift the flap of the envelope. Static shot, fixed framing.",
+   5
+  ],
+  "i09_scaun": [
+   "The woman sits still at the set table, her head slowly sinks onto her hand, the curtain moves. Static shot, fixed framing.",
+   5
+  ],
+  "j01_australia": [
+   "The aircraft wing trembles slightly, sunlight glitters on the sea, the coastline slides past. Static shot, fixed framing.",
+   5
+  ],
+  "j02_lan": [
+   "The yellow crop duster flies low over the wheat from right to left, spraying a white mist, wheat ripples. Static shot, fixed framing.",
+   5
+  ],
+  "j03_iarba": [
+   "Wind moves the long grass, the cap on the fence post stays still, clouds drift, the light fades. Static shot, fixed framing.",
+   5
+  ],
+  "j06_imping": [
+   "The crowd leans in and pushes the aircraft, it rolls forward a little, the propeller stands still. Static shot, fixed framing.",
+   5
+  ],
+  "j07_gol": [
+   "The empty cabin vibrates softly, light slides over the empty seats, the little toy horse on the floor rocks. Static shot, fixed framing.",
+   5
+  ],
+  "j08_vama": [
+   "The border barrier is raised, the cars drive through without stopping, the two flags wave. Static shot, fixed framing.",
+   5
+  ]
+ }
+}
