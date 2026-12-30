@@ -1,0 +1,143 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 5100,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "a02_urca": [
+   "The family steps forward one after another and climbs into the aircraft, dresses and grass move in the wind, the propeller stands still. Static shot, fixed framing.",
+   5
+  ],
+  "a03_mana": [
+   "The strong hand pulls the little girl up into the doorway, she climbs in, her braid swings. Static shot, fixed framing.",
+   5
+  ],
+  "a06_masini": [
+   "Morning mist drifts slowly across the grass around the two empty parked cars, leaves tremble, the sun rises a little. Static shot, fixed framing.",
+   5
+  ],
+  "a07_receptor": [
+   "The hand slowly lowers the telephone receiver onto the cradle, dust floats in the lamp light. Static shot, fixed framing.",
+   5
+  ],
+  "b01_pilot": [
+   "The man seen from behind runs his palm along the wing of the parked aircraft, wind moves his shirt, the propeller stands still. Static shot, fixed framing.",
+   5
+  ],
+  "b04_masa": [
+   "The family leans in over the table and whispers, a hand sets a cup down, steam rises. Static shot, fixed framing.",
+   5
+  ],
+  "b05_granita": [
+   "The searchlight beam sweeps slowly over the fence and the ploughed strip, the guard turns his head, fog drifts. Static shot, fixed framing.",
+   5
+  ],
+  "b06_cana": [
+   "The man lowers the enamel cup slowly to the table, the people in the blurred background talk quietly. Static shot, fixed framing.",
+   5
+  ],
+  "b07_maini": [
+   "The hands stacked together on the table press down firmly, then pull apart one by one. Static shot, fixed framing.",
+   5
+  ],
+  "b09_calendar": [
+   "The woman lifts the calendar page and tears it off slowly, the curtain moves. Static shot, fixed framing.",
+   5
+  ],
+  "b10_perdea": [
+   "The curtain in the only lit window moves, a shadow passes behind it, leaves sway. Static shot, fixed framing.",
+   5
+  ],
+  "c01_ac": [
+   "The needle of the fuel gauge trembles with engine vibration and drops slowly, sunlight flickers over the glass. Static shot, fixed framing.",
+   5
+  ],
+  "c02_butoaie": [
+   "The man tilts the hose and fuel runs into the barrel, dust floats in the light from the door. Static shot, fixed framing.",
+   5
+  ],
+  "c03_registru": [
+   "The hand closes the heavy register slowly and rests on it. Static shot, fixed framing.",
+   5
+  ],
+  "c04_furtun": [
+   "Fuel pours steadily from the nozzle into the filler opening of the wing, the gloved hands hold it firmly. Static shot, fixed framing.",
+   5
+  ],
+  "c05_becuri": [
+   "The woman in the distance walks away along the dark lane, one of the lit windows flickers, leaves move. Static shot, fixed framing.",
+   5
+  ],
+  "c06_genti": [
+   "The hand picks up the little white shoe and puts it gently into the open suitcase. Static shot, fixed framing.",
+   5
+  ],
+  "c07_cheie": [
+   "The woman turns the key, takes it out and stops for a moment with her hand on the door. Static shot, fixed framing.",
+   5
+  ],
+  "d01_disc": [
+   "The finger turns the rotary dial and the dial spins back. Static shot, fixed framing.",
+   5
+  ],
+  "d02_umbra": [
+   "The shadow of the man on the telephone on the wall shifts and lowers its head, dust floats in the sunlight. Static shot, fixed framing.",
+   5
+  ],
+  "d03_coridor": [
+   "The man walks away down the long corridor, his reflection moves on the polished floor, a lamp flickers. Static shot, fixed framing.",
+   5
+  ],
+  "d04_birou": [
+   "The officer seen from behind listens on the telephone, taps a pencil on the paper, the curtain breathes. Static shot, fixed framing.",
+   5
+  ],
+  "d05_furca": [
+   "The telephone lies off the hook, smoke rises from the ashtray, the curtain light shifts slowly. Static shot, fixed framing.",
+   5
+  ],
+  "d06_faruri": [
+   "People hurry from the car toward the parked aircraft in the dusk, the tail light glows, grass moves, the propeller stands still. Static shot, fixed framing.",
+   5
+  ],
+  "d08_dosar": [
+   "The hands turn a page of the old file slowly, dust rises in the lamp light. Static shot, fixed framing.",
+   5
+  ],
+  "e02_interior": [
+   "The whole cabin shakes with engine vibration, the passengers sway and hold on, sunlight slides across the floor. Static shot, fixed framing.",
+   5
+  ],
+  "f05_binoclu": [
+   "The officer follows the distant biplane with his binoculars, turning slowly, the grass moves in the wind. Static shot, fixed framing.",
+   5
+  ],
+  "f06_camp": [
+   "The villagers wave their arms, the biplane glides steadily to the right with a spinning propeller, straw moves in the wind. Static shot, fixed framing.",
+   5
+  ],
+  "g01_miros": [
+   "The cabin vibrates, the woman holds the child closer and strokes his back, haze drifts through the light. Static shot, fixed framing.",
+   5
+  ],
+  "g05_harta": [
+   "The finger follows a road on the torn map, the paper trembles with engine vibration. Static shot, fixed framing.",
+   5
+  ],
+  "g06_deal": [
+   "The pilot pulls the control yoke toward him, the wooded hill slides down past the windscreen, the cockpit shakes. Static shot, fixed framing.",
+   5
+  ],
+  "g07_elicopter": [
+   "The helicopter hovers and moves slowly closer, both rotors spinning fast, ripples spread over the lake. Static shot, fixed framing.",
+   5
+  ],
+  "h02_dealuri": [
+   "Warm evening light moves over the village roofs, thin smoke rises from a chimney, birds cross the sky. Static shot, fixed framing.",
+   5
+  ]
+ }
+}
