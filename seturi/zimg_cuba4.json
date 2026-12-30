@@ -1,0 +1,193 @@
+{
+"stil": "Photorealistic cinematic period film still, anamorphic 35mm look, one strong light source, deep shadows, atmospheric haze, correct human anatomy and hands, physically correct objects, no readable text, no logos, no watermark, 16:9.",
+"img": {
+"n_lazi_nor": [
+"Rotting wooden shipping crates half swallowed by wet red mud, ferns and vines inside the collapsed hall of an abandoned tropical nickel plant, one crate broken open with rusted machine parts inside, shafts of pale light.",
+"16:9"
+],
+"n_larg": [
+"Aerial view very low over dark blue open strait at dawn, a tiny white sailing boat alone in the middle, a faint line of low coast on the far horizon.",
+"16:9"
+],
+"n_tarm": [
+"View over the worn wooden rail and ropes of a 1492 sailing ship toward an untouched tropical green coast with a white beach and palms, early morning haze, no people.",
+"16:9"
+],
+"n_bonete": [
+"Dawn after a disaster in an 1898 harbour, several plain white round sailor caps floating on dark oily water among splintered planks, thin smoke low over the surface, very restrained and mournful.",
+"16:9"
+],
+"n_epava": [
+"Grey morning in Havana harbour 1898, the twisted wreck of a white steel warship rising from shallow water, one tilted mast and a crumpled funnel, two small rowing boats far away, low colonial buildings behind in haze.",
+"16:9"
+],
+"n_port1900": [
+"The narrow entrance of Havana harbour around 1900 at dusk, stone fortress with a lighthouse on the rock, two steamships with tall thin funnels passing below, calm dark water.",
+"16:9"
+],
+"n_cadillac": [
+"Low angle on the chrome grille and headlights of a glossy 1950s American convertible gliding along the Havana seafront at night, neon reflections sliding over black paint, no badges, no licence plate.",
+"16:9"
+],
+"n_urna": [
+"A plain wooden ballot box closed with a rusty chain and padlock standing on a table in a big empty dusty hall with stacked chairs, single shaft of light, 1950s.",
+"16:9"
+],
+"n_afise": [
+"1952 Havana street wall with layers of torn faded election posters with no readable text and scratched-out portraits, the long shadow of a soldier with a rifle falling across the wall, low sun.",
+"16:9"
+],
+"n_prova": [
+"Close view of the white wooden bow of a small 1940s motor yacht cutting through black river water at night in heavy rain, all lights off, jungle river bank behind.",
+"16:9"
+],
+"n_naufragiu": [
+"A white wooden 1940s motor yacht run aground and tilted to one side among mangrove roots and mud at first light, abandoned, ropes hanging, no people.",
+"16:9"
+],
+"n_santier_seara": [
+"Wide view across Havana bay to a naval shipyard at dusk, a dark hammerhead crane and dry dock silhouettes against a violet sky, a few yellow work lamps reflected in the water.",
+"16:9"
+],
+"n_b26": [
+"A row of grey twin-engine 1940s bombers without markings standing idle on a dirt jungle airstrip at dawn, propellers still, canvas covers on the engines, ground fog.",
+"16:9"
+],
+"n_marea": [
+"Endless calm night ocean under a half moon, nothing on the surface, faint mist on the horizon, unsettling emptiness.",
+"16:9"
+],
+"n_distrugator": [
+"October 1962, a grey American destroyer without readable number cutting through a dark stormy sea at night, its white searchlight sweeping the empty waves, spray over the bow.",
+"16:9"
+],
+"n_veteran": [
+"A modest Soviet kitchen table by a window with winter light, an old navy officer's cap, a few medals on a folded cloth and a glass of tea in a metal holder, nobody in the room.",
+"16:9"
+],
+"n_rachete_vapor": [
+"1962, a Soviet cargo ship seen from above leaving a tropical port, long cylinders covered with tarpaulin tied on the open deck, white wake, no readable name.",
+"16:9"
+],
+"n_turcia": [
+"1962, a white medium-range missile standing upright on a launch pad on a dry Anatolian plateau at sunrise, distant snow mountains, fence and a guard hut, no markings.",
+"16:9"
+],
+"n_vapor_ro": [
+"Romanian Black Sea port in winter 1980, a cargo ship at the quay under snowfall, big wooden crates and covered vehicles waiting in rows, harbour cranes, grey sea.",
+"16:9"
+],
+"n_schelet": [
+"Unfinished industrial hall in 1991, huge new machines still wrapped in milky plastic sheets, bare concrete columns, silence, light from missing roof panels.",
+"16:9"
+],
+"n_raft": [
+"Empty wooden shelves of a poor 1990s bakery with only a few crumbs and one paper bag, dim window light, no people.",
+"16:9"
+],
+"n_guvern95": [
+"A large grey government building in Bucharest on a snowy evening in February 1995, a few boxy Romanian saloon cars covered with snow, lit windows on one floor, no readable signs.",
+"16:9"
+],
+"n_tambur": [
+"A harbour crane lowers a huge new grey industrial drum strapped with cables into the hold of a rusty cargo ship, snow flurries, winter port, small workers with helmets far away.",
+"16:9"
+],
+"n_vestiar": [
+"Abandoned plant locker room, a row of dusty white work helmets hanging on hooks, open metal lockers, cobwebs, one bench, warm tropical light through a dirty window.",
+"16:9"
+],
+"n_vagon": [
+"A long line of empty open railway wagons waiting on weed-covered tracks at a grey harbour, nothing to load, seagulls, overcast sky.",
+"16:9"
+],
+"n_dosar95": [
+"An old beige cardboard folder tied with string on a ministry desk in Bucharest, 1990s, metal lamp, rubber stamps, frost on the window, blank cover.",
+"16:9"
+],
+"n_calendar": [
+"A thick tear-off wall calendar with blank blurred pages in a dusty office, loose pages falling to the floor, low light.",
+"16:9"
+],
+"n_masina_calcul": [
+"A heavy 1970s electric accounting machine printing on a long paper roll that curls onto the floor of a dim office, blurred unreadable digits.",
+"16:9"
+],
+"n_scaun": [
+"An empty leather chair behind a wide desk in a Havana ministry, a blank name plate and a closed fountain pen in front of it, light through wooden shutters.",
+"16:9"
+],
+"n_seif": [
+"The open door of an old bank vault, inside only empty steel shelves and dust, cold light.",
+"16:9"
+],
+"n_petrol": [
+"Oil pump jacks and derricks standing in the shallow water of a Venezuelan lake at sunset, calm orange water, pelicans.",
+"16:9"
+],
+"n_usa_trantita": [
+"A massive old wooden double door with iron nails almost closed, one last blade of light through the gap, dust in the air, dark hall.",
+"16:9"
+],
+"n_sacosa": [
+"1980s Romanian apartment block entrance in winter, two empty glass milk bottles and an empty net shopping bag on a snowy concrete step, blue morning light.",
+"16:9"
+],
+"n_malecon_auto": [
+"A turquoise 1950s American car driving along the Havana seafront in bright daylight, waves breaking over the wall, seen from the side, dry windscreen, no licence plate, no wipers moving.",
+"16:9"
+],
+"n_motor": [
+"An old car engine on a workbench rebuilt from mismatched parts, a small diesel block with hand-made brackets and wire, oily tools, workshop lamp.",
+"16:9"
+],
+"n_rom": [
+"A dim Havana cellar with oak barrels, plain rum bottles without labels and open sacks of raw sugar, one bulb, dust.",
+"16:9"
+],
+"n_plaja94": [
+"1994, empty Cuban beach at sunrise after people left, a broken raft of planks and inner tubes, one shoe and drag marks in the sand leading to the water.",
+"16:9"
+],
+"n_turn_ny": [
+"A tall glass and marble international headquarters tower on the river in New York in winter dusk seen from below, a long row of flagpoles with blurred colourful flags in the wind.",
+"16:9"
+],
+"n_cabine": [
+"A row of empty interpreters' booths above a dark conference hall, the last lit window, headphones left on the desk.",
+"16:9"
+],
+"n_hala_geam": [
+"View through a broken dusty window into a dark shipyard hall, unclear covered shapes under grey tarpaulins, a thin beam of light, impossible to identify what is inside.",
+"16:9"
+],
+"n_memorial": [
+"Two tall white stone columns of a seaside monument at dusk on a Havana avenue, waves breaking on the wall beyond, empty street, no statue, no text.",
+"16:9"
+],
+"n_santier_ars": [
+"Grey morning after a fire at a small naval shipyard, a burnt roofless hall with bent steel beams, puddles, one still crane, thin smoke, nobody there.",
+"16:9"
+],
+"n_macheta": [
+"A dusty scale model of a small white wooden yacht in a glass museum case, reflections of a grey window, dark room.",
+"16:9"
+],
+"n_mina_tacuta": [
+"A silent open-pit nickel mine with red earth, one big rusty excavator with its bucket on the ground, weeds growing around the tracks, empty road.",
+"16:9"
+],
+"n_banda": [
+"A stopped industrial conveyor belt covered in red dust running into a dark processing hall, spider webs, still rollers.",
+"16:9"
+],
+"n_butoaie": [
+"Empty overturned fuel drums and a dry hose on cracked red soil beside a dead diesel generator, midday heat.",
+"16:9"
+],
+"n_cenusa": [
+"A harbour quay in Havana at first light covered with a thin layer of grey ash, footprints, a blackened shed far behind, calm bay.",
+"16:9"
+]
+}
+}
