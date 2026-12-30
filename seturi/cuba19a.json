@@ -1,0 +1,159 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9300,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"n_b26": [
+"Ground fog creeps under the wings, a canvas cover flaps.",
+5
+],
+"n_banda": [
+"Dust trickles off the belt, a cobweb trembles.",
+5
+],
+"n_butoaie": [
+"The hose end drips once, heat haze trembles over the soil.",
+5
+],
+"n_cadillac": [
+"The car rolls slowly past the camera, neon reflections slide along the chrome.",
+5
+],
+"n_calendar": [
+"Pages tear off and fall one after another.",
+5
+],
+"n_distrugator": [
+"The searchlight sweeps over the waves, the ship pitches, spray bursts over the bow.",
+5
+],
+"n_dosar95": [
+"Lamp light flickers softly, snow falls outside the frosted window.",
+5
+],
+"n_guvern95": [
+"Snow falls thickly, one window light goes out.",
+5
+],
+"n_hala_geam": [
+"The thin beam of light crawls over the tarpaulins, dust floats.",
+5
+],
+"n_larg": [
+"The small boat rocks forward, long waves roll, light glitters on the water.",
+5
+],
+"n_lazi_nor": [
+"Water drips from the roof, leaves tremble, mist drifts slowly through the light shafts.",
+5
+],
+"n_malecon_auto": [
+"The car drives past, a wave breaks over the wall behind it.",
+5
+],
+"n_marea": [
+"The black water heaves slowly, moonlight ripples.",
+5
+],
+"n_masina_calcul": [
+"The machine prints, the paper roll curls and grows on the floor.",
+5
+],
+"n_mina_tacuta": [
+"Weeds bend in the wind, red dust drifts across the pit.",
+5
+],
+"n_motor": [
+"Oil drips, the lamp swings gently, light moves over the metal.",
+5
+],
+"n_petrol": [
+"The pump jacks nod up and down, ripples spread.",
+5
+],
+"n_port1900": [
+"The steamships move slowly, smoke trails from the funnels, the lighthouse lamp turns.",
+5
+],
+"n_prova": [
+"The bow pushes through the water, rain hammers the surface, the bank slides past.",
+5
+],
+"n_rachete_vapor": [
+"The ship moves away, the tarpaulins ripple, the wake spreads.",
+5
+],
+"n_raft": [
+"Flour dust floats, a shutter's shadow moves over the empty shelves.",
+5
+],
+"n_rom": [
+"Rum drips from a tap into a glass, light shimmers through the bottles.",
+5
+],
+"n_sacosa": [
+"Snowflakes land on the bottles, the net bag moves in the wind.",
+5
+],
+"n_santier_ars": [
+"Thin smoke rises, water drips from the beams.",
+5
+],
+"n_santier_seara": [
+"Work lamps flicker, the crane jib turns slowly, ripples cross the reflections.",
+5
+],
+"n_scaun": [
+"Shutter light moves slowly over the empty chair, dust floats.",
+5
+],
+"n_schelet": [
+"The plastic sheets breathe in the draught, dust drifts.",
+5
+],
+"n_seif": [
+"The heavy door swings slowly, dust drifts over the empty shelves.",
+5
+],
+"n_tambur": [
+"The drum descends slowly, cables sway, snow flies.",
+5
+],
+"n_tarm": [
+"The ship sways gently, ropes swing, waves roll toward the beach.",
+5
+],
+"n_turcia": [
+"Cold vapour drifts around the missile, grass moves in the wind.",
+5
+],
+"n_turn_ny": [
+"The flags ripple, clouds slide over the glass facade.",
+5
+],
+"n_urna": [
+"Dust floats through the light shaft, the chain sways slightly.",
+5
+],
+"n_vagon": [
+"Weeds bend in the wind, gulls take off from the wagon edge.",
+5
+],
+"n_vapor_ro": [
+"Snow falls, a crane swings a crate over the deck, steam rises.",
+5
+],
+"n_vestiar": [
+"Dust floats, one helmet sways slightly on its hook.",
+5
+],
+"n_veteran": [
+"Steam rises from the tea, snow falls outside the window.",
+5
+]
+}
+}
