@@ -1,0 +1,195 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9300,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"n_afaceri": [
+"The hand slides the folder across the table, cigar smoke drifts through the light.",
+5
+],
+"n_ambalare": [
+"The workers hammer the planks, breath steams, snow falls outside.",
+5
+],
+"n_atelier": [
+"He takes a spanner from the wall, the fan turns, dust floats in the light.",
+5
+],
+"n_audit": [
+"The hand puts the heavy report down, pages settle, city lights twinkle.",
+5
+],
+"n_bancnote": [
+"The hand sweeps the notes away, they flutter over the edge.",
+5
+],
+"n_barbi": [
+"The men breathe and shift, the horizon rises and falls, blankets move in the wind.",
+5
+],
+"n_bucuresti62": [
+"People walk away calmly, the tram rolls past, wet leaves blow over the stones.",
+5
+],
+"n_cabina": [
+"The lantern swings, the crowded men sway with the boat.",
+5
+],
+"n_cartela": [
+"The pencil marks a line, the booklet page turns.",
+5
+],
+"n_cazino": [
+"The gloved hands sweep the cards across the felt, smoke drifts, silhouettes move behind.",
+5
+],
+"n_cec": [
+"The hand picks up the cheque and lifts it, cigar smoke curls up.",
+5
+],
+"n_cheie": [
+"The hand closes over the key and holds it, condensation drips from pipes.",
+5
+],
+"n_coada80": [
+"People shuffle and stamp their feet, breath steams, snow falls lightly.",
+5
+],
+"n_conditie": [
+"The nib glides over the paper, the candle flame flickers.",
+5
+],
+"n_consiliu": [
+"The official lifts the receiver, cigarette smoke curls under the lamp.",
+5
+],
+"n_covor": [
+"Raindrops ripple in the puddles, the carpet edge flutters, the guard stands still.",
+5
+],
+"n_debarcare98": [
+"The soldiers wade forward through the surf, the boats rock, spray flies.",
+5
+],
+"n_delegatii": [
+"One hand closes a folder, water trembles in the glasses.",
+5
+],
+"n_diplomat": [
+"He walks down the steps in the rain, the car's lights glow, steam rises from the street.",
+5
+],
+"n_echipa": [
+"The engineers point across the site, dust and light move over the red earth.",
+5
+],
+"n_escorta": [
+"The cars pass, the crowd waves the small flags.",
+5
+],
+"n_flori": [
+"Flowers and shirts move in the wind, mist drifts, people stand quietly.",
+5
+],
+"n_istorici": [
+"The gloved hand turns the page slowly, dust floats in the lamp light.",
+5
+],
+"n_medic": [
+"The hand moves slowly from the medical bag toward the ammunition box, smoke drifts through the cane.",
+5
+],
+"n_mexic": [
+"The man walks away from the camera, exhaust drifts from the bus.",
+5
+],
+"n_mina_us": [
+"Smoke rises from the chimneys, rail wagons crawl, dust blows past the engineer.",
+5
+],
+"n_minereu": [
+"The stones drop on the pan, the scale trembles.",
+5
+],
+"n_minister18": [
+"The doctor pushes one box forward, city light moves behind the window.",
+5
+],
+"n_nichel": [
+"The gloved hand tilts the plate, light slides over the metal, sparks fall behind.",
+5
+],
+"n_palarii": [
+"The men step out one after another, raindrops splash on the marble.",
+5
+],
+"n_plan13": [
+"They unroll the plan, wind lifts its corner, leaves move.",
+5
+],
+"n_pluta": [
+"They push the raft into the waves, water splashes around their legs.",
+5
+],
+"n_prizonieri": [
+"The column walks slowly away, dust rises around their boots.",
+5
+],
+"n_receptie": [
+"The tray moves through the guests, glasses shimmer.",
+5
+],
+"n_receptor": [
+"The hand lowers the receiver onto the cradle and lets go.",
+5
+],
+"n_refuz": [
+"The hand slides the paper back and lets go.",
+5
+],
+"n_registru": [
+"The pen moves down the column, the page corner lifts slightly.",
+5
+],
+"n_salon": [
+"Rain runs down the window, one man puts his glass on the table, both stay seated far apart.",
+5
+],
+"n_scafandru": [
+"Bubbles rise from the helmet, the lamp beam moves slowly along the torn steel, silt drifts.",
+5
+],
+"n_semnare75": [
+"The pens move over the paper, flashes pop in the blurred background.",
+5
+],
+"n_tabara": [
+"The instructor points along the sand table, the men shift, mist moves between the tents.",
+5
+],
+"n_tv14": [
+"The neighbours hug and move, the television light flickers.",
+5
+],
+"n_tv62": [
+"The television light flickers over the family, a child leans on the mother.",
+5
+],
+"n_usa": [
+"The guard shifts his weight, the line of light under the door flickers as someone passes inside.",
+5
+],
+"n_volga": [
+"The black saloon drives closer from the side, sunlight glints on its hood.",
+5
+],
+"n_ziar": [
+"The seller cuts the string and lifts the papers, passers-by move in the background.",
+5
+]
+}
+}
