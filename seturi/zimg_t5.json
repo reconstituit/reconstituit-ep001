@@ -1,0 +1,22 @@
+{
+ "stil": "Dramatic YouTube documentary thumbnail photograph, extremely sharp, high contrast, strong rim light, saturated colors, detailed weathered skin, correct hands with five fingers, late 1970s Eastern Europe, no text, no letters, no logos.",
+ "variante": 2,
+ "img": {
+  "t5_austria": [
+   "An exhausted man in his forties with dark messy hair and stubble, dirty white shirt, leaning far out of the open side door of a white Antonov An-2 biplane with a blue stripe, round radial engine and a red propeller hub, shouting with wide open mouth and wide eyes, one arm stretched out toward the viewer's right, close on the left half of the frame, the fuselage and a tall green corn field filling the right side, dramatic cloudy sky",
+   "16:9"
+  ],
+  "t5_porumb": [
+   "An old Austrian farmer with a grey moustache, green felt hat and brown vest, in close-up on the left side of the frame, shouting with wide open mouth and pointing with a raised arm toward a white Antonov An-2 biplane with a blue stripe, round radial engine and a red propeller hub tilted nose down in a tall green corn field on the right side, dramatic stormy sky",
+   "16:9"
+  ],
+  "t5_jos": [
+   "A border soldier in a plain olive uniform and peaked cap without insignia, in close-up on the left side of the frame on a wooden watchtower, shouting with wide open mouth, binoculars in one hand, the other arm raised pointing at a white Antonov An-2 biplane with a blue stripe, round radial engine and a red propeller hub flying very low toward the viewer on the right side, wheat field below, dramatic stormy sky",
+   "16:9"
+  ],
+  "t5_urcati": [
+   "A woman in her fifties with a flowered headscarf, in close-up on the left side of the frame, shouting with wide open mouth and waving people to hurry with a raised arm, on the right side a white Antonov An-2 biplane with a blue stripe, round radial engine and a red propeller hub at dawn with its side door open and several people with suitcases from behind climbing in, dramatic cloudy sky",
+   "16:9"
+  ]
+ }
+}
