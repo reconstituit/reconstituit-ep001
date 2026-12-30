@@ -1,0 +1,23 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9417,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"n_hala_geam": [
+"The hall is completely empty and still, nobody is there; only the thin beam of light brightens slowly and dust floats in it.",
+5
+],
+"n_mina_tacuta": [
+"The excavator is switched off and stands perfectly still, its arm and bucket never move; only the weeds bend in the wind and red dust drifts low across the pit.",
+5
+],
+"n_maini_jos": [
+"Fingers tap once, water shimmers, nobody lifts a hand.",
+5
+]
+}
+}
