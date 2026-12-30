@@ -1,0 +1,19 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-core/renders/scurte",
+"size": [
+832,
+1472
+],
+"seed": 9600,
+"tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"v6_punte": [
+"The white wake churns and streams away behind the ship, spray drifts, the rail and life rings stay still, no people appear, static shot, fixed framing.",
+5
+],
+"v6_zori": [
+"The ring of white foam slowly spreads and dissolves on the calm sea at dawn, bubbles rise, nothing surfaces, no ship, static shot, fixed framing.",
+5
+]
+}
+}
