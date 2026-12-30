@@ -1,0 +1,39 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9417,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "r5_casca": [
+   "The dry grass sways gently in the wind behind the post, the hanging strap moves slightly. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ],
+  "r5_maria": [
+   "The woman and the children stay seated and sway very slightly with the aircraft, soft daylight flickers through the windows. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ],
+  "r5_raze": [
+   "The wheat ripples in the wind, the sun rays slowly shift through the clouds. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ],
+  "r5_salopeta": [
+   "The patch of sunlight slides slowly over the wall, the fabric moves barely in a draft. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ],
+  "r5_fasie_iarba": [
+   "The corn leaves on both sides rustle in the wind, the grass ripples. The empty strip stays empty. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ],
+  "r5_perchezitie": [
+   "The room is still, dust floats in the light, the open wardrobe door creaks a few centimetres. All objects stay in place. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ],
+  "r5_curte": [
+   "The people stand still and upright, only turning their heads slightly to each other, the lamp flame flickers. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ]
+ }
+}
