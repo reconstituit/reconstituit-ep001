@@ -1,0 +1,19 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9300,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"n_turcia": [
+"The missile stands still with its engine off, no smoke; only the dry grass moves in the wind and thin clouds pass behind the mountains.",
+5
+],
+"n_turn_ny": [
+"The flags ripple, clouds slide over the glass facade.",
+5
+]
+}
+}

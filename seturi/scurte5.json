@@ -1,0 +1,103 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-core/renders/scurte",
+"size": [
+832,
+1472
+],
+"seed": 9600,
+"tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"v1_calendar": [
+"Pages tear off one after another and fall.",
+5
+],
+"v1_lei": [
+"The notes flutter down, coins drop.",
+5
+],
+"v1_poarta": [
+"Weeds bend in the wind, the chain sways, red dust blows.",
+5
+],
+"v1_registru": [
+"Lamp light flickers, dust floats, the page corner lifts.",
+5
+],
+"v1_schelet": [
+"The plastic sheets breathe in the draught, dust drifts through the light.",
+5
+],
+"v1_seif": [
+"The heavy door swings slowly, dust drifts over the empty shelves.",
+5
+],
+"v1_semneaza": [
+"The pens move over the paper, snow falls outside the window.",
+5
+],
+"v1_tambur": [
+"The drum turns slowly on its cables, snow flies.",
+5
+],
+"v2_scara": [
+"They go down the stairs, the flashlight beam moves on the wall.",
+5
+],
+"v2_spital": [
+"The paramedics push the trolley away through the swing doors.",
+5
+],
+"v2_strada": [
+"Curtains blow out of the broken window, the tape flutters.",
+5
+],
+"v3_apus": [
+"Dust settles over the tyre tracks, palm leaves move.",
+5
+],
+"v3_atelier": [
+"He takes a spanner from the wall, the fan turns, dust floats.",
+5
+],
+"v3_drum": [
+"The road rushes toward the camera, palms pass, dust rises.",
+5
+],
+"v4_masina": [
+"He hurries away from the camera, the cab passes, reflections tremble.",
+5
+],
+"v4_port": [
+"The hook sways, water laps at the quay.",
+5
+],
+"v4_vapor": [
+"The ship moves away, its wake spreads, gulls cross.",
+5
+],
+"v5_dimineata": [
+"They walk back inside, a door closes, light grows.",
+5
+],
+"v5_grup": [
+"The screens light up one after another, thumbs scroll.",
+5
+],
+"v5_indicator": [
+"The magnifying glass moves slowly over the screen.",
+5
+],
+"v6_distrugator": [
+"The searchlight sweeps, the bow cuts the waves.",
+5
+],
+"v6_harta": [
+"The pencil moves, a drop falls on the chart, the lamp sways.",
+5
+],
+"v6_veteran": [
+"Steam rises from the tea, snow falls outside.",
+5
+]
+}
+}
