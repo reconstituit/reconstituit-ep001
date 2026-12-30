@@ -1,0 +1,23 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-core/renders/scurte",
+"size": [
+832,
+1472
+],
+"seed": 8800,
+"tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"s2_om": [
+"The man lies still, pulls the blanket slowly up over his shoulder and lays his head on the pillow, the phone keeps lying untouched on the pillow and its screen slowly fades to dark. Nobody touches or lifts the phone. Static shot, fixed framing.",
+5
+],
+"s4_birou": [
+"The man in the dark suit sits upright in his chair, seen from behind, and calmly turns a cigar box in his hands, dawn light grows brighter behind the window, dust floats. He keeps his head up. Static shot, fixed framing.",
+5
+],
+"s5_lupa": [
+"The old man keeps holding the magnifying glass close in front of his eye above the phone during the whole shot, moves it a little left and right, frowns, the neighbours lean closer. Mouths stay closed. Static shot, fixed framing.",
+5
+]
+}
+}
