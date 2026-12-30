@@ -1,0 +1,119 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9300,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"n_afise": [
+"The soldier's shadow slides along the wall, a torn strip of paper flutters.",
+5
+],
+"n_ambasada": [
+"They carry the boxes to the van, palm trees bend in the wind.",
+5
+],
+"n_birou_hav": [
+"The clerks walk away, the fans turn, light stripes move.",
+5
+],
+"n_bogati": [
+"They walk toward the aircraft stairs, a scarf blows, the propeller starts to turn.",
+5
+],
+"n_bonete": [
+"The caps and planks bob slowly on the oily water, thin smoke drifts.",
+5
+],
+"n_bunica_ro": [
+"The phone glows on her hands, leaves move, a light goes on in a distant house.",
+5
+],
+"n_cabine": [
+"The last booth light goes off.",
+5
+],
+"n_cenusa": [
+"Fine ash blows over the stones, water laps at the quay.",
+5
+],
+"n_clinica": [
+"The doctor wraps a bandage, a curtain moves in the warm wind.",
+5
+],
+"n_delegat": [
+"The delegate gestures with one hand, people move behind the glass booths.",
+5
+],
+"n_epava": [
+"Water laps against the wreck, gulls circle the mast, haze drifts.",
+5
+],
+"n_macheta": [
+"Reflections slide over the glass, dust floats in the light.",
+5
+],
+"n_maini_harta": [
+"The hands close in and rest on the map edges, the lamp sways.",
+5
+],
+"n_maternitate": [
+"The nurse straightens a blanket, the curtain moves in the light.",
+5
+],
+"n_memorial": [
+"Clouds move behind the columns, spray rises over the wall.",
+5
+],
+"n_naufragiu": [
+"Small waves push at the tilted hull, ropes swing, mist drifts over the mangroves.",
+5
+],
+"n_oua": [
+"The bicycle rolls forward, the wheel turns, the eggs tremble.",
+5
+],
+"n_plaja94": [
+"Waves wash over the drag marks, the raft rocks at the edge.",
+5
+],
+"n_portofel": [
+"The fingers take out the last two notes, the wallet stays open and empty.",
+5
+],
+"n_registru_inchis": [
+"The hand closes the ledger, dust puffs out, the candle flickers.",
+5
+],
+"n_romani": [
+"They walk forward, red dust blows.",
+5
+],
+"n_romania_onu": [
+"The microphone light switches on, the hands open slightly as the diplomat speaks.",
+5
+],
+"n_salariu": [
+"The hands push the big pile aside and leave the small pile on the coat.",
+5
+],
+"n_scoala": [
+"A child pulls in a foot, dust floats, a pencil rolls on the floor.",
+5
+],
+"n_sovietici": [
+"They march down the gangway, ropes sway.",
+5
+],
+"n_tv26": [
+"The television light flickers over them, then dims slightly.",
+5
+],
+"n_usa_trantita": [
+"The door slams shut, the blade of light disappears, dust falls.",
+5
+]
+}
+}
