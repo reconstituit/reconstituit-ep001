@@ -1,0 +1,22 @@
+{
+"stil": "Photorealistic cinematic documentary film still, 35mm, one strong light source, deep shadows, natural texture, correct anatomy, nothing floating, no paper, no logos, no watermark.",
+"variante": 2,
+"img": {
+"r5_casca": [
+"A worn brown leather pilot's helmet with goggles hanging from a wooden fence post in Australian evening light, leather gloves tucked behind the wire, dry grass behind. No human figure.",
+"16:9"
+],
+"r5_maria": [
+"Inside a dim narrow aircraft cabin with a curved metal ceiling and tiny round portholes, a young woman in a 1980 flowered dress seen from behind sits on the metal floor among canvas bags, two children lean against her, warm light from one porthole.",
+"16:9"
+],
+"r5_raze": [
+"Storm clouds opening after rain over endless wet golden wheat fields, wide sunbeams falling on the crop, a line of poplars far away. Empty landscape, no aircraft, no human figure.",
+"16:9"
+],
+"r5_salopeta": [
+"A blue-grey one-piece work overall hanging from a wooden peg on the plank wall of an old hangar, a cloth cap on the next peg, one stripe of sunlight across them, dust floating. No human figure.",
+"16:9"
+]
+}
+}

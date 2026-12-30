@@ -1,0 +1,63 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9300,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"r5_adulti": [
+"They sway with the aircraft, green light runs over them. Static shot, fixed framing.",
+4
+],
+"r5_australia": [
+"The plane skims the wheat, dust rises behind it. Static shot, fixed framing.",
+4
+],
+"r5_birou_gol": [
+"Dust drifts in the sunlight, the curtain moves. Static shot, fixed framing.",
+4
+],
+"r5_chei": [
+"Grass moves outside, light slides over the keys. Static shot, fixed framing.",
+4
+],
+"r5_elicopter2": [
+"The helicopter grows closer, the frame vibrates. Static shot, fixed framing.",
+4
+],
+"r5_fum": [
+"The smoke rises and bends in the wind. Static shot, fixed framing.",
+4
+],
+"r5_geam_mat": [
+"One silhouette moves away slowly. Static shot, fixed framing.",
+4
+],
+"r5_ghiseu": [
+"The paper slides back under the glass, the other hand hesitates. Static shot, fixed framing.",
+4
+],
+"r5_roua": [
+"Mist drifts, wet grass blades slowly rise. Static shot, fixed framing.",
+4
+],
+"r5_scaune": [
+"Light circles slide slowly along the floor. Static shot, fixed framing.",
+4
+],
+"r5_strans": [
+"She pulls the child closer, the shadow passes over them. Static shot, fixed framing.",
+4
+],
+"r5_stropit": [
+"The mist settles over the crop, the little plane moves on. Static shot, fixed framing.",
+4
+],
+"r5_tipar": [
+"The paper web runs fast, the rollers spin. Static shot, fixed framing.",
+4
+]
+}
+}
