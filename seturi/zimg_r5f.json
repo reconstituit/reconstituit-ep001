@@ -1,0 +1,18 @@
+{
+ "stil": "Photorealistic cinematic documentary film still, 35mm, one strong light source, deep shadows, natural texture, correct anatomy, nothing floating, no paper, no logos, no watermark.",
+ "variante": 3,
+ "img": {
+  "r5_elicopter2": [
+   "View from a dark aircraft cabin through one round porthole window: a white rescue helicopter with a big red cross on its nose, a red tail boom and three small wheels as landing gear, no lettering, flying close alongside above a wide blue lake with green hills, summer daylight, the round window frame fills the picture edges in shadow",
+   "16:9"
+  ],
+  "r5_pleaca": [
+   "a white rescue helicopter with a big red cross on its nose, a red tail boom and three small wheels as landing gear, no lettering, seen from behind and slightly below, flying away into the distance over a wide lake, small in the frame, green hills on the far shore, big summer sky with white clouds",
+   "16:9"
+  ],
+  "r5_australia": [
+   "Wide shot from the ground: a yellow single-seat low-wing agricultural monoplane, one wing, propeller in the nose, fixed wheels, flying high in a clear warm evening sky, far above the tops of a line of gum trees, golden Australian wheat field far below at the bottom of the frame, large empty sky between the aircraft and the trees, side view",
+   "16:9"
+  ]
+ }
+}

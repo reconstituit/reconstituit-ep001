@@ -1,0 +1,15 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9611,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "j02_lan": [
+   "The yellow agricultural plane pulls up and climbs steadily into the sky, rising higher and higher above the wheat, its propeller spinning. Only the wheat ripples. The camera is locked on a fixed frame.",
+   4
+  ]
+ }
+}
