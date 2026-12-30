@@ -1,0 +1,78 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/renders/scurte_dat",
+ "size": [
+  832,
+  1472
+ ],
+ "seed": 9700,
+ "src": {
+  "dt_teanc": "dt_teanc_a",
+  "dt_guma": "dt_guma_a",
+  "dt_ghiseu": "dt_ghiseu_a",
+  "dt_nisip": "dt_nisip_b",
+  "dt_port": "dt_port_a",
+  "dt_roata": "dt_roata_b",
+  "dt_mina": "dt_mina_b",
+  "dt_chei": "dt_chei_b",
+  "dt_masina": "dt_masina_a",
+  "dt_fiole": "dt_fiole_b",
+  "dt_usa": "dt_usa_b",
+  "dt_dosar": "dt_dosar_b",
+  "dt_malecon": "dt_malecon_a"
+ },
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "dt_teanc": [
+   "Dust drifts slowly through the lamp light, the hanging lamp sways very slightly, the stack of ledgers stands perfectly still.",
+   5
+  ],
+  "dt_guma": [
+   "The hand rubs the eraser back and forth over the page with small firm strokes, grey crumbs gather, the notebook stays still.",
+   5
+  ],
+  "dt_ghiseu": [
+   "Dust drifts slowly in the window light, the light grows a little brighter, the counter stays still, no people appear.",
+   5
+  ],
+  "dt_nisip": [
+   "Fine grey dust keeps falling between the fingers onto the desk, the hand tilts slowly, the pile on the desk grows.",
+   5
+  ],
+  "dt_port": [
+   "The crane slowly lowers the wooden crate toward the deck, the crate turns slightly on its cables, the ship stays moored.",
+   5
+  ],
+  "dt_roata": [
+   "Welding sparks flash and fall in the background, light glides over the steel teeth, the gear wheel and the wagon stay still.",
+   5
+  ],
+  "dt_mina": [
+   "The small excavator slowly swings its arm and drops red earth, thin dust drifts, the terraces stay still.",
+   5
+  ],
+  "dt_chei": [
+   "Small waves lap against the quay, light mist drifts over the sea, the empty pallet and the bollard stay still.",
+   5
+  ],
+  "dt_masina": [
+   "The blank paper roll slowly slides out of the machine and down toward the floor, the lamp flickers once, the machine stays still.",
+   5
+  ],
+  "dt_fiole": [
+   "The cold window light slowly shifts over the glass vials, small reflections glide, the box stays still.",
+   5
+  ],
+  "dt_usa": [
+   "The two door leaves slowly close, the line of warm light on the floor gets thinner and disappears, the corridor stays dark.",
+   5
+  ],
+  "dt_dosar": [
+   "A beam of light slowly passes over the dusty folder, dust floats in the light, the folder and the string stay still.",
+   5
+  ],
+  "dt_malecon": [
+   "Waves break over the sea wall and white spray falls on the wet pavement, the street lamp glows steadily, no people appear.",
+   5
+  ]
+ }
+}
