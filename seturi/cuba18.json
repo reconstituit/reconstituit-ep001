@@ -1,0 +1,251 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9100,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"c01_02a": [
+"Rain falls through the broken roof of the ruined hall, drops hit the puddles, leaves tremble, mist drifts in the light shafts. Slow push-in.",
+5
+],
+"c02_02": [
+"The old sailing ships cut through the waves, sails swell and flap, spray flies over the bow, gulls pass, the sea rolls.",
+5
+],
+"c02_03": [
+"Cane cutters swing their blades and the tall cane falls, smoke rises from the mill chimney, dust glows in the low sun. Static shot, fixed framing.",
+5
+],
+"c02_04": [
+"Moonlight shimmers on the harbour water, the broken iron chain slides slowly over the edge of the wooden pier. Static shot, fixed framing.",
+5
+],
+"c02_06": [
+"Hammocks swing slowly with the ship, a sailor lies down, oil lamps sway, the bugler lifts his bugle. Static shot, fixed framing.",
+5
+],
+"c02_09": [
+"The rotary press spins, paper streams through the rollers, the young worker gathers the stack, others hurry past. Static shot, fixed framing.",
+5
+],
+"c02_11": [
+"The soldiers lower the flag hand over hand on the rope, cloth ripples in the wind, the sun sinks. Static shot, fixed framing.",
+5
+],
+"c02_12": [
+"Dry grass bends in the wind along the endless fence, heat haze trembles over the bay. Static shot, fixed framing.",
+4.5
+],
+"c02_14": [
+"Another envelope slides in under the old door and stops against the pile, a shadow passes behind the door. Static shot, fixed framing.",
+4.5
+],
+"c02_15": [
+"The hand pushes the overfull drawer shut, envelopes crumple, light through the shutters moves. Static shot, fixed framing.",
+4
+],
+"c03_02": [
+"Shiny convertibles drive along the wet seafront at night, neon light flickers, a wave breaks over the wall.",
+5
+],
+"c03_03": [
+"The steam shovel lifts and drops red earth into the truck, dust billows, the truck starts moving. Static shot, fixed framing.",
+5
+],
+"c04_01": [
+"Men in suits walk up the red carpet into the grand hotel, a limousine rolls in, palm leaves sway. Static shot, fixed framing.",
+5
+],
+"c04_02": [
+"The roulette wheel spins fast, the ball runs, the rake pulls chips across the table, smoke curls. Static shot, fixed framing.",
+5
+],
+"c04_03": [
+"The tank rolls slowly forward in the empty street, papers from the overturned ballot box blow along the ground. Static shot, fixed framing.",
+5
+],
+"c04_05": [
+"The iron door swings shut toward the camera, the light narrows on the single silhouette in the corridor. Static shot, fixed framing.",
+4.5
+],
+"c04_06": [
+"Men board the old white yacht one after another in the rain, the boat rocks and sinks lower, rain hits the river. Static shot, fixed framing.",
+5
+],
+"c04_08": [
+"The yacht pitches in the storm, a wave crashes over the deck, men pass buckets and pour water overboard.",
+5
+],
+"c04_09": [
+"Men wade slowly through the swamp with packs above their heads, water ripples, mist drifts between the mangroves.",
+5
+],
+"c04_10": [
+"Men crawl away between the cane stalks, leaves shake, dust and light shafts move.",
+4.5
+],
+"c04_11": [
+"The small fire flickers, sparks rise, fog climbs the mountain slope, the men sit still. Static shot, fixed framing.",
+5
+],
+"c04_12": [
+"The long line of torches winds down the mountain path, flames flicker, the first man walks past the camera. Static shot, fixed framing.",
+5
+],
+"c04_13": [
+"Glasses clink over the table, guests dance in the background, the man in uniform leaves quietly through the side door. Static shot, fixed framing.",
+5
+],
+"c04_13b": [
+"The propellers of the airliner start spinning, spray flies from the wet runway, a man climbs the stairs quickly. Static shot, fixed framing.",
+5
+],
+"c04_15": [
+"Workers lower the big sign on ropes from the facade, it swings, dust falls. Static shot, fixed framing.",
+5
+],
+"c04_16": [
+"The hand pushes the folder across the desk, the other hand takes it, the ceiling fan turns, smoke curls. Static shot, fixed framing.",
+4.5
+],
+"c04_17": [
+"Evening light slides along the hull of the old yacht behind glass, palm reflections move. Slow sideways camera drift.",
+5
+],
+"c04_18": [
+"Welding sparks shower down from the ship hull, the crane moves, workers pass. Static shot, fixed framing.",
+5
+],
+"c05_01": [
+"Soldiers run through the surf at night away from the landing craft, water splashes, the boat rocks.",
+5
+],
+"c05_02": [
+"The propellers of the bomber start turning, mechanics step back, dust and leaves fly. Static shot, fixed framing.",
+5
+],
+"c05_04": [
+"The exhausted men on the beach look up at the empty sky, one lowers his head, waves roll in. Static shot, fixed framing.",
+4
+],
+"c05_05": [
+"The tide washes around the helmet in the sand, smoke rises from the burnt boat. Static shot, fixed framing.",
+5
+],
+"c05_06": [
+"The searchlight beam sweeps slowly across the dark empty sea. Static shot, fixed framing.",
+5
+],
+"c05_07": [
+"The cargo ship glides into the harbour, smoke rises from its funnel, dockers push crates. Static shot, fixed framing.",
+5
+],
+"c06_03": [
+"The man in the trench coat hurries along the wet evening pavement to the taxi, coat swinging. Static shot, fixed framing.",
+5
+],
+"c06_04": [
+"The pen writes a flowing unreadable line on the paper, smoke curls from the cigar box. Static shot, fixed framing.",
+4.5
+],
+"c06_05": [
+"The padlock and chain swing in the sea wind, the ship behind moves slowly, water glitters. Static shot, fixed framing.",
+5
+],
+"c07_03": [
+"Wind lifts the canvas from the long cylinder, men pull it back down with ropes, palms bend. Static shot, fixed framing.",
+5
+],
+"c07_09": [
+"The operator turns the dial slowly, the needle searches left and right, sweat drips, red light pulses. Static shot, fixed framing.",
+5
+],
+"c07_10": [
+"The torpedo trembles in its rack, the chain swings, water drips, red light flickers. Slow push-in.",
+5
+],
+"c07_11": [
+"The officer raises his open hand firmly to stop the others, the figures freeze, the red lamp swings. Static shot, fixed framing.",
+5
+],
+"c07_14": [
+"The hand turns the small key in the filing drawer, pulls it out and tests the lock. Static shot, fixed framing.",
+3.5
+],
+"c08_02": [
+"Waiters move along the long table, candle smoke drifts, a guest lifts a glass, the chandelier shimmers. Static shot, fixed framing.",
+5
+],
+"c08_07": [
+"Steam rises from the street, yellow taxis pass, the man with the briefcase enters the building. Static shot, fixed framing.",
+5
+],
+"c09_02": [
+"Sparks fly from the machines, a red-hot part moves, the delegation walks slowly along the catwalk. Static shot, fixed framing.",
+5
+],
+"c09_04": [
+"Red ore pours from the bucket onto the heap, rocks roll, dust rises. Static shot, fixed framing.",
+5
+],
+"c09_05": [
+"Cranes turn over the huge site, workers climb, dust blows, the two engineers point at the plan. Static shot, fixed framing.",
+5
+],
+"c09_08": [
+"The crane lowers the wooden crate, it swings, dockers pull the ropes. Static shot, fixed framing.",
+5
+],
+"c10_04": [
+"The hand scrapes the bottom of the empty jar with the spoon, turns the jar and taps it. Static shot, fixed framing.",
+4.5
+],
+"c10_06": [
+"The ceiling fan turns, the hand brings down the gavel once, dust floats in the light. Static shot, fixed framing.",
+4.5
+],
+"c10_07": [
+"The island slides away under the wing, clouds pass, the evening light moves in the cabin.",
+5
+],
+"c11_01": [
+"The flag with the hole waves above the crowd, candles flicker, breath rises, snow falls. Static shot, fixed framing.",
+5
+],
+"c11_02": [
+"The crane hook swings slower and slower until it hangs still, clouds drift behind the unfinished plant. Static shot, fixed framing.",
+5
+],
+"c11_04": [
+"The farmer leads the oxen forward past the rusty tractor, dust rises, leaves sway. Static shot, fixed framing.",
+5
+],
+"c11_05": [
+"Dozens of bicycles ride through the dark street, small lights wobble, wheels turn.",
+5
+],
+"c11_06": [
+"People tie ropes around planks and tubes, pull the knots tight, waves wash the rocks behind. Static shot, fixed framing.",
+5
+],
+"c11_07": [
+"The small rafts rise and fall on the huge dark waves, moonlight glitters, sails flap.",
+5
+],
+"c12_03": [
+"The heavy mechanical counter drums spin faster and faster, dust shakes off. Static shot, fixed framing.",
+5
+],
+"c12_04": [
+"Coins fall from the hand and crumble into dust in the light. Static shot, fixed framing.",
+5
+],
+"c12_07": [
+"Glass vials move along the production line, a needle dips into each one. Static shot, fixed framing.",
+5
+]
+}
+}
