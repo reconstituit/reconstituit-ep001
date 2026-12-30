@@ -1,0 +1,15 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9300,
+"tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"n_sovietici": [
+"They march down the gangway, ropes sway.",
+5
+]
+}
+}

@@ -1,0 +1,43 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-core/renders/scurte",
+"size": [
+832,
+1472
+],
+"seed": 9600,
+"tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the same people keep the same faces and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"v2_cer": [
+"The light trail crosses the sky slowly, one window lights up.",
+5
+],
+"v2_usa": [
+"The light spills on the stairs, dust floats, the door opens a little more.",
+5
+],
+"v3_port": [
+"The crane hook sways, water glitters, gulls pass.",
+5
+],
+"v4_vitrina": [
+"Smoke curls upward, rain runs down the window.",
+5
+],
+"v5_harta": [
+"A finger follows a road on the map, the lamp light trembles.",
+5
+],
+"v5_radio": [
+"Steam rises, the radio light pulses, dawn grows in the window.",
+5
+],
+"v5_balcon": [
+"His shoulders shake with laughter, the phone light moves on his hands.",
+5
+],
+"v6_mare": [
+"The ripples widen, the sea heaves slowly, light grows.",
+5
+]
+}
+}
