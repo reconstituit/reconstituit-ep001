@@ -1,0 +1,35 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9100,
+"tail": "Extremely realistic cinematic film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"c13_02": [
+"The doctors climb the stairs into the airliner one after another with their bags, coats move in the wind, lights blink. Static shot, fixed framing.",
+5
+],
+"c13_07": [
+"The huge white cruise ship slides slowly past behind the old houses, people on the balcony raise their phones. Static shot, fixed framing.",
+5
+],
+"c14_01": [
+"The man pushes the metal shutter up, the rooster stretches and flaps its wings, a cyclist passes far away. Static shot, fixed framing.",
+5
+],
+"c14_03": [
+"The queue shuffles one step forward, people shift their bags from hand to hand, one fans herself. Static shot, fixed framing.",
+5
+],
+"c14_14": [
+"The young silhouette looks back into the room for a moment, then turns and walks out into the light. Static shot, fixed framing.",
+5
+],
+"c17_07": [
+"The delegate raises the sheet of paper higher, others turn their heads toward him, someone writes notes. Static shot, fixed framing.",
+5
+]
+}
+}

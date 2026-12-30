@@ -1,0 +1,67 @@
+{
+"base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep003/renders/img",
+"size": [
+1472,
+832
+],
+"seed": 9100,
+"tail": "Extremely realistic cinematic film footage, 35mm, natural physics and weight, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips": {
+"c13_01": [
+"The oil tanker glides slowly into the bay, smoke rises from its funnel, the fishing boat rocks, the fisherman watches. Static shot, fixed framing.",
+5
+],
+"c13_05": [
+"The two old doors open wider toward each other and strong light floods in, dust swirls in the beams. Static shot, fixed framing.",
+5
+],
+"c14_04": [
+"The needle of the old scale trembles and drops back, the small bread roll wobbles, palm leaves move outside. Static shot, fixed framing.",
+4.5
+],
+"c14_05": [
+"The old hands count the worn banknotes one by one, someone passes in the background. Static shot, fixed framing.",
+5
+],
+"c14_07": [
+"The mechanic turns the wrench in the engine of the old car, the engine starts and shakes, thin smoke rises. Static shot, fixed framing.",
+5
+],
+"c14_08": [
+"White coats swing on the clothesline in strong wind, sleeves flap, sea glitters behind. Static shot, fixed framing.",
+5
+],
+"c14_12": [
+"The windows in the street go dark one after another, the last lit window flickers, a man walks away. Static shot, fixed framing.",
+5
+],
+"c14_13": [
+"A hand puts down a domino piece, another hand follows, the phone light flickers, palm leaves move, faces stay in shadow. Static shot, fixed framing.",
+5
+],
+"c15_03": [
+"Blue hour, windows of the apartment block go dark one by one, tree leaves move. Static shot, fixed framing.",
+5
+],
+"c15_04": [
+"The old woman rocks slowly in the chair and touches the phone screen, the lamp flame flickers. Static shot, fixed framing.",
+5
+],
+"c16_03": [
+"The big turbine slows down and stops, the worker sweeps the flashlight beam over it, steam drifts. Static shot, fixed framing.",
+5
+],
+"c18_05": [
+"Waves roll up the beach and wash away the footprints one after another, the sun sinks. Static shot, fixed framing.",
+5
+],
+"c18_08": [
+"The flashlight beam slides over the rusted plate, leaves tremble, water drips on the metal. Static shot, fixed framing.",
+5
+],
+"c18_10": [
+"The man sweeps ash along the quay with slow strokes, dust rises in the low sun, waves glitter. Static shot, fixed framing.",
+5
+]
+}
+}
