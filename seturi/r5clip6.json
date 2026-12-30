@@ -1,0 +1,19 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep005/renders/img",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9702,
+ "tail": "Extremely realistic cinematic period film footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "r5_elicopter2": [
+   "Seen through the still window, the white helicopter flies steadily alongside, slowly drifting closer, its main rotor spinning fast in a blur. The window frame does not move. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   5
+  ],
+  "r5_pleaca": [
+   "The white helicopter banks gently and flies away into the distance, getting smaller, its rotors spinning fast in a blur. The lake ripples. The camera is locked on a fixed frame. Nothing new enters the frame.",
+   4
+  ]
+ }
+}
