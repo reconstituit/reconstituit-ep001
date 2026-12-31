@@ -1,0 +1,173 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/renders/r006",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9700,
+ "src": {
+  "r6_stampila": "r6_stampila_a",
+  "r6_navetisti": "r6_navetisti_a",
+  "r6_apus": "r6_apus_a",
+  "r6_avertisment": "r6_avertisment_a",
+  "r6_soapte": "r6_soapte_a",
+  "r6_unelte": "r6_unelte_a",
+  "r6_sarma": "r6_sarma_a",
+  "r6_scanduri": "r6_scanduri_a",
+  "r6_capote": "r6_capote_a",
+  "r6_supraveghetor": "r6_supraveghetor_a",
+  "r6_peron": "r6_peron_a",
+  "r6_ceas_gara": "r6_ceas_gara_a",
+  "r6_garaj_gol": "r6_garaj_gol_a",
+  "r6_jenti_ascunse": "r6_jenti_ascunse_a",
+  "r6_ureche": "r6_ureche_a",
+  "r6_terasament": "r6_terasament_a",
+  "r6_fata_geam": "r6_fata_geam_a",
+  "r6_tigara": "r6_tigara_a",
+  "r6_sina_roua": "r6_sina_roua_a",
+  "r6_lanterna": "r6_lanterna_a",
+  "r6_soapta_tel": "r6_soapta_tel_a",
+  "r6_deget_harta": "r6_deget_harta_a",
+  "r6_colonel": "r6_colonel_a",
+  "r6_fug": "r6_fug_a",
+  "r6_sticle": "r6_sticle_a",
+  "r6_munca": "r6_munca_a",
+  "r6_bariera": "r6_bariera_a",
+  "r6_politie_hu": "r6_politie_hu_a",
+  "r6_ziar": "r6_ziar_a",
+  "r6_casa": "r6_casa_a",
+  "r6_sertar": "r6_sertar_a",
+  "r6_granita_libera": "r6_granita_libera_a"
+ },
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r6_stampila": [
+   "The stamp comes down on the page and lifts.",
+   5
+  ],
+  "r6_navetisti": [
+   "They walk and cycle away into the mist.",
+   5
+  ],
+  "r6_apus": [
+   "He walks slowly, dust glows in the light.",
+   5
+  ],
+  "r6_avertisment": [
+   "The finger taps twice, the hands tighten.",
+   5
+  ],
+  "r6_soapte": [
+   "One leans closer to the other, sparks fall behind.",
+   5
+  ],
+  "r6_unelte": [
+   "The hands place a wrench beside the others.",
+   5
+  ],
+  "r6_sarma": [
+   "The cloth flutters, the glow moves past.",
+   5
+  ],
+  "r6_scanduri": [
+   "The hammer hits the nail twice.",
+   5
+  ],
+  "r6_capote": [
+   "The men work, one wipes his hands.",
+   5
+  ],
+  "r6_supraveghetor": [
+   "Smoke rises, the curtain moves slightly.",
+   5
+  ],
+  "r6_peron": [
+   "The floodlight flickers, moths circle.",
+   5
+  ],
+  "r6_ceas_gara": [
+   "The minute hand jumps once, moths circle.",
+   5
+  ],
+  "r6_garaj_gol": [
+   "A door swings slowly, dust floats.",
+   5
+  ],
+  "r6_jenti_ascunse": [
+   "The blanket shifts with the car movement.",
+   5
+  ],
+  "r6_ureche": [
+   "The hand feels the vibration and pulls away.",
+   5
+  ],
+  "r6_terasament": [
+   "Grass bends in a soft wind, stars twinkle.",
+   5
+  ],
+  "r6_fata_geam": [
+   "The fog on the glass grows, the fingers move.",
+   5
+  ],
+  "r6_tigara": [
+   "The match flares and goes out, smoke drifts.",
+   5
+  ],
+  "r6_sina_roua": [
+   "A dew drop trembles and runs down.",
+   5
+  ],
+  "r6_lanterna": [
+   "The beam sweeps from left to right.",
+   5
+  ],
+  "r6_soapta_tel": [
+   "The hand presses tighter, the cord swings.",
+   5
+  ],
+  "r6_deget_harta": [
+   "The finger moves and stops at the mark.",
+   5
+  ],
+  "r6_colonel": [
+   "His fingers move behind his back, light shifts.",
+   5
+  ],
+  "r6_fug": [
+   "They run away from us, corn leaves shake.",
+   5
+  ],
+  "r6_sticle": [
+   "Someone shifts from foot to foot, breath steams.",
+   5
+  ],
+  "r6_munca": [
+   "He pulls the next folder from the pile.",
+   5
+  ],
+  "r6_bariera": [
+   "The beam lowers slowly over the rails.",
+   5
+  ],
+  "r6_politie_hu": [
+   "The blue light turns over the trees.",
+   5
+  ],
+  "r6_ziar": [
+   "The hand pulls out a newspaper, pages flutter.",
+   5
+  ],
+  "r6_casa": [
+   "The curtain moves, light fades on the wall.",
+   5
+  ],
+  "r6_sertar": [
+   "The drawer closes, the light narrows.",
+   5
+  ],
+  "r6_granita_libera": [
+   "Cars pass one after another.",
+   5
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/renders/r007",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9800,
+ "src": {
+  "r7_pachet": "r7_pachet_a",
+  "r7_vecini_tv": "r7_vecini_tv_a",
+  "r7_nuca": "r7_nuca_a",
+  "r7_bord": "r7_bord_a",
+  "r7_fir_casca": "r7_fir_casca_a",
+  "r7_maneca": "r7_maneca_a",
+  "r7_limuzina": "r7_limuzina_a",
+  "r7_trusa": "r7_trusa_a",
+  "r7_maini_volan": "r7_maini_volan_a",
+  "r7_doua_usi": "r7_doua_usi_a",
+  "r7_caciula": "r7_caciula_a",
+  "r7_cabina": "r7_cabina_a",
+  "r7_doi": "r7_doi_a",
+  "r7_microfon": "r7_microfon_a",
+  "r7_cutie_arh": "r7_cutie_arh_a",
+  "r7_vulpe": "r7_vulpe_a",
+  "r7_farfurie": "r7_farfurie_a",
+  "r7_umbre": "r7_umbre_a",
+  "r7_palma": "r7_palma_a",
+  "r7_paza": "r7_paza_a",
+  "r7_ceas_noapte": "r7_ceas_noapte_a",
+  "r7_drum_gol": "r7_drum_gol_a",
+  "r7_stuf": "r7_stuf_a",
+  "r7_acoperis": "r7_acoperis_a"
+ },
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r7_pachet": [
+   "The parcel shakes with the vibration, a corner of cloth flutters.",
+   5
+  ],
+  "r7_vecini_tv": [
+   "They raise their arms and embrace, blue light flickers.",
+   5
+  ],
+  "r7_nuca": [
+   "His head turns slightly, the horizon tilts.",
+   5
+  ],
+  "r7_bord": [
+   "The needle trembles, the finger taps the glass.",
+   5
+  ],
+  "r7_fir_casca": [
+   "The red lamp blinks, the cable sways.",
+   5
+  ],
+  "r7_maneca": [
+   "The windsock lifts and turns in the wind.",
+   5
+  ],
+  "r7_limuzina": [
+   "The car gets smaller, the leaves settle.",
+   5
+  ],
+  "r7_trusa": [
+   "The bag shakes with the road, the stethoscope slides.",
+   5
+  ],
+  "r7_maini_volan": [
+   "The hands tighten and turn slightly.",
+   5
+  ],
+  "r7_doua_usi": [
+   "One door closes slowly.",
+   5
+  ],
+  "r7_caciula": [
+   "The fingers turn the hat slowly.",
+   5
+  ],
+  "r7_cabina": [
+   "The silhouette looks over its shoulder.",
+   5
+  ],
+  "r7_doi": [
+   "The passenger turns his head to the driver.",
+   5
+  ],
+  "r7_microfon": [
+   "The thumb presses the button, the cord swings.",
+   5
+  ],
+  "r7_cutie_arh": [
+   "The gloved hands lift the sheet out.",
+   5
+  ],
+  "r7_vulpe": [
+   "The fox trots off into the reeds.",
+   5
+  ],
+  "r7_farfurie": [
+   "Light trembles on the tin, a shadow passes.",
+   5
+  ],
+  "r7_umbre": [
+   "One shadow turns away from the other.",
+   5
+  ],
+  "r7_palma": [
+   "The palm stays open, the young man steps back.",
+   5
+  ],
+  "r7_paza": [
+   "He shifts on the chair, the lamp flickers.",
+   5
+  ],
+  "r7_ceas_noapte": [
+   "The pendulum light moves, the lamp flickers.",
+   5
+  ],
+  "r7_drum_gol": [
+   "Snow falls through the lamp light.",
+   5
+  ],
+  "r7_stuf": [
+   "The reeds bend in the wind and rise again.",
+   5
+  ],
+  "r7_acoperis": [
+   "The helicopter rises slowly and heavily above the roof, raised hands wave in the foreground, thin smoke drifts.",
+   5
+  ]
+ }
+}
