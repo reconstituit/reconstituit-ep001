@@ -1,0 +1,15 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/r67",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9906,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r6_ceas_gara": [
+   "Almost nothing moves, the luminous dial glows softly, thin night mist drifts over the tracks, the sky is empty.",
+   5
+  ]
+ }
+}

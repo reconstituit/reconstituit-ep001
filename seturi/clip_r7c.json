@@ -1,0 +1,23 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/r67",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9907,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r7_nuca": [
+   "The pilot sits still and looks straight ahead, only the fields slide below and the cabin sways very slightly, the back of his head stays exactly toward the camera the whole time.",
+   5
+  ],
+  "r7_ceas_noapte": [
+   "Almost nothing moves, the distant bulb flickers softly once, the clock stays still, the corridor stays empty.",
+   5
+  ],
+  "r7_cabina": [
+   "Light rain ripples on the wet street and the lamp glows, the man inside the booth slowly lowers his head, the street stays empty.",
+   5
+  ]
+ }
+}
