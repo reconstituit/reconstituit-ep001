@@ -1,0 +1,19 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/r67",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9921,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r7_cearta2": [
+   "Nearly still, the old man slowly shakes his head once while facing the window, the woman's shoulders sink slightly, both stay with their backs fully turned to the camera, their faces never appear.",
+   5
+  ],
+  "r7_loc": [
+   "The car rolls slowly forward along the narrow road, bare trees pass smoothly on both sides, the dashboard and steering wheel stay still, the road ahead stays empty.",
+   5
+  ]
+ }
+}
