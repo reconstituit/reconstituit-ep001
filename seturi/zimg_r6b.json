@@ -1,0 +1,54 @@
+{
+ "stil": "Photorealistic cinematic documentary still, western Romania, summer 1988, 35mm film look, one natural light source, deep shadows, natural texture, physically correct, no text, no lettering, no logos.",
+ "variante": 2,
+ "img": {
+  "r6_casa": [
+   "A small empty room with a pale clean rectangle on the faded wallpaper where a picture used to hang, an open window with a thin curtain moving, warm evening light, bare floor, nobody",
+   "16:9"
+  ],
+  "r6_ceas_gara": [
+   "A round station clock with a blank luminous dial and two black hands on an iron pole at night above dark empty railway tracks, moths flying around it, nobody",
+   "16:9"
+  ],
+  "r6_fata_geam": [
+   "Extreme close-up of a small child's fingertips resting on a dark car window at night, breath fogging the glass, everything else black",
+   "16:9"
+  ],
+  "r6_sarma": [
+   "Close-up of a barbed wire fence at night with a small torn piece of cloth caught on one barb, the glow of a searchlight far away in the mist, nobody",
+   "16:9"
+  ],
+  "r6_sina_roua": [
+   "Extreme macro of the polished head of a steel railway rail covered in dew drops under moonlight, the rail curving away into darkness, nobody",
+   "16:9"
+  ],
+  "r6_ureche": [
+   "One man's palm pressed flat on top of a cold steel railway rail at night, dark jacket sleeve, blue moonlight, ballast stones around",
+   "16:9"
+  ],
+  "r6_sticle": [
+   "A wire crate with twelve empty clear glass milk bottles standing on frozen ground in front of the closed shutter of a small grocery shop at dawn, blue light, nobody",
+   "16:9"
+  ],
+  "r6_supraveghetor": [
+   "A man in a dark jacket seen from behind standing at a window behind a net curtain in a dark room, looking down at a quiet 1980s Romanian street, thin cigarette smoke in the light",
+   "16:9"
+  ],
+  "r6_unelte": [
+   "Six old hand tools, a hammer, pliers, a file, two spanners and a hand drill, laid in a neat row on a wooden workbench in a small backyard, morning sun, long shadows",
+   "16:9"
+  ],
+  "r6_jenti_ascunse": [
+   "Four bare steel car wheel rims stacked on the rear floor of an old 1970s saloon car, half covered with a brown wool blanket, dim evening light through the side window, nobody",
+   "16:9"
+  ],
+  "r6_ziar": [
+   "A bundle of folded newspapers tied with string on the wet pavement in front of a closed kiosk at dusk, the print too small and blurred to read, reflections of a street lamp, nobody",
+   "16:9"
+  ],
+  "r6_politie_hu": [
+   "A dark rural road at night, the rotating blue light of a parked white 1980s police car lighting the trees and wet asphalt, two small human silhouettes standing far away in the beam",
+   "16:9"
+  ]
+ }
+}
