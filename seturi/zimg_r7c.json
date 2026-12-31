@@ -1,0 +1,22 @@
+{
+ "stil": "Photorealistic cinematic documentary still, Bucharest, December 1989, 35mm film look, one light source, deep shadows, natural texture, physically correct, no text, no lettering, no logos.",
+ "variante": 2,
+ "img": {
+  "r7_blocuri": [
+   "A white 1980s helicopter seen from behind flying very low over endless rows of grey concrete apartment blocks with balconies, hazy winter morning, thin smoke columns far away, no snow",
+   "16:9"
+  ],
+  "r7_ceas_noapte": [
+   "Night interior, a long dark empty barracks corridor lit by one weak bulb, a round wall clock with a blank dial and two black hands in the foreground, everything else in darkness",
+   "16:9"
+  ],
+  "r7_microfon": [
+   "Night interior of a 1980s saloon car, close-up of an old metal radio set mounted under the dashboard with one round glowing amber dial, two knobs and a black coiled cable, darkness around",
+   "16:9"
+  ],
+  "r7_paza": [
+   "Night interior, the dark silhouette of a guard in a long coat and cap sitting on a wooden chair at the end of a long narrow corridor in front of a closed door, seen from behind, one weak bulb above",
+   "16:9"
+  ]
+ }
+}
