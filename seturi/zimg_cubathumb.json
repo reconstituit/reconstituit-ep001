@@ -1,0 +1,22 @@
+{
+ "stil": "Hyper-detailed cinematic photograph, dramatic light, crisp skin and fabric texture, strong contrast, rich colours, correct human anatomy, natural hands with five fingers, an ordinary invented man, no text, no letters, no logos.",
+ "variante": 2,
+ "img": {
+  "cu_pescar": [
+   "Waist-up on the left third of the frame: a weathered old Cuban fisherman aged 65, straw hat, grey stubble, faded blue work shirt with rolled sleeves, shouting with mouth wide open, alarmed, one arm raised high pointing toward the right. Behind him the stone Malecon seawall of Havana, big waves breaking over it, dark storm clouds and burning orange dusk sky, on the right far on the sea horizon a line of large grey ships approaching. Whole head and raised hand visible with space above.",
+   "16:9"
+  ],
+  "cu_uzina": [
+   "Waist-up on the left third of the frame: a Romanian engineer aged 58, thick grey moustache, white hard hat, beige work jacket over a checked shirt, shouting with mouth wide open, furious, one arm raised high with open palm toward the right. On the right: a gigantic abandoned rusty ore-processing plant with two tall chimneys, collapsed roofs and green vines growing over the steel, red tropical soil, dramatic dark clouds, palm trees. Whole head and raised hand visible with space above.",
+   "16:9"
+  ],
+  "cu_seif": [
+   "Waist-up on the left third of the frame: a Romanian accountant aged 50, balding, round metal glasses, white shirt with rolled sleeves and loosened dark tie, shouting with mouth wide open, shocked, one arm raised high with open palm toward the right. On the right: a huge open bank vault with a massive round steel door, inside only completely empty bare steel shelves, one cold lamp, dust in the light. Whole head and raised hand visible with space above.",
+   "16:9"
+  ],
+  "cu_pluta": [
+   "Waist-up on the left third of the frame: a Cuban man aged 40, wet black hair, short beard stubble, soaked torn white shirt, shouting with mouth wide open, desperate, one arm raised high waving toward the right. He stands on a homemade raft of rusty oil drums, planks and tyre tubes in a rough open sea at stormy dawn, on the right huge waves and two other small crowded rafts, spray, dark clouds with orange light. Whole head and raised hand visible with space above.",
+   "16:9"
+  ]
+ }
+}
