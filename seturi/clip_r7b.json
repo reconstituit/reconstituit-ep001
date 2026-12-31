@@ -1,0 +1,87 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/r67",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9570,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r7_bord": [
+   "The needle of the gauge trembles slightly and slowly climbs, light shifts on the glass.",
+   5
+  ],
+  "r7_cabina": [
+   "The man inside the booth shifts his weight, headlights of a passing car slide over the wet street, the lamp glows.",
+   5
+  ],
+  "r7_caciula": [
+   "Dust floats slowly in the window light, the light slowly dims, the hat and the chair stay still.",
+   5
+  ],
+  "r7_ceas_noapte": [
+   "The thin minute hand moves one step, the bulb in the corridor flickers once.",
+   5
+  ],
+  "r7_doi": [
+   "The car drives slowly, the two men sway slightly, the road and the trees move toward the camera, they never turn around.",
+   5
+  ],
+  "r7_doua_usi": [
+   "The left door slowly swings a little more open, light spreads on the floor, nobody appears.",
+   5
+  ],
+  "r7_drum_gol": [
+   "Thin fog drifts through the light of the street lamp, light rain falls on the road, no cars, no people.",
+   5
+  ],
+  "r7_farfurie": [
+   "A thin ray of light slowly crosses the bench and the plate, dust floats, nothing else moves.",
+   5
+  ],
+  "r7_fir_casca": [
+   "The headset swings gently from its hook, the red lamp blinks slowly, the fields pass outside.",
+   5
+  ],
+  "r7_limuzina": [
+   "The white car drives steadily away from the camera along the road and gets smaller.",
+   5
+  ],
+  "r7_maini_volan": [
+   "The hands tighten on the steering wheel and turn it slightly, the road moves toward the camera.",
+   5
+  ],
+  "r7_maneca": [
+   "The windsock flutters and swings in the wind, the grass moves gently, nothing else moves.",
+   5
+  ],
+  "r7_microfon": [
+   "The amber dial glows and pulses softly, the coiled cable sways slightly, darkness around.",
+   5
+  ],
+  "r7_nuca": [
+   "The pilot makes small corrections, his head turns slightly left, the fields slide below, his face is never shown.",
+   5
+  ],
+  "r7_palma": [
+   "The open hand slowly closes and lowers, the man in the background keeps walking away.",
+   5
+  ],
+  "r7_paza": [
+   "The guard sits still, his head slowly nods, the bulb flickers once, he never turns around.",
+   5
+  ],
+  "r7_stuf": [
+   "Wind moves the dry reeds, thin mist drifts over the tyre tracks, nobody appears.",
+   5
+  ],
+  "r7_trusa": [
+   "The bag sways slightly with the moving car, sunlight slides over the leather, fields pass outside the window.",
+   5
+  ],
+  "r7_umbre": [
+   "The bare bulb swings gently and the shadow of the seated man sways on the wall, he stays still with his back to the camera.",
+   5
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/r67",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 9560,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "r6_casa": [
+   "The curtain moves gently in the wind, evening light slowly fades on the floor, nobody appears.",
+   5
+  ],
+  "r6_ceas_gara": [
+   "The minute hand of the clock moves one step, moths circle the luminous dial, the tracks stay dark.",
+   5
+  ],
+  "r6_fata_geam": [
+   "Water drops run slowly down the foggy glass through the drawn heart, moonlight shimmers behind.",
+   5
+  ],
+  "r6_jenti_ascunse": [
+   "The blanket slides down slowly and covers the wheel rims, the light through the window fades.",
+   5
+  ],
+  "r6_politie_hu": [
+   "The blue light on the roof of the car flashes, light sweeps over the trees, the two distant people stand still.",
+   5
+  ],
+  "r6_sarma": [
+   "The torn cloth flutters in the wind on the barbed wire, mist drifts through the distant searchlight.",
+   5
+  ],
+  "r6_sina_roua": [
+   "The dew drops on the rail start to tremble and roll off, a faint light grows far away on the curve.",
+   5
+  ],
+  "r6_sticle": [
+   "Cold morning light slowly grows on the empty bottles, a thin mist drifts along the ground.",
+   5
+  ],
+  "r6_supraveghetor": [
+   "Thin cigarette smoke rises in the window light, the man leans slightly closer to the glass, he never turns around.",
+   5
+  ],
+  "r6_unelte": [
+   "The shadows of leaves move slowly over the bench and the tools, dust floats in the sun, the tools stay still.",
+   5
+  ],
+  "r6_ureche": [
+   "The hand stays pressed on the rail and the fingers slowly spread, moonlight glints on the steel.",
+   5
+  ],
+  "r6_ziar": [
+   "Wind lifts the corner of the top newspaper, light rain drops fall on the pavement, the bundle stays in place.",
+   5
+  ],
+  "r6_tigara": [
+   "The small flame of the lighter flickers between the two soldiers, one of them slowly lifts his head, almost no smoke, faces never shown.",
+   5
+  ]
+ }
+}
