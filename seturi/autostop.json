@@ -1,0 +1,23 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/autostop",
+ "size": [
+  832,
+  1472
+ ],
+ "seed": 9800,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, objects stay consistent, no text, no cuts, no new people or objects appear, faces are never shown.",
+ "clips": {
+  "au_drum": [
+   "The two elderly people stand still with their backs to the camera, the cold wind gently moves the hem of their coats and the headscarf, the man shifts his weight, they never turn around.",
+   5
+  ],
+  "au_mana": [
+   "The old man slowly waves his raised gloved hand to signal, the red car keeps driving slowly closer on the road, the man never turns his head.",
+   5
+  ],
+  "au_birou": [
+   "The telephone cord with the hanging receiver swings slightly at the side of the desk, pale light shifts slowly through the windows, nothing else moves.",
+   5
+  ]
+ }
+}
