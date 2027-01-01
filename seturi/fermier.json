@@ -1,0 +1,7 @@
+{"base":"https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/fermier","size":[832,1472],"seed":10300,
+"tail":"Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the man keeps the same face and clothes, one airplane only, objects stay consistent, no text, no cuts, no new people or objects appear.",
+"clips":{
+"st_striga":["The white biplane flies slowly to the right low above the farmer, its propeller spins fast, the dense spray pours from under the wings and rains down on him, the soaked farmer shouts angrily and shakes his pointing finger at the airplane, water drips from the brim of his hat.",4],
+"st_sterge":["The soaked farmer wipes the water off his cheek with his hand, blinks, shakes his head in disbelief and looks grumpily up after the small airplane flying away to the right, water drips from his hair and from the hat in his hand.",5],
+"st_lan":["The white biplane flies smoothly to the right low above the corn, the propeller spins fast, the corn leaves bend in the wind, the farmer seen from behind shades his eyes and turns his head following it.",4],
+"st_alearga":["The farmer seen from behind runs along the wet grass strip toward the biplane standing still on the ground, his boots splash in the grass, the airplane does not move, its propeller is stopped, sun rays shift through the clouds.",5]}}
