@@ -1,0 +1,19 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/ceferist",
+ "size": [
+  832,
+  1472
+ ],
+ "seed": 10777,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the man keeps the same face and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "er_striga": [
+   "The railway worker keeps shouting at the top of his lungs the whole time, his mouth opens wide again and again as he yells words, his jaw and cheeks move strongly, he waves his raised arm fast from side to side calling people over, the broken wire swings from the handle, the train does not move.",
+   4
+  ],
+  "er_capat": [
+   "The railway worker lowers his hand from his cap, slowly turns his head to the left and then to the right along the empty rails, puzzled, shrugs slightly. Clear air, leaves move gently in the breeze, the train in the distance does not move.",
+   5
+  ]
+ }
+}
