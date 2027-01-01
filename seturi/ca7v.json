@@ -1,0 +1,67 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/ca7",
+ "size": [
+  832,
+  1472
+ ],
+ "seed": 11700,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, people seen from behind never turn around and their faces are never shown, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "ca_striga": [
+   "The man in the grey knitted cap shouts loudly toward the road and shakes his pointing arm, his breath visible in the cold air. Far behind him the two elderly people stay with their backs to the camera, the old man waves his raised hand at the road. The red car drives slowly closer.",
+   4
+  ],
+  "ca_cearta": [
+   "The elderly woman and the elderly man, seen strictly from behind, argue with their hands: she shakes her hand toward the road, he opens his palms and shrugs. Cold wind moves the dry grass and the hems of the coats, dark clouds drift slowly.",
+   5
+  ],
+  "ca_umar": [
+   "The man in the blue-grey overcoat seen from behind walks away from the camera through the open door into the blue light, car keys swinging in his hand. The phone and the green lamp on the desk stay still.",
+   5
+  ],
+  "j01_masa_v": [
+   "The old man in the black hat seen from behind slowly lowers the tin cup to the table, steam rises from it, the hanging lamp sways very slightly.",
+   5
+  ],
+  "j01_pat_v": [
+   "Shadows of bare branches move slowly in the moonlight on the wall and on the empty bed, nothing else moves.",
+   5
+  ],
+  "g06_palma_v": [
+   "A hand outside is pressed on the wet car window and slides down slowly, leaving traces on the glass, blurred people move behind it.",
+   4
+  ],
+  "g05_portiere_v": [
+   "The elderly man and the elderly woman seen from behind bend and get into the back of the white car, one after the other.",
+   5
+  ],
+  "c06_televizor_v": [
+   "The family seen from behind watches the black and white television, the picture flickers, blue light trembles on the curtains, the children stay still.",
+   4
+  ],
+  "g10_usa_v": [
+   "Silhouettes of people seen from behind walk slowly through the dim wrecked hall, papers on the floor lift slightly in the draught.",
+   4
+  ],
+  "g01_telefon_v": [
+   "The black telephone on the desk rings and trembles slightly, the light of the green lamp flickers once, bare branches move outside the window.",
+   5
+  ],
+  "i04_poarta_v": [
+   "The elderly couple seen from behind walk slowly, arm in arm, toward the vehicle with its headlights on, breath visible in the cold night air.",
+   5
+  ],
+  "a04_caciula_v": [
+   "The old man in the black astrakhan hat seen from behind looks straight ahead and breathes, his shoulders rise and fall, wind moves the branches.",
+   5
+  ],
+  "b01_lumanari_v": [
+   "The candle flames flicker in the wind on the wet pavement, the kneeling people seen from behind stay still, reflections tremble.",
+   5
+  ],
+  "i06_poarta_v": [
+   "Light rain falls in the cone of the street lamp, the closed metal gate stays still, wet reflections shimmer on the road.",
+   5
+  ]
+ }
+}

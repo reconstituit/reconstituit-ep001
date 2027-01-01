@@ -1,0 +1,19 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep001/main/images/ca7",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 11800,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, people seen from behind never turn around and their faces are never shown, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "j03_spate": [
+   "The old man and the old woman sit on two beds with their backs turned to each other, seen from behind, they breathe, the woman lowers her head, the light bulb sways slightly.",
+   5
+  ],
+  "r7_cearta2": [
+   "The man in the long coat seen from behind stands still by the window, the woman seen from behind sits on the bed and lowers her head slowly, the light bulb flickers faintly.",
+   5
+  ]
+ }
+}
