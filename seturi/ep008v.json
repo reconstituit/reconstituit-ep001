@@ -5,7 +5,7 @@
   1472
  ],
  "seed": 8300,
- "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the locomotive does not move and its wheels stay on the rails, every man keeps the same face and clothes, no text, no cuts, no new people or objects appear.",
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, locomotive wheels always stay on the rails, every man keeps the same face and clothes, no text, no cuts, no new people or objects appear.",
  "clips": {
   "v_urca1": [
    "The man in the cap in the cab door pulls hard and the heavy man with the moustache climbs one step up into the cab, the thin man in the long coat nervously turns his head to look behind him, the two men in the background keep running toward the locomotive.",
@@ -37,6 +37,42 @@
   ],
   "v_gol": [
    "The bald man in the undershirt stands between the empty rails with his hands on his head and shouts in disbelief, turns his head left and right, mist drifts over the field.",
+   4
+  ],
+  "v_nuarefrane": [
+   "The thin frightened man grips the brass brake handle, looks down at the gauges, looks up in terror and shouts, his chest heaves; the gauge needles do not move.",
+   4
+  ],
+  "v_caine": [
+   "The shaggy dog barks furiously into the dark, pulls at its chain, its breath visible, ears up.",
+   4
+  ],
+  "v_cetren": [
+   "The young soldier leans on the railing, his eyes widen, he shouts toward the dark field, both hands stay on the railing.",
+   4
+  ],
+  "v_stalpul": [
+   "The thin man leans out of the cab window of the moving locomotive, points ahead and shouts with joy, his coat flaps in the wind, the field passes by behind.",
+   4
+  ],
+  "v_parcata": [
+   "The locomotive stands still beside the house at dusk, grass moves in the light wind, the light in the window flickers softly, nothing else moves.",
+   4
+  ],
+  "v_striga": [
+   "The bald man leans out of the window, stretches his arm and shouts in despair, shakes his hand.",
+   4
+  ],
+  "v_sta": [
+   "The railwayman with the lantern looks at the abandoned locomotive in astonishment, shakes his head and shouts, mist drifts by, the locomotive stands still.",
+   4
+  ],
+  "v_spate": [
+   "Seen strictly from behind, the man stands at the gate, his shoulders slowly drop, he lets his head hang, mist drifts over the empty rails, his face is never visible.",
+   4
+  ],
+  "v_singura": [
+   "The locomotive rolls steadily forward along the rails through the dark field, wheels turning on the rails, no wagons, grass bends in its wind.",
    4
   ]
  }
