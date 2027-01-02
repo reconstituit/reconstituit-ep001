@@ -1,40 +1,159 @@
-{"base":"https://raw.githubusercontent.com/reconstituit/reconstituit-ep008/main/images","size":[1472,832],"seed":8100,
-"tail":"Extremely realistic cinematic footage, 35mm film look, natural physics and weight, fixed framing, each person keeps the same face, teeth and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
-"clips":{
-"c_striga":["The bald man at the open window shouts at the top of his lungs, his jaw opens and closes, neck veins bulge, his stretched arm shakes and points outward, he gasps for air and shouts again.",4],
-"c_incet":["The man whispers angrily through missing teeth, his finger presses against his lips, his eyes dart to the side and back, his breath steams faintly in the cold night.",4],
-"c_nuporneste":["The heavy man with the moustache screams in panic, slams both palms on the control panel, sweat runs down his face, he shakes his head and shouts again, the lamp flickers slightly.",4],
-"c_nuarefrane":["The thin man screams in terror, pulls the brass lever back and forth with no effect, looks at it and then screams again, his shoulders shake.",4],
-"c_macazul":["The man leaning out of the locomotive door shouts a command, his stretched arm points down twice, his other hand grips the yellow handrail, the locomotive stands still and vibrates slightly.",4],
-"c_urca":["The heavy man runs toward the camera along the standing locomotive, his body bounces with each heavy step, he waves his arm and shouts, gravel flies from under his boots, the locomotive does not move.",4],
-"c_stalpul":["The thin man leans out of the cab window, wind whips his coat and cap, he screams with joy and points forward again and again, the dark field slides past behind him.",4],
-"c_vin":["The men walk slowly in single file toward the camera through the tall dry grass, the grass parts and sways, the leader looks left and right, moonlight, light ground fog drifts.",5],
-"c_sapte":["The black silhouettes of the men stand still, shoulders rise and fall with breath, one turns his head toward the man next to him, the distant lamp flickers, the locomotive does not move.",5],
-"c_doarme":["The bald man sleeps on his back, his chest and the heavy duvet rise and fall, his mouth opens as he snores, he turns his head slightly, moonlight shifts on the wall.",5],
-"c_baterie":["The two dirty hands slowly pull the heavy switch lever downward until it locks with a jolt, dust falls from the panel.",4],
-"c_buton":["The dirty thumb pushes the red button in, holds it down, trembles with effort, then releases it.",4],
-"c_parghie":["The man bends down, grips the switch lever with both hands and throws it over to the other side with his whole body weight, the white counterweight swings over and drops, he straightens up. The locomotive does not move.",5],
-"c_maida":["The man with the broken nose shouts hoarsely, strikes the panel with his fist, spit flies, he turns his head and shouts again.",4],
-"c_mester":["The man stares into the camera and breathes slowly, his jaw moves as he chews, he blinks, cold breath steams.",4],
-"c_mustata":["The heavy man looks into the camera, wipes his big nose with the back of his hand, sniffs and blinks.",4],
-"c_slab":["The thin man swallows hard, his eyes move nervously from side to side, his lips part over crooked teeth, he blinks.",4],
-"c_cheie":["The dirty hands turn the heavy wrench slowly on the large nut, the fingers tighten, a drop of oil falls.",4],
-"c_unde":["The bald man stands on the empty track, grabs his head with both hands, turns left and right, shouts in disbelief, his belly heaves.",4],
-"c_mecanic":["The man seen from behind slowly lowers his shoulders and shakes his head, looking along the empty rails, mist drifts.",5],
-"c_poarta":["The man seen from behind stands in the open wooden gate, one hand on the post, the gate creaks slightly in the wind, he scratches his bald head, morning light grows.",5],
-"c_soldat":["The soldier seen from behind walks slowly away along the tracks under the lamps, his coat sways, steam of breath.",4],
-"c_binoclu":["The young soldier slowly lowers the binoculars, frowns and leans forward over the railing, listening.",4],
-"c_cetren":["The young soldier spins toward the railway and shouts in surprise, his mouth wide open, one hand grips the wooden railing, the lamp above him swings.",4],
-"c_stai":["The young soldier thrusts his open palm forward and shouts desperately, steps forward once, his coat flaps, strong light grows on his face.",4],
-"c_caine":["The dog lifts its head, its ears twitch and turn, it stares into the dark and starts barking, straining at the chain.",4],
-"c_sta":["The railwayman drops his lantern arm, stares with wide eyes, shouts in bewilderment and throws up his free hand.",4],
-"c_olocomotiva":["The officer rises from his chair, slams the paper on the desk and shouts in disbelief, his face red, the smoke from the ashtray curls.",4],
-"c_prin_camp":["The seven men seen from behind walk away through the misty field at dawn, grass sways, their figures get slightly smaller.",5],
-"c_maneta":["The truck driver stares at the loose broken gear stick in his hand, shakes it and screams in panic, looks ahead through the windscreen and back at the stick.",4],
-"c_maini_sus":["The black silhouette of the man slowly raises both open hands above his head in the glare of the headlights, dust and grass drift through the light.",5],
-"c_baiat":["The young man seen from behind crouches motionless between the wooden racks, his shoulders rise and fall quickly, he slowly turns his ear toward the light coming through the slats.",5],
-"c_usa":["The wooden door swings open, a blinding flashlight beam sweeps across the racks of bricks, dust swirls in the light, the dark figure stands in the doorway.",4],
-"c_maini":["The two hands clasp each other tightly at the wrist, the arm muscles strain and pull upward, wind whips the sleeves, blurred ground rushes past below.",4],
-"c_drum":["The young man seen from behind walks slowly along the empty road with his small bag, grass moves in the wind, morning mist.",5],
-"c_sapte2":["The seven men seen from behind stand between the rails looking toward the horizon, their torn coats move in the wind, one lowers his head, fog drifts.",5],
-"c_fuga":["The legs in muddy boots run fast through the dark ploughed field away from the camera, clods of earth fly, the running figure is a dark silhouette.",4]}}
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep008/main/images",
+ "size": [
+  1472,
+  832
+ ],
+ "seed": 8100,
+ "tail": "Extremely realistic cinematic footage, 35mm film look, natural physics and weight, fixed framing, each person keeps the same face, teeth and clothes, objects stay consistent, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "c_striga": [
+   "The bald man at the open window shouts at the top of his lungs, his jaw opens and closes, neck veins bulge, his stretched arm shakes and points outward, he gasps for air and shouts again.",
+   4
+  ],
+  "c_incet": [
+   "The man whispers angrily through missing teeth, his finger presses against his lips, his eyes dart to the side and back, his breath steams faintly in the cold night.",
+   4
+  ],
+  "c_nuporneste": [
+   "The heavy man with the moustache screams in panic, slams both palms on the control panel, sweat runs down his face, he shakes his head and shouts again, the lamp flickers slightly.",
+   4
+  ],
+  "c_nuarefrane": [
+   "The thin man screams in terror, pulls the brass lever back and forth with no effect, looks at it and then screams again, his shoulders shake.",
+   4
+  ],
+  "c_macazul": [
+   "The man leaning out of the locomotive door shouts a command, his stretched arm points down twice, his other hand grips the yellow handrail, the locomotive stands still and vibrates slightly.",
+   4
+  ],
+  "c_urca": [
+   "The heavy man runs toward the camera along the standing locomotive, his body bounces with each heavy step, he waves his arm and shouts, gravel flies from under his boots, the locomotive does not move.",
+   4
+  ],
+  "c_stalpul": [
+   "The thin man leans out of the cab window, wind whips his coat and cap, he screams with joy and points forward again and again, the dark field slides past behind him.",
+   4
+  ],
+  "c_vin": [
+   "The men walk slowly in single file toward the camera through the tall dry grass, the grass parts and sways, the leader looks left and right, moonlight, light ground fog drifts.",
+   5
+  ],
+  "c_sapte": [
+   "The black silhouettes of the men stand still, shoulders rise and fall with breath, one turns his head toward the man next to him, the distant lamp flickers, the locomotive does not move.",
+   5
+  ],
+  "c_doarme": [
+   "The bald man sleeps on his back, his chest and the heavy duvet rise and fall, his mouth opens as he snores, he turns his head slightly, moonlight shifts on the wall.",
+   5
+  ],
+  "c_baterie": [
+   "The two dirty hands slowly pull the heavy switch lever downward until it locks with a jolt, dust falls from the panel.",
+   4
+  ],
+  "c_buton": [
+   "The dirty thumb pushes the red button in, holds it down, trembles with effort, then releases it.",
+   4
+  ],
+  "c_parghie": [
+   "The man bends down, grips the switch lever with both hands and throws it over to the other side with his whole body weight, the white counterweight swings over and drops, he straightens up. The locomotive does not move.",
+   5
+  ],
+  "c_maida": [
+   "The man with the broken nose shouts hoarsely, strikes the panel with his fist, spit flies, he turns his head and shouts again.",
+   4
+  ],
+  "c_mester": [
+   "The man stares into the camera and breathes slowly, his jaw moves as he chews, he blinks, cold breath steams.",
+   4
+  ],
+  "c_mustata": [
+   "The heavy man looks into the camera, wipes his big nose with the back of his hand, sniffs and blinks.",
+   4
+  ],
+  "c_slab": [
+   "The thin man swallows hard, his eyes move nervously from side to side, his lips part over crooked teeth, he blinks.",
+   4
+  ],
+  "c_cheie": [
+   "The dirty hands turn the heavy wrench slowly on the large nut, the fingers tighten, a drop of oil falls.",
+   4
+  ],
+  "c_unde": [
+   "The bald man stands on the empty track, grabs his head with both hands, turns left and right, shouts in disbelief, his belly heaves.",
+   4
+  ],
+  "c_mecanic": [
+   "The man seen from behind slowly lowers his shoulders and shakes his head, looking along the empty rails, mist drifts.",
+   5
+  ],
+  "c_poarta": [
+   "The man seen from behind stands in the open wooden gate, one hand on the post, the gate creaks slightly in the wind, he scratches his bald head, morning light grows.",
+   5
+  ],
+  "c_soldat": [
+   "The soldier seen from behind walks slowly away along the tracks under the lamps, his coat sways, steam of breath.",
+   4
+  ],
+  "c_binoclu": [
+   "The young soldier slowly lowers the binoculars, frowns and leans forward over the railing, listening.",
+   4
+  ],
+  "c_cetren": [
+   "The young soldier spins toward the railway and shouts in surprise, his mouth wide open, one hand grips the wooden railing, the lamp above him swings.",
+   4
+  ],
+  "c_stai": [
+   "The young soldier thrusts his open palm forward and shouts desperately, steps forward once, his coat flaps, strong light grows on his face.",
+   4
+  ],
+  "c_caine": [
+   "The dog lifts its head, its ears twitch and turn, it stares into the dark and starts barking, straining at the chain.",
+   4
+  ],
+  "c_sta": [
+   "The railwayman drops his lantern arm, stares with wide eyes, shouts in bewilderment and throws up his free hand.",
+   4
+  ],
+  "c_olocomotiva": [
+   "The officer rises from his chair, slams the paper on the desk and shouts in disbelief, his face red, the smoke from the ashtray curls.",
+   4
+  ],
+  "c_prin_camp": [
+   "The seven men seen from behind walk away through the misty field at dawn, grass sways, their figures get slightly smaller.",
+   5
+  ],
+  "c_maneta": [
+   "Seen from behind the driver's shoulder, his raised hand shakes the broken-off gear stick in disbelief, he lowers it and lifts it again, his shoulders heave, the truck cab rocks slightly, his face is never visible.",
+   4
+  ],
+  "c_maini_sus": [
+   "The single man seen from behind slowly raises his open hands a little higher, his coat moves in the wind, mist drifts through the headlight beams, he stays in place.",
+   5
+  ],
+  "c_baiat": [
+   "The young man seen from behind crouches motionless between the wooden racks, his shoulders rise and fall quickly, he slowly turns his ear toward the light coming through the slats.",
+   5
+  ],
+  "c_usa": [
+   "The wooden door swings open, a blinding flashlight beam sweeps across the racks of bricks, dust swirls in the light, the dark figure stands in the doorway.",
+   4
+  ],
+  "c_maini": [
+   "The two hands clasp each other tightly at the wrist, the arm muscles strain and pull upward, wind whips the sleeves, blurred ground rushes past below.",
+   4
+  ],
+  "c_drum": [
+   "The young man seen from behind walks slowly along the empty road with his small bag, grass moves in the wind, morning mist.",
+   5
+  ],
+  "c_sapte2": [
+   "The seven men seen from behind stand between the rails looking toward the horizon, their torn coats move in the wind, one lowers his head, fog drifts.",
+   5
+  ],
+  "c_fuga": [
+   "The legs in muddy boots run fast through the dark ploughed field away from the camera, clods of earth fly, the running figure is a dark silhouette.",
+   4
+  ]
+ }
+}
