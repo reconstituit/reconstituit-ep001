@@ -1,0 +1,43 @@
+{
+ "base": "https://raw.githubusercontent.com/reconstituit/reconstituit-ep008/main/images/vert",
+ "size": [
+  832,
+  1472
+ ],
+ "seed": 8300,
+ "tail": "Extremely realistic cinematic footage, 35mm, natural physics and weight, static shot, fixed framing, the locomotive does not move and its wheels stay on the rails, every man keeps the same face and clothes, no text, no cuts, no new people or objects appear.",
+ "clips": {
+  "v_urca1": [
+   "The man in the cap in the cab door pulls hard and the heavy man with the moustache climbs one step up into the cab, the thin man in the long coat nervously turns his head to look behind him, the two men in the background keep running toward the locomotive.",
+   4
+  ],
+  "v_urca2": [
+   "The thin frightened man climbs up the steel steps toward the cab, glances back at the camera, then grabs the outstretched hand of the man in the cap, who pulls him up and shouts.",
+   4
+  ],
+  "v_urca3": [
+   "Seen from behind, the ragged men walk forward in line and climb one after another up the steps into the lit cab, the man in the cap waves them in with his hand.",
+   4
+  ],
+  "v_incet": [
+   "The man in the cap keeps his finger on his lips, hisses angrily, his eyes dart to the side and back, breath visible in the cold air.",
+   4
+  ],
+  "v_nuporneste": [
+   "The heavy man with the moustache pushes the brass handle, shouts in panic, looks at the gauges and back up, his shoulders heave.",
+   4
+  ],
+  "v_macaz": [
+   "Seen from behind, the man throws his weight on the iron switch lever and it tips over to the other side in one heavy movement, he stays on his feet.",
+   4
+  ],
+  "v_doarme": [
+   "The bald man sleeps on his back and snores, his chest rises and falls slowly under the blanket, moonlight trembles on the wall, seen through the door gap.",
+   4
+  ],
+  "v_gol": [
+   "The bald man in the undershirt stands between the empty rails with his hands on his head and shouts in disbelief, turns his head left and right, mist drifts over the field.",
+   4
+  ]
+ }
+}
